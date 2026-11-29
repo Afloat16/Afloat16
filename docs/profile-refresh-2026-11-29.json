@@ -3,28 +3,28 @@
   "timezone": "Asia/Shanghai",
   "refresh_id": "2026-11-29",
   "user": "Afloat16",
-  "baseline_commit": "a4a73d9c8ae6769c8aa23f6e245f9d34dc2d02d5",
-  "baseline_source": "https://github.com/Afloat16/Afloat16/blob/a4a73d9c8ae6769c8aa23f6e245f9d34dc2d02d5/docs/profile-refresh-2026-11-28.json",
+  "baseline_commit": "7742d57cbc98ed44482917c2dff1624cca8d5bfe",
+  "baseline_source": "https://github.com/Afloat16/Afloat16/blob/7742d57cbc98ed44482917c2dff1624cca8d5bfe/docs/profile-refresh-2026-11-29.json",
   "merged_inventory_file": "merged-refresh-2026-11-29.json",
-  "merged_pr_total": 1805,
-  "previous_merged_pr_total": 1800,
+  "merged_pr_total": 1827,
+  "previous_merged_pr_total": 1805,
   "merged_repository_total": 60,
-  "accessible_verified_merged_pr_total": 1801,
+  "accessible_verified_merged_pr_total": 1823,
   "accessible_verified_merged_repository_total": 59,
   "historically_verified_unavailable_merged_pr_total": 4,
   "accepted_repository_total": 61,
   "eligible_direct_merged_repository_count": 52,
-  "eligible_direct_merged_pr_count": 1775,
+  "eligible_direct_merged_pr_count": 1797,
   "eligible_top30_direct_merged_repository_count": 32,
   "eligible_accepted_repository_count": 53,
-  "star_change_count": 45,
+  "star_change_count": 34,
   "display_policy": {
     "threshold": 1000,
     "comparison": ">",
     "scope": "upstream contribution tables only; owned projects retain separate section"
   },
   "search_verification": {
-    "method": "Fresh complete identity enumeration of public authored upstream merged PRs using four disjoint creation-date ranges, each below the 1,000-result cap. All 21 pages were collected; totals stayed stable across each partition. The 1,798 search identities plus three individually rechecked known search omissions yield 1,801 accessible merged PRs. Every one of the five new identities was individually checked via its pull-request endpoint for Afloat16 authorship, actual merged state and merge SHA. Four historical unavailable ONNX Runtime identities are retained.",
+    "method": "Fresh complete identity enumeration of public authored upstream merged PRs using four disjoint creation-date ranges, each below the 1,000-result cap. All 21 pages were collected; totals stayed stable across each partition. The 1,820 search identities plus three individually rechecked known search omissions yield 1,823 accessible merged PRs. All 22 new identities were individually checked via their pull-request endpoints for Afloat16 authorship, actual merged state and merge SHA. Four historical unavailable ONNX Runtime identities are retained.",
     "query_base": "author:Afloat16 is:pr is:merged is:public -user:Afloat16 -org:Genesis-Embodied-AI",
     "checked_date": "2026-11-29",
     "incomplete_results": false,
@@ -153,63 +153,63 @@
       },
       {
         "partition": "created:>=2026-11-16",
-        "total_count": 611,
-        "enumerated": 611,
-        "unique": 611,
+        "total_count": 633,
+        "enumerated": 633,
+        "unique": 633,
         "pages": [
           {
             "source_url": "https://api.github.com/search/issues?q=author%3AAfloat16%20is%3Apr%20is%3Amerged%20is%3Apublic%20-user%3AAfloat16%20-org%3AGenesis-Embodied-AI%20created%3A%3E%3D2026-11-16&sort=created&order=asc&per_page=100&page=1",
             "page": 1,
-            "total_count": 611,
+            "total_count": 633,
             "returned": 100,
             "incomplete_results": false
           },
           {
             "source_url": "https://api.github.com/search/issues?q=author%3AAfloat16%20is%3Apr%20is%3Amerged%20is%3Apublic%20-user%3AAfloat16%20-org%3AGenesis-Embodied-AI%20created%3A%3E%3D2026-11-16&sort=created&order=asc&per_page=100&page=2",
             "page": 2,
-            "total_count": 611,
+            "total_count": 633,
             "returned": 100,
             "incomplete_results": false
           },
           {
             "source_url": "https://api.github.com/search/issues?q=author%3AAfloat16%20is%3Apr%20is%3Amerged%20is%3Apublic%20-user%3AAfloat16%20-org%3AGenesis-Embodied-AI%20created%3A%3E%3D2026-11-16&sort=created&order=asc&per_page=100&page=3",
             "page": 3,
-            "total_count": 611,
+            "total_count": 633,
             "returned": 100,
             "incomplete_results": false
           },
           {
             "source_url": "https://api.github.com/search/issues?q=author%3AAfloat16%20is%3Apr%20is%3Amerged%20is%3Apublic%20-user%3AAfloat16%20-org%3AGenesis-Embodied-AI%20created%3A%3E%3D2026-11-16&sort=created&order=asc&per_page=100&page=4",
             "page": 4,
-            "total_count": 611,
+            "total_count": 633,
             "returned": 100,
             "incomplete_results": false
           },
           {
             "source_url": "https://api.github.com/search/issues?q=author%3AAfloat16%20is%3Apr%20is%3Amerged%20is%3Apublic%20-user%3AAfloat16%20-org%3AGenesis-Embodied-AI%20created%3A%3E%3D2026-11-16&sort=created&order=asc&per_page=100&page=5",
             "page": 5,
-            "total_count": 611,
+            "total_count": 633,
             "returned": 100,
             "incomplete_results": false
           },
           {
             "source_url": "https://api.github.com/search/issues?q=author%3AAfloat16%20is%3Apr%20is%3Amerged%20is%3Apublic%20-user%3AAfloat16%20-org%3AGenesis-Embodied-AI%20created%3A%3E%3D2026-11-16&sort=created&order=asc&per_page=100&page=6",
             "page": 6,
-            "total_count": 611,
+            "total_count": 633,
             "returned": 100,
             "incomplete_results": false
           },
           {
             "source_url": "https://api.github.com/search/issues?q=author%3AAfloat16%20is%3Apr%20is%3Amerged%20is%3Apublic%20-user%3AAfloat16%20-org%3AGenesis-Embodied-AI%20created%3A%3E%3D2026-11-16&sort=created&order=asc&per_page=100&page=7",
             "page": 7,
-            "total_count": 611,
-            "returned": 11,
+            "total_count": 633,
+            "returned": 33,
             "incomplete_results": false
           }
         ]
       }
     ],
-    "unique_identities": 1798,
+    "unique_identities": 1820,
     "known_merged_search_omissions": [
       "geoopt/geoopt#258",
       "geoopt/geoopt#259",
@@ -240,83 +240,57 @@
     "retained_prior_eligible_repositories": [],
     "source": "contributor-ranks-2026-11-29.json",
     "method": "Official GitHub Contributors page, All / Commits / default branch; visible contributor cards. Absence requires the complete displayed list.",
-    "rank_changes": [
-      {
-        "repository": "DietrichGebert/ponytail",
-        "previous": 32,
-        "current": 26
-      },
-      {
-        "repository": "argosopentech/argos-translate",
-        "previous": null,
-        "current": 12
-      },
-      {
-        "repository": "mdiri-ai/SoduWork",
-        "previous": 12,
-        "current": 10
-      },
-      {
-        "repository": "morluto/rea",
-        "previous": 38,
-        "current": 37
-      },
-      {
-        "repository": "zhaoxuya520/reverse-skill",
-        "previous": 8,
-        "current": 6
-      }
-    ],
+    "rank_changes": [],
     "graph_commit_changes": [
       {
-        "repository": "argosopentech/argos-translate",
-        "previous": null,
-        "current": 3
+        "repository": "NVIDIA/SkillEvaluator",
+        "previous": 40,
+        "current": 42
       },
       {
-        "repository": "mdiri-ai/SoduWork",
-        "previous": 27,
-        "current": 30
+        "repository": "milind-soni/OpenMausBot",
+        "previous": 255,
+        "current": 271
       },
       {
-        "repository": "morluto/rea",
-        "previous": 11,
-        "current": 12
+        "repository": "stablyai/orca",
+        "previous": 70,
+        "current": 71
       },
       {
         "repository": "storytold/craft-anything",
-        "previous": 287,
-        "current": 288
+        "previous": 288,
+        "current": 321
       }
     ]
   },
   "author_commit_counts": {
-    "total": 2188,
-    "currently_revalidated": 2184,
+    "total": 2247,
+    "currently_revalidated": 2243,
     "historically_verified_unavailable": 4,
     "status": "revalidated_default_branch_heads_and_complete_changed_histories",
     "source": "author-commits-refresh-2026-11-29.json",
     "deltas": [
       {
         "repository": "storytold/craft-anything",
-        "previous": 280,
-        "current": 281,
-        "delta": 1,
+        "previous": 281,
+        "current": 322,
+        "delta": 41,
         "is_new_repository": false
       },
       {
-        "repository": "mdiri-ai/SoduWork",
-        "previous": 33,
-        "current": 36,
-        "delta": 3,
+        "repository": "milind-soni/OpenMausBot",
+        "previous": 254,
+        "current": 270,
+        "delta": 16,
         "is_new_repository": false
       },
       {
-        "repository": "argosopentech/argos-translate",
-        "previous": 0,
-        "current": 3,
-        "delta": 3,
-        "is_new_repository": true
+        "repository": "NVIDIA/SkillEvaluator",
+        "previous": 40,
+        "current": 42,
+        "delta": 2,
+        "is_new_repository": false
       }
     ]
   },
@@ -324,8 +298,8 @@
     {
       "repository": "morluto/rea",
       "url": "https://github.com/morluto/rea",
-      "stars": 482449,
-      "previous_stars": 481492,
+      "stars": 482806,
+      "previous_stars": 482449,
       "metadata_status": "verified",
       "metadata_checked_date": "2026-11-29",
       "metadata_source_url": "https://api.github.com/repos/morluto/rea",
@@ -334,9 +308,9 @@
       "previous_merged_pr_count": 12,
       "currently_eligible": true,
       "contributor_position": 37,
-      "previous_contributor_position": 38,
+      "previous_contributor_position": 37,
       "graph_contributor_commit_count": 12,
-      "previous_graph_contributor_commit_count": 11,
+      "previous_graph_contributor_commit_count": 12,
       "rank_checked_date": "2026-11-29",
       "rank_status": "freshly_verified",
       "rank_source_url": "https://github.com/morluto/rea/graphs/contributors?all=1",
@@ -352,8 +326,8 @@
     {
       "repository": "affaan-m/ECC",
       "url": "https://github.com/affaan-m/ECC",
-      "stars": 312607,
-      "previous_stars": 312058,
+      "stars": 312741,
+      "previous_stars": 312607,
       "metadata_status": "verified",
       "metadata_checked_date": "2026-11-29",
       "metadata_source_url": "https://api.github.com/repos/affaan-m/ECC",
@@ -380,8 +354,8 @@
     {
       "repository": "DietrichGebert/ponytail",
       "url": "https://github.com/DietrichGebert/ponytail",
-      "stars": 200941,
-      "previous_stars": 200347,
+      "stars": 201121,
+      "previous_stars": 200941,
       "metadata_status": "verified",
       "metadata_checked_date": "2026-11-29",
       "metadata_source_url": "https://api.github.com/repos/DietrichGebert/ponytail",
@@ -390,7 +364,7 @@
       "previous_merged_pr_count": 2,
       "currently_eligible": true,
       "contributor_position": 26,
-      "previous_contributor_position": 32,
+      "previous_contributor_position": 26,
       "graph_contributor_commit_count": 2,
       "previous_graph_contributor_commit_count": 2,
       "rank_checked_date": "2026-11-29",
@@ -408,8 +382,8 @@
     {
       "repository": "thedotmack/claude-mem",
       "url": "https://github.com/thedotmack/claude-mem",
-      "stars": 120494,
-      "previous_stars": 120284,
+      "stars": 120548,
+      "previous_stars": 120494,
       "metadata_status": "verified",
       "metadata_checked_date": "2026-11-29",
       "metadata_source_url": "https://api.github.com/repos/thedotmack/claude-mem",
@@ -436,8 +410,8 @@
     {
       "repository": "vllm-project/vllm",
       "url": "https://github.com/vllm-project/vllm",
-      "stars": 97789,
-      "previous_stars": 97737,
+      "stars": 97806,
+      "previous_stars": 97789,
       "metadata_status": "verified",
       "metadata_checked_date": "2026-11-29",
       "metadata_source_url": "https://api.github.com/repos/vllm-project/vllm",
@@ -464,8 +438,8 @@
     {
       "repository": "jingyaogong/minimind",
       "url": "https://github.com/jingyaogong/minimind",
-      "stars": 72646,
-      "previous_stars": 72353,
+      "stars": 72765,
+      "previous_stars": 72646,
       "metadata_status": "verified",
       "metadata_checked_date": "2026-11-29",
       "metadata_source_url": "https://api.github.com/repos/jingyaogong/minimind",
@@ -492,8 +466,8 @@
     {
       "repository": "alibaba/open-code-review",
       "url": "https://github.com/alibaba/open-code-review",
-      "stars": 57110,
-      "previous_stars": 56979,
+      "stars": 57156,
+      "previous_stars": 57110,
       "metadata_status": "verified",
       "metadata_checked_date": "2026-11-29",
       "metadata_source_url": "https://api.github.com/repos/alibaba/open-code-review",
@@ -520,8 +494,8 @@
     {
       "repository": "zhaoxuya520/reverse-skill",
       "url": "https://github.com/zhaoxuya520/reverse-skill",
-      "stars": 45416,
-      "previous_stars": 45351,
+      "stars": 45430,
+      "previous_stars": 45416,
       "metadata_status": "verified",
       "metadata_checked_date": "2026-11-29",
       "metadata_source_url": "https://api.github.com/repos/zhaoxuya520/reverse-skill",
@@ -530,7 +504,7 @@
       "previous_merged_pr_count": 1,
       "currently_eligible": true,
       "contributor_position": 6,
-      "previous_contributor_position": 8,
+      "previous_contributor_position": 6,
       "graph_contributor_commit_count": 10,
       "previous_graph_contributor_commit_count": 10,
       "rank_checked_date": "2026-11-29",
@@ -548,24 +522,24 @@
     {
       "repository": "storytold/craft-anything",
       "url": "https://github.com/storytold/craft-anything",
-      "stars": 45313,
-      "previous_stars": 44884,
+      "stars": 45459,
+      "previous_stars": 45313,
       "metadata_status": "verified",
       "metadata_checked_date": "2026-11-29",
       "metadata_source_url": "https://api.github.com/repos/storytold/craft-anything",
       "default_branch": "main",
-      "merged_pr_count": 262,
-      "previous_merged_pr_count": 261,
+      "merged_pr_count": 269,
+      "previous_merged_pr_count": 262,
       "currently_eligible": true,
       "contributor_position": 1,
       "previous_contributor_position": 1,
-      "graph_contributor_commit_count": 288,
-      "previous_graph_contributor_commit_count": 287,
+      "graph_contributor_commit_count": 321,
+      "previous_graph_contributor_commit_count": 288,
       "rank_checked_date": "2026-11-29",
       "rank_status": "freshly_verified",
       "rank_source_url": "https://github.com/storytold/craft-anything/graphs/contributors?all=1",
       "rank_evidence_source": "contributor-ranks-2026-11-29.json",
-      "default_branch_author_commit_count": 281,
+      "default_branch_author_commit_count": 322,
       "default_branch_author_commit_status": "verified",
       "default_branch_author_commit_source": "author-commits-refresh-2026-11-29.json",
       "private": false,
@@ -576,8 +550,8 @@
     {
       "repository": "AgriciDaniel/claude-seo",
       "url": "https://github.com/AgriciDaniel/claude-seo",
-      "stars": 33140,
-      "previous_stars": 32941,
+      "stars": 33187,
+      "previous_stars": 33140,
       "metadata_status": "verified",
       "metadata_checked_date": "2026-11-29",
       "metadata_source_url": "https://api.github.com/repos/AgriciDaniel/claude-seo",
@@ -604,8 +578,8 @@
     {
       "repository": "QwenLM/qwen-code",
       "url": "https://github.com/QwenLM/qwen-code",
-      "stars": 31021,
-      "previous_stars": 30996,
+      "stars": 31026,
+      "previous_stars": 31021,
       "metadata_status": "verified",
       "metadata_checked_date": "2026-11-29",
       "metadata_source_url": "https://api.github.com/repos/QwenLM/qwen-code",
@@ -632,8 +606,8 @@
     {
       "repository": "huggingface/lerobot",
       "url": "https://github.com/huggingface/lerobot",
-      "stars": 29144,
-      "previous_stars": 29131,
+      "stars": 29147,
+      "previous_stars": 29144,
       "metadata_status": "verified",
       "metadata_checked_date": "2026-11-29",
       "metadata_source_url": "https://api.github.com/repos/huggingface/lerobot",
@@ -660,24 +634,24 @@
     {
       "repository": "milind-soni/OpenMausBot",
       "url": "https://github.com/milind-soni/OpenMausBot",
-      "stars": 28879,
-      "previous_stars": 28652,
+      "stars": 28956,
+      "previous_stars": 28879,
       "metadata_status": "verified",
       "metadata_checked_date": "2026-11-29",
       "metadata_source_url": "https://api.github.com/repos/milind-soni/OpenMausBot",
       "default_branch": "main",
-      "merged_pr_count": 191,
+      "merged_pr_count": 204,
       "previous_merged_pr_count": 191,
       "currently_eligible": true,
       "contributor_position": 7,
       "previous_contributor_position": 7,
-      "graph_contributor_commit_count": 255,
+      "graph_contributor_commit_count": 271,
       "previous_graph_contributor_commit_count": 255,
       "rank_checked_date": "2026-11-29",
       "rank_status": "freshly_verified",
       "rank_source_url": "https://github.com/milind-soni/OpenMausBot/graphs/contributors?all=1",
       "rank_evidence_source": "contributor-ranks-2026-11-29.json",
-      "default_branch_author_commit_count": 254,
+      "default_branch_author_commit_count": 270,
       "default_branch_author_commit_status": "verified",
       "default_branch_author_commit_source": "author-commits-refresh-2026-11-29.json",
       "private": false,
@@ -689,7 +663,7 @@
       "repository": "deepset-ai/haystack",
       "url": "https://github.com/deepset-ai/haystack",
       "stars": 27128,
-      "previous_stars": 27125,
+      "previous_stars": 27128,
       "metadata_status": "verified",
       "metadata_checked_date": "2026-11-29",
       "metadata_source_url": "https://api.github.com/repos/deepset-ai/haystack",
@@ -716,8 +690,8 @@
     {
       "repository": "serengil/deepface",
       "url": "https://github.com/serengil/deepface",
-      "stars": 23746,
-      "previous_stars": 23744,
+      "stars": 23747,
+      "previous_stars": 23746,
       "metadata_status": "verified",
       "metadata_checked_date": "2026-11-29",
       "metadata_source_url": "https://api.github.com/repos/serengil/deepface",
@@ -744,7 +718,7 @@
     {
       "repository": "recommenders-team/recommenders",
       "url": "https://github.com/recommenders-team/recommenders",
-      "stars": 22015,
+      "stars": 22016,
       "previous_stars": 22015,
       "metadata_status": "verified",
       "metadata_checked_date": "2026-11-29",
@@ -800,8 +774,8 @@
     {
       "repository": "google-deepmind/mujoco",
       "url": "https://github.com/google-deepmind/mujoco",
-      "stars": 18570,
-      "previous_stars": 18550,
+      "stars": 18579,
+      "previous_stars": 18570,
       "metadata_status": "verified",
       "metadata_checked_date": "2026-11-29",
       "metadata_source_url": "https://api.github.com/repos/google-deepmind/mujoco",
@@ -829,7 +803,7 @@
       "repository": "Unstructured-IO/unstructured",
       "url": "https://github.com/Unstructured-IO/unstructured",
       "stars": 15803,
-      "previous_stars": 15801,
+      "previous_stars": 15803,
       "metadata_status": "verified",
       "metadata_checked_date": "2026-11-29",
       "metadata_source_url": "https://api.github.com/repos/Unstructured-IO/unstructured",
@@ -856,8 +830,8 @@
     {
       "repository": "carla-simulator/carla",
       "url": "https://github.com/carla-simulator/carla",
-      "stars": 14724,
-      "previous_stars": 14720,
+      "stars": 14726,
+      "previous_stars": 14724,
       "metadata_status": "verified",
       "metadata_checked_date": "2026-11-29",
       "metadata_source_url": "https://api.github.com/repos/carla-simulator/carla",
@@ -884,8 +858,8 @@
     {
       "repository": "colmap/colmap",
       "url": "https://github.com/colmap/colmap",
-      "stars": 13322,
-      "previous_stars": 13317,
+      "stars": 13324,
+      "previous_stars": 13322,
       "metadata_status": "verified",
       "metadata_checked_date": "2026-11-29",
       "metadata_source_url": "https://api.github.com/repos/colmap/colmap",
@@ -913,7 +887,7 @@
       "repository": "kornia/kornia",
       "url": "https://github.com/kornia/kornia",
       "stars": 12456,
-      "previous_stars": 12450,
+      "previous_stars": 12456,
       "metadata_status": "verified",
       "metadata_checked_date": "2026-11-29",
       "metadata_source_url": "https://api.github.com/repos/kornia/kornia",
@@ -940,8 +914,8 @@
     {
       "repository": "Edge0-AI/Edge0",
       "url": "https://github.com/Edge0-AI/Edge0",
-      "stars": 10987,
-      "previous_stars": 10941,
+      "stars": 11000,
+      "previous_stars": 10987,
       "metadata_status": "verified",
       "metadata_checked_date": "2026-11-29",
       "metadata_source_url": "https://api.github.com/repos/Edge0-AI/Edge0",
@@ -969,7 +943,7 @@
       "repository": "betaflight/betaflight",
       "url": "https://github.com/betaflight/betaflight",
       "stars": 11845,
-      "previous_stars": 11842,
+      "previous_stars": 11845,
       "metadata_status": "verified",
       "metadata_checked_date": "2026-11-29",
       "metadata_source_url": "https://api.github.com/repos/betaflight/betaflight",
@@ -997,7 +971,7 @@
       "repository": "lucidrains/denoising-diffusion-pytorch",
       "url": "https://github.com/lucidrains/denoising-diffusion-pytorch",
       "stars": 10732,
-      "previous_stars": 10731,
+      "previous_stars": 10732,
       "metadata_status": "verified",
       "metadata_checked_date": "2026-11-29",
       "metadata_source_url": "https://api.github.com/repos/lucidrains/denoising-diffusion-pytorch",
@@ -1024,8 +998,8 @@
     {
       "repository": "tile-ai/tilelang",
       "url": "https://github.com/tile-ai/tilelang",
-      "stars": 9054,
-      "previous_stars": 9051,
+      "stars": 9055,
+      "previous_stars": 9054,
       "metadata_status": "verified",
       "metadata_checked_date": "2026-11-29",
       "metadata_source_url": "https://api.github.com/repos/tile-ai/tilelang",
@@ -1052,8 +1026,8 @@
     {
       "repository": "huami1314/GestaltX",
       "url": "https://github.com/huami1314/GestaltX",
-      "stars": 9107,
-      "previous_stars": 9075,
+      "stars": 9125,
+      "previous_stars": 9107,
       "metadata_status": "verified",
       "metadata_checked_date": "2026-11-29",
       "metadata_source_url": "https://api.github.com/repos/huami1314/GestaltX",
@@ -1080,8 +1054,8 @@
     {
       "repository": "JetBrains/thinkrail",
       "url": "https://github.com/JetBrains/thinkrail",
-      "stars": 8489,
-      "previous_stars": 8481,
+      "stars": 8491,
+      "previous_stars": 8489,
       "metadata_status": "verified",
       "metadata_checked_date": "2026-11-29",
       "metadata_source_url": "https://api.github.com/repos/JetBrains/thinkrail",
@@ -1108,8 +1082,8 @@
     {
       "repository": "ranxianglei/billion-context",
       "url": "https://github.com/ranxianglei/billion-context",
-      "stars": 8681,
-      "previous_stars": 8634,
+      "stars": 8703,
+      "previous_stars": 8681,
       "metadata_status": "verified",
       "metadata_checked_date": "2026-11-29",
       "metadata_source_url": "https://api.github.com/repos/ranxianglei/billion-context",
@@ -1136,19 +1110,19 @@
     {
       "repository": "mdiri-ai/SoduWork",
       "url": "https://github.com/mdiri-ai/SoduWork",
-      "stars": 9012,
-      "previous_stars": 8862,
+      "stars": 9087,
+      "previous_stars": 9012,
       "metadata_status": "verified",
       "metadata_checked_date": "2026-11-29",
       "metadata_source_url": "https://api.github.com/repos/mdiri-ai/SoduWork",
       "default_branch": "main",
       "merged_pr_count": 24,
-      "previous_merged_pr_count": 23,
+      "previous_merged_pr_count": 24,
       "currently_eligible": true,
       "contributor_position": 10,
-      "previous_contributor_position": 12,
+      "previous_contributor_position": 10,
       "graph_contributor_commit_count": 30,
-      "previous_graph_contributor_commit_count": 27,
+      "previous_graph_contributor_commit_count": 30,
       "rank_checked_date": "2026-11-29",
       "rank_status": "freshly_verified",
       "rank_source_url": "https://github.com/mdiri-ai/SoduWork/graphs/contributors?all=1",
@@ -1165,7 +1139,7 @@
       "repository": "openMVG/openMVG",
       "url": "https://github.com/openMVG/openMVG",
       "stars": 6612,
-      "previous_stars": 6610,
+      "previous_stars": 6612,
       "metadata_status": "verified",
       "metadata_checked_date": "2026-11-29",
       "metadata_source_url": "https://api.github.com/repos/openMVG/openMVG",
@@ -1192,8 +1166,8 @@
     {
       "repository": "Eigenwise/atomic-agents",
       "url": "https://github.com/Eigenwise/atomic-agents",
-      "stars": 6350,
-      "previous_stars": 6349,
+      "stars": 6351,
+      "previous_stars": 6350,
       "metadata_status": "verified",
       "metadata_checked_date": "2026-11-29",
       "metadata_source_url": "https://api.github.com/repos/Eigenwise/atomic-agents",
@@ -1249,7 +1223,7 @@
       "repository": "rasbt/mlxtend",
       "url": "https://github.com/rasbt/mlxtend",
       "stars": 5194,
-      "previous_stars": 5195,
+      "previous_stars": 5194,
       "metadata_status": "verified",
       "metadata_checked_date": "2026-11-29",
       "metadata_source_url": "https://api.github.com/repos/rasbt/mlxtend",
@@ -1276,24 +1250,24 @@
     {
       "repository": "NVIDIA/SkillEvaluator",
       "url": "https://github.com/NVIDIA/SkillEvaluator",
-      "stars": 4650,
-      "previous_stars": 4618,
+      "stars": 4666,
+      "previous_stars": 4650,
       "metadata_status": "verified",
       "metadata_checked_date": "2026-11-29",
       "metadata_source_url": "https://api.github.com/repos/NVIDIA/SkillEvaluator",
       "default_branch": "main",
-      "merged_pr_count": 40,
+      "merged_pr_count": 42,
       "previous_merged_pr_count": 40,
       "currently_eligible": true,
       "contributor_position": 4,
       "previous_contributor_position": 4,
-      "graph_contributor_commit_count": 40,
+      "graph_contributor_commit_count": 42,
       "previous_graph_contributor_commit_count": 40,
       "rank_checked_date": "2026-11-29",
       "rank_status": "freshly_verified",
       "rank_source_url": "https://github.com/NVIDIA/SkillEvaluator/graphs/contributors?all=1",
       "rank_evidence_source": "contributor-ranks-2026-11-29.json",
-      "default_branch_author_commit_count": 40,
+      "default_branch_author_commit_count": 42,
       "default_branch_author_commit_status": "verified",
       "default_branch_author_commit_source": "author-commits-refresh-2026-11-29.json",
       "private": false,
@@ -1304,8 +1278,8 @@
     {
       "repository": "simplexai-labs/linger",
       "url": "https://github.com/simplexai-labs/linger",
-      "stars": 5314,
-      "previous_stars": 5166,
+      "stars": 5358,
+      "previous_stars": 5314,
       "metadata_status": "verified",
       "metadata_checked_date": "2026-11-29",
       "metadata_source_url": "https://api.github.com/repos/simplexai-labs/linger",
@@ -1361,7 +1335,7 @@
       "repository": "petercorke/robotics-toolbox-python",
       "url": "https://github.com/petercorke/robotics-toolbox-python",
       "stars": 3605,
-      "previous_stars": 3602,
+      "previous_stars": 3605,
       "metadata_status": "verified",
       "metadata_checked_date": "2026-11-29",
       "metadata_source_url": "https://api.github.com/repos/petercorke/robotics-toolbox-python",
@@ -1388,8 +1362,8 @@
     {
       "repository": "leggedrobotics/rsl_rl",
       "url": "https://github.com/leggedrobotics/rsl_rl",
-      "stars": 3170,
-      "previous_stars": 3169,
+      "stars": 3171,
+      "previous_stars": 3170,
       "metadata_status": "verified",
       "metadata_checked_date": "2026-11-29",
       "metadata_source_url": "https://api.github.com/repos/leggedrobotics/rsl_rl",
@@ -1416,8 +1390,8 @@
     {
       "repository": "elalish/manifold",
       "url": "https://github.com/elalish/manifold",
-      "stars": 2451,
-      "previous_stars": 2449,
+      "stars": 2452,
+      "previous_stars": 2451,
       "metadata_status": "verified",
       "metadata_checked_date": "2026-11-29",
       "metadata_source_url": "https://api.github.com/repos/elalish/manifold",
@@ -1444,8 +1418,8 @@
     {
       "repository": "agentes-chat/agentes-chat",
       "url": "https://github.com/agentes-chat/agentes-chat",
-      "stars": 2105,
-      "previous_stars": 2086,
+      "stars": 2108,
+      "previous_stars": 2105,
       "metadata_status": "verified",
       "metadata_checked_date": "2026-11-29",
       "metadata_source_url": "https://api.github.com/repos/agentes-chat/agentes-chat",
@@ -1473,7 +1447,7 @@
       "repository": "pypose/pypose",
       "url": "https://github.com/pypose/pypose",
       "stars": 1621,
-      "previous_stars": 1622,
+      "previous_stars": 1621,
       "metadata_status": "verified",
       "metadata_checked_date": "2026-11-29",
       "metadata_source_url": "https://api.github.com/repos/pypose/pypose",
@@ -1501,7 +1475,7 @@
       "repository": "geomstats/geomstats",
       "url": "https://github.com/geomstats/geomstats",
       "stars": 1538,
-      "previous_stars": 1539,
+      "previous_stars": 1538,
       "metadata_status": "verified",
       "metadata_checked_date": "2026-11-29",
       "metadata_source_url": "https://api.github.com/repos/geomstats/geomstats",
@@ -1556,8 +1530,8 @@
     {
       "repository": "TensorBlock/awesome-mcp-servers",
       "url": "https://github.com/TensorBlock/awesome-mcp-servers",
-      "stars": 1177,
-      "previous_stars": 1167,
+      "stars": 1179,
+      "previous_stars": 1177,
       "metadata_status": "verified",
       "metadata_checked_date": "2026-11-29",
       "metadata_source_url": "https://api.github.com/repos/TensorBlock/awesome-mcp-servers",
@@ -1684,7 +1658,7 @@
       "rank_checked_date": null,
       "rank_status": "retained_prior_evidence",
       "rank_source_url": "https://github.com/interfere-inc/landmines/graphs/contributors?all=1",
-      "rank_evidence_source": "https://github.com/Afloat16/Afloat16/blob/a4a73d9c8ae6769c8aa23f6e245f9d34dc2d02d5/docs/profile-refresh-2026-11-28.json",
+      "rank_evidence_source": "https://github.com/Afloat16/Afloat16/blob/7742d57cbc98ed44482917c2dff1624cca8d5bfe/docs/profile-refresh-2026-11-29.json",
       "default_branch_author_commit_count": 11,
       "default_branch_author_commit_status": "verified",
       "default_branch_author_commit_source": "author-commits-refresh-2026-11-29.json",
@@ -1712,7 +1686,7 @@
       "rank_checked_date": "2026-11-05",
       "rank_status": "retained_prior_evidence",
       "rank_source_url": "https://github.com/dfki-ric/pytransform3d/graphs/contributors?all=1",
-      "rank_evidence_source": "https://github.com/Afloat16/Afloat16/blob/a4a73d9c8ae6769c8aa23f6e245f9d34dc2d02d5/docs/profile-refresh-2026-11-28.json",
+      "rank_evidence_source": "https://github.com/Afloat16/Afloat16/blob/7742d57cbc98ed44482917c2dff1624cca8d5bfe/docs/profile-refresh-2026-11-29.json",
       "default_branch_author_commit_count": 6,
       "default_branch_author_commit_status": "verified",
       "default_branch_author_commit_source": "author-commits-refresh-2026-11-29.json",
@@ -1725,7 +1699,7 @@
       "repository": "naver/roma",
       "url": "https://github.com/naver/roma",
       "stars": 649,
-      "previous_stars": 650,
+      "previous_stars": 649,
       "metadata_status": "verified",
       "metadata_checked_date": "2026-11-29",
       "metadata_source_url": "https://api.github.com/repos/naver/roma",
@@ -1740,7 +1714,7 @@
       "rank_checked_date": "2026-11-05",
       "rank_status": "retained_prior_evidence",
       "rank_source_url": "https://github.com/naver/roma/graphs/contributors?all=1",
-      "rank_evidence_source": "https://github.com/Afloat16/Afloat16/blob/a4a73d9c8ae6769c8aa23f6e245f9d34dc2d02d5/docs/profile-refresh-2026-11-28.json",
+      "rank_evidence_source": "https://github.com/Afloat16/Afloat16/blob/7742d57cbc98ed44482917c2dff1624cca8d5bfe/docs/profile-refresh-2026-11-29.json",
       "default_branch_author_commit_count": 4,
       "default_branch_author_commit_status": "verified",
       "default_branch_author_commit_source": "author-commits-refresh-2026-11-29.json",
@@ -1768,7 +1742,7 @@
       "rank_checked_date": "2026-11-05",
       "rank_status": "retained_prior_evidence",
       "rank_source_url": "https://github.com/lucidrains/rectified-flow-pytorch/graphs/contributors?all=1",
-      "rank_evidence_source": "https://github.com/Afloat16/Afloat16/blob/a4a73d9c8ae6769c8aa23f6e245f9d34dc2d02d5/docs/profile-refresh-2026-11-28.json",
+      "rank_evidence_source": "https://github.com/Afloat16/Afloat16/blob/7742d57cbc98ed44482917c2dff1624cca8d5bfe/docs/profile-refresh-2026-11-29.json",
       "default_branch_author_commit_count": 1,
       "default_branch_author_commit_status": "verified",
       "default_branch_author_commit_source": "author-commits-refresh-2026-11-29.json",
@@ -1796,7 +1770,7 @@
       "rank_checked_date": "2026-11-05",
       "rank_status": "retained_prior_evidence",
       "rank_source_url": "https://github.com/neka-nat/kinpy/graphs/contributors?all=1",
-      "rank_evidence_source": "https://github.com/Afloat16/Afloat16/blob/a4a73d9c8ae6769c8aa23f6e245f9d34dc2d02d5/docs/profile-refresh-2026-11-28.json",
+      "rank_evidence_source": "https://github.com/Afloat16/Afloat16/blob/7742d57cbc98ed44482917c2dff1624cca8d5bfe/docs/profile-refresh-2026-11-29.json",
       "default_branch_author_commit_count": 3,
       "default_branch_author_commit_status": "verified",
       "default_branch_author_commit_source": "author-commits-refresh-2026-11-29.json",
@@ -1824,7 +1798,7 @@
       "rank_checked_date": "2026-11-05",
       "rank_status": "retained_prior_evidence",
       "rank_source_url": "https://github.com/danijar/elements/graphs/contributors?all=1",
-      "rank_evidence_source": "https://github.com/Afloat16/Afloat16/blob/a4a73d9c8ae6769c8aa23f6e245f9d34dc2d02d5/docs/profile-refresh-2026-11-28.json",
+      "rank_evidence_source": "https://github.com/Afloat16/Afloat16/blob/7742d57cbc98ed44482917c2dff1624cca8d5bfe/docs/profile-refresh-2026-11-29.json",
       "default_branch_author_commit_count": 2,
       "default_branch_author_commit_status": "verified",
       "default_branch_author_commit_source": "author-commits-refresh-2026-11-29.json",
@@ -1852,7 +1826,7 @@
       "rank_checked_date": "2026-11-05",
       "rank_status": "retained_prior_evidence",
       "rank_source_url": "https://github.com/stephane-caron/qpmpc/graphs/contributors?all=1",
-      "rank_evidence_source": "https://github.com/Afloat16/Afloat16/blob/a4a73d9c8ae6769c8aa23f6e245f9d34dc2d02d5/docs/profile-refresh-2026-11-28.json",
+      "rank_evidence_source": "https://github.com/Afloat16/Afloat16/blob/7742d57cbc98ed44482917c2dff1624cca8d5bfe/docs/profile-refresh-2026-11-29.json",
       "default_branch_author_commit_count": 5,
       "default_branch_author_commit_status": "verified",
       "default_branch_author_commit_source": "author-commits-refresh-2026-11-29.json",
@@ -1866,7 +1840,7 @@
       "url": "https://github.com/microsoft/onnxruntime",
       "stars": null,
       "previous_stars": null,
-      "metadata_status": "unavailable",
+      "metadata_status": "metadata_unavailable",
       "metadata_checked_date": "2026-11-29",
       "metadata_source_url": "https://api.github.com/repos/microsoft/onnxruntime",
       "default_branch": "main",
@@ -1880,7 +1854,7 @@
       "rank_checked_date": "2026-11-17",
       "rank_status": "retained_prior_evidence",
       "rank_source_url": "https://github.com/microsoft/onnxruntime/graphs/contributors?all=1",
-      "rank_evidence_source": "https://github.com/Afloat16/Afloat16/blob/a4a73d9c8ae6769c8aa23f6e245f9d34dc2d02d5/docs/profile-refresh-2026-11-28.json",
+      "rank_evidence_source": "https://github.com/Afloat16/Afloat16/blob/7742d57cbc98ed44482917c2dff1624cca8d5bfe/docs/profile-refresh-2026-11-29.json",
       "default_branch_author_commit_count": 4,
       "default_branch_author_commit_status": "historically_verified_unavailable",
       "default_branch_author_commit_source": "author-commits-refresh-2026-11-29.json",
@@ -1890,7 +1864,7 @@
       "repository": "OpenRLHF/OpenRLHF",
       "url": "https://github.com/OpenRLHF/OpenRLHF",
       "stars": 10189,
-      "previous_stars": 10188,
+      "previous_stars": 10189,
       "metadata_status": "verified",
       "metadata_checked_date": "2026-11-29",
       "metadata_source_url": "https://api.github.com/repos/OpenRLHF/OpenRLHF",
@@ -1917,8 +1891,8 @@
     {
       "repository": "stablyai/orca",
       "url": "https://github.com/stablyai/orca",
-      "stars": 144025,
-      "previous_stars": 142997,
+      "stars": 144493,
+      "previous_stars": 144025,
       "metadata_status": "verified",
       "metadata_checked_date": "2026-11-29",
       "metadata_source_url": "https://api.github.com/repos/stablyai/orca",
@@ -1928,7 +1902,7 @@
       "currently_eligible": true,
       "contributor_position": 18,
       "previous_contributor_position": 18,
-      "graph_contributor_commit_count": 70,
+      "graph_contributor_commit_count": 71,
       "previous_graph_contributor_commit_count": 70,
       "rank_checked_date": "2026-11-29",
       "rank_status": "freshly_verified",
@@ -1945,8 +1919,8 @@
     {
       "repository": "opensetlabs/openset-llm",
       "url": "https://github.com/opensetlabs/openset-llm",
-      "stars": 2350,
-      "previous_stars": 2256,
+      "stars": 2425,
+      "previous_stars": 2350,
       "metadata_status": "verified",
       "metadata_checked_date": "2026-11-29",
       "metadata_source_url": "https://api.github.com/repos/opensetlabs/openset-llm",
@@ -1973,8 +1947,8 @@
     {
       "repository": "Lightning-AI/pytorch-lightning",
       "url": "https://github.com/Lightning-AI/pytorch-lightning",
-      "stars": 31474,
-      "previous_stars": 31466,
+      "stars": 31475,
+      "previous_stars": 31474,
       "metadata_status": "verified",
       "metadata_checked_date": "2026-11-29",
       "metadata_source_url": "https://api.github.com/repos/Lightning-AI/pytorch-lightning",
@@ -2002,18 +1976,18 @@
       "repository": "argosopentech/argos-translate",
       "url": "https://github.com/argosopentech/argos-translate",
       "stars": 6698,
-      "previous_stars": null,
+      "previous_stars": 6698,
       "metadata_status": "verified",
       "metadata_checked_date": "2026-11-29",
       "metadata_source_url": "https://api.github.com/repos/argosopentech/argos-translate",
       "default_branch": "master",
       "merged_pr_count": 3,
-      "previous_merged_pr_count": 0,
+      "previous_merged_pr_count": 3,
       "currently_eligible": true,
       "contributor_position": 12,
-      "previous_contributor_position": null,
+      "previous_contributor_position": 12,
       "graph_contributor_commit_count": 3,
-      "previous_graph_contributor_commit_count": null,
+      "previous_graph_contributor_commit_count": 3,
       "rank_checked_date": "2026-11-29",
       "rank_status": "freshly_verified",
       "rank_source_url": "https://github.com/argosopentech/argos-translate/graphs/contributors?all=1",
@@ -2031,8 +2005,8 @@
     "snapshot_date": "2026-11-29",
     "timezone": "Asia/Shanghai",
     "user": "Afloat16",
-    "baseline_commit": "a4a73d9c8ae6769c8aa23f6e245f9d34dc2d02d5",
-    "baseline_source": "https://github.com/Afloat16/Afloat16/blob/a4a73d9c8ae6769c8aa23f6e245f9d34dc2d02d5/docs/profile-refresh-2026-11-28.json",
+    "baseline_commit": "7742d57cbc98ed44482917c2dff1624cca8d5bfe",
+    "baseline_source": "https://github.com/Afloat16/Afloat16/blob/7742d57cbc98ed44482917c2dff1624cca8d5bfe/docs/profile-refresh-2026-11-29.json",
     "scope": "Same 16 selected public non-fork owned software repositories; profile repository excluded. Numeric-only verification; project descriptions and card order unchanged.",
     "software_count": 16,
     "stars": 42,
@@ -2060,7 +2034,7 @@
         "head_source_url": "https://api.github.com/repos/Afloat16/anti-rea-forge/git/ref/heads/main",
         "checked_date": "2026-11-29",
         "commit_count_verification": "Exact default-branch head rechecked and identical to pinned preceding verified history; reachable-history count retained for the immutable head.",
-        "baseline_source": "https://github.com/Afloat16/Afloat16/blob/a4a73d9c8ae6769c8aa23f6e245f9d34dc2d02d5/docs/profile-refresh-2026-11-28.json"
+        "baseline_source": "https://github.com/Afloat16/Afloat16/blob/7742d57cbc98ed44482917c2dff1624cca8d5bfe/docs/profile-refresh-2026-11-29.json"
       },
       {
         "full_name": "Afloat16/AI-Memory-Book",
@@ -2082,7 +2056,7 @@
         "head_source_url": "https://api.github.com/repos/Afloat16/AI-Memory-Book/git/ref/heads/main",
         "checked_date": "2026-11-29",
         "commit_count_verification": "Exact default-branch head rechecked and identical to pinned preceding verified history; reachable-history count retained for the immutable head.",
-        "baseline_source": "https://github.com/Afloat16/Afloat16/blob/a4a73d9c8ae6769c8aa23f6e245f9d34dc2d02d5/docs/profile-refresh-2026-11-28.json"
+        "baseline_source": "https://github.com/Afloat16/Afloat16/blob/7742d57cbc98ed44482917c2dff1624cca8d5bfe/docs/profile-refresh-2026-11-29.json"
       },
       {
         "full_name": "Afloat16/research-to-fix",
@@ -2104,7 +2078,7 @@
         "head_source_url": "https://api.github.com/repos/Afloat16/research-to-fix/git/ref/heads/main",
         "checked_date": "2026-11-29",
         "commit_count_verification": "Exact default-branch head rechecked and identical to pinned preceding verified history; reachable-history count retained for the immutable head.",
-        "baseline_source": "https://github.com/Afloat16/Afloat16/blob/a4a73d9c8ae6769c8aa23f6e245f9d34dc2d02d5/docs/profile-refresh-2026-11-28.json"
+        "baseline_source": "https://github.com/Afloat16/Afloat16/blob/7742d57cbc98ed44482917c2dff1624cca8d5bfe/docs/profile-refresh-2026-11-29.json"
       },
       {
         "full_name": "Afloat16/colmap-model-audit",
@@ -2126,7 +2100,7 @@
         "head_source_url": "https://api.github.com/repos/Afloat16/colmap-model-audit/git/ref/heads/main",
         "checked_date": "2026-11-29",
         "commit_count_verification": "Exact default-branch head rechecked and identical to pinned preceding verified history; reachable-history count retained for the immutable head.",
-        "baseline_source": "https://github.com/Afloat16/Afloat16/blob/a4a73d9c8ae6769c8aa23f6e245f9d34dc2d02d5/docs/profile-refresh-2026-11-28.json"
+        "baseline_source": "https://github.com/Afloat16/Afloat16/blob/7742d57cbc98ed44482917c2dff1624cca8d5bfe/docs/profile-refresh-2026-11-29.json"
       },
       {
         "full_name": "Afloat16/ai-dev-steward",
@@ -2148,7 +2122,7 @@
         "head_source_url": "https://api.github.com/repos/Afloat16/ai-dev-steward/git/ref/heads/main",
         "checked_date": "2026-11-29",
         "commit_count_verification": "Exact default-branch head rechecked and identical to pinned preceding verified history; reachable-history count retained for the immutable head.",
-        "baseline_source": "https://github.com/Afloat16/Afloat16/blob/a4a73d9c8ae6769c8aa23f6e245f9d34dc2d02d5/docs/profile-refresh-2026-11-28.json"
+        "baseline_source": "https://github.com/Afloat16/Afloat16/blob/7742d57cbc98ed44482917c2dff1624cca8d5bfe/docs/profile-refresh-2026-11-29.json"
       },
       {
         "full_name": "Afloat16/debate-direction",
@@ -2170,7 +2144,7 @@
         "head_source_url": "https://api.github.com/repos/Afloat16/debate-direction/git/ref/heads/main",
         "checked_date": "2026-11-29",
         "commit_count_verification": "Exact default-branch head rechecked and identical to pinned preceding verified history; reachable-history count retained for the immutable head.",
-        "baseline_source": "https://github.com/Afloat16/Afloat16/blob/a4a73d9c8ae6769c8aa23f6e245f9d34dc2d02d5/docs/profile-refresh-2026-11-28.json"
+        "baseline_source": "https://github.com/Afloat16/Afloat16/blob/7742d57cbc98ed44482917c2dff1624cca8d5bfe/docs/profile-refresh-2026-11-29.json"
       },
       {
         "full_name": "Afloat16/agent-action-notifier",
@@ -2192,7 +2166,7 @@
         "head_source_url": "https://api.github.com/repos/Afloat16/agent-action-notifier/git/ref/heads/main",
         "checked_date": "2026-11-29",
         "commit_count_verification": "Exact default-branch head rechecked and identical to pinned preceding verified history; reachable-history count retained for the immutable head.",
-        "baseline_source": "https://github.com/Afloat16/Afloat16/blob/a4a73d9c8ae6769c8aa23f6e245f9d34dc2d02d5/docs/profile-refresh-2026-11-28.json"
+        "baseline_source": "https://github.com/Afloat16/Afloat16/blob/7742d57cbc98ed44482917c2dff1624cca8d5bfe/docs/profile-refresh-2026-11-29.json"
       },
       {
         "full_name": "Afloat16/modeldock",
@@ -2214,7 +2188,7 @@
         "head_source_url": "https://api.github.com/repos/Afloat16/modeldock/git/ref/heads/main",
         "checked_date": "2026-11-29",
         "commit_count_verification": "Exact default-branch head rechecked and identical to pinned preceding verified history; reachable-history count retained for the immutable head.",
-        "baseline_source": "https://github.com/Afloat16/Afloat16/blob/a4a73d9c8ae6769c8aa23f6e245f9d34dc2d02d5/docs/profile-refresh-2026-11-28.json"
+        "baseline_source": "https://github.com/Afloat16/Afloat16/blob/7742d57cbc98ed44482917c2dff1624cca8d5bfe/docs/profile-refresh-2026-11-29.json"
       },
       {
         "full_name": "Afloat16/pose-convention-bridge",
@@ -2236,7 +2210,7 @@
         "head_source_url": "https://api.github.com/repos/Afloat16/pose-convention-bridge/git/ref/heads/main",
         "checked_date": "2026-11-29",
         "commit_count_verification": "Exact default-branch head rechecked and identical to pinned preceding verified history; reachable-history count retained for the immutable head.",
-        "baseline_source": "https://github.com/Afloat16/Afloat16/blob/a4a73d9c8ae6769c8aa23f6e245f9d34dc2d02d5/docs/profile-refresh-2026-11-28.json"
+        "baseline_source": "https://github.com/Afloat16/Afloat16/blob/7742d57cbc98ed44482917c2dff1624cca8d5bfe/docs/profile-refresh-2026-11-29.json"
       },
       {
         "full_name": "Afloat16/jev-mcp",
@@ -2258,7 +2232,7 @@
         "head_source_url": "https://api.github.com/repos/Afloat16/jev-mcp/git/ref/heads/main",
         "checked_date": "2026-11-29",
         "commit_count_verification": "Exact default-branch head rechecked and identical to pinned preceding verified history; reachable-history count retained for the immutable head.",
-        "baseline_source": "https://github.com/Afloat16/Afloat16/blob/a4a73d9c8ae6769c8aa23f6e245f9d34dc2d02d5/docs/profile-refresh-2026-11-28.json"
+        "baseline_source": "https://github.com/Afloat16/Afloat16/blob/7742d57cbc98ed44482917c2dff1624cca8d5bfe/docs/profile-refresh-2026-11-29.json"
       },
       {
         "full_name": "Afloat16/llm-handshake",
@@ -2280,7 +2254,7 @@
         "head_source_url": "https://api.github.com/repos/Afloat16/llm-handshake/git/ref/heads/main",
         "checked_date": "2026-11-29",
         "commit_count_verification": "Exact default-branch head rechecked and identical to pinned preceding verified history; reachable-history count retained for the immutable head.",
-        "baseline_source": "https://github.com/Afloat16/Afloat16/blob/a4a73d9c8ae6769c8aa23f6e245f9d34dc2d02d5/docs/profile-refresh-2026-11-28.json"
+        "baseline_source": "https://github.com/Afloat16/Afloat16/blob/7742d57cbc98ed44482917c2dff1624cca8d5bfe/docs/profile-refresh-2026-11-29.json"
       },
       {
         "full_name": "Afloat16/bag-timeline-audit",
@@ -2302,7 +2276,7 @@
         "head_source_url": "https://api.github.com/repos/Afloat16/bag-timeline-audit/git/ref/heads/main",
         "checked_date": "2026-11-29",
         "commit_count_verification": "Exact default-branch head rechecked and identical to pinned preceding verified history; reachable-history count retained for the immutable head.",
-        "baseline_source": "https://github.com/Afloat16/Afloat16/blob/a4a73d9c8ae6769c8aa23f6e245f9d34dc2d02d5/docs/profile-refresh-2026-11-28.json"
+        "baseline_source": "https://github.com/Afloat16/Afloat16/blob/7742d57cbc98ed44482917c2dff1624cca8d5bfe/docs/profile-refresh-2026-11-29.json"
       },
       {
         "full_name": "Afloat16/recontrail",
@@ -2324,7 +2298,7 @@
         "head_source_url": "https://api.github.com/repos/Afloat16/recontrail/git/ref/heads/main",
         "checked_date": "2026-11-29",
         "commit_count_verification": "Exact default-branch head rechecked and identical to pinned preceding verified history; reachable-history count retained for the immutable head.",
-        "baseline_source": "https://github.com/Afloat16/Afloat16/blob/a4a73d9c8ae6769c8aa23f6e245f9d34dc2d02d5/docs/profile-refresh-2026-11-28.json"
+        "baseline_source": "https://github.com/Afloat16/Afloat16/blob/7742d57cbc98ed44482917c2dff1624cca8d5bfe/docs/profile-refresh-2026-11-29.json"
       },
       {
         "full_name": "Afloat16/sse-toolcall-audit",
@@ -2346,7 +2320,7 @@
         "head_source_url": "https://api.github.com/repos/Afloat16/sse-toolcall-audit/git/ref/heads/main",
         "checked_date": "2026-11-29",
         "commit_count_verification": "Exact default-branch head rechecked and identical to pinned preceding verified history; reachable-history count retained for the immutable head.",
-        "baseline_source": "https://github.com/Afloat16/Afloat16/blob/a4a73d9c8ae6769c8aa23f6e245f9d34dc2d02d5/docs/profile-refresh-2026-11-28.json"
+        "baseline_source": "https://github.com/Afloat16/Afloat16/blob/7742d57cbc98ed44482917c2dff1624cca8d5bfe/docs/profile-refresh-2026-11-29.json"
       },
       {
         "full_name": "Afloat16/tf-route-audit",
@@ -2368,7 +2342,7 @@
         "head_source_url": "https://api.github.com/repos/Afloat16/tf-route-audit/git/ref/heads/main",
         "checked_date": "2026-11-29",
         "commit_count_verification": "Exact default-branch head rechecked and identical to pinned preceding verified history; reachable-history count retained for the immutable head.",
-        "baseline_source": "https://github.com/Afloat16/Afloat16/blob/a4a73d9c8ae6769c8aa23f6e245f9d34dc2d02d5/docs/profile-refresh-2026-11-28.json"
+        "baseline_source": "https://github.com/Afloat16/Afloat16/blob/7742d57cbc98ed44482917c2dff1624cca8d5bfe/docs/profile-refresh-2026-11-29.json"
       },
       {
         "full_name": "Afloat16/tooltrace-audit",
@@ -2390,7 +2364,7 @@
         "head_source_url": "https://api.github.com/repos/Afloat16/tooltrace-audit/git/ref/heads/main",
         "checked_date": "2026-11-29",
         "commit_count_verification": "Exact default-branch head rechecked and identical to pinned preceding verified history; reachable-history count retained for the immutable head.",
-        "baseline_source": "https://github.com/Afloat16/Afloat16/blob/a4a73d9c8ae6769c8aa23f6e245f9d34dc2d02d5/docs/profile-refresh-2026-11-28.json"
+        "baseline_source": "https://github.com/Afloat16/Afloat16/blob/7742d57cbc98ed44482917c2dff1624cca8d5bfe/docs/profile-refresh-2026-11-29.json"
       }
     ],
     "versions": [
@@ -2455,316 +2429,337 @@
   },
   "new_merged_since_baseline": [
     {
-      "repository": "argosopentech/argos-translate",
-      "number": 554,
-      "url": "https://github.com/argosopentech/argos-translate/pull/554",
-      "source_url": "https://api.github.com/repos/argosopentech/argos-translate/pulls/554",
+      "repository": "milind-soni/OpenMausBot",
+      "number": 7046,
+      "url": "https://github.com/milind-soni/OpenMausBot/pull/7046",
+      "source_url": "https://api.github.com/repos/milind-soni/OpenMausBot/pulls/7046",
       "author": "Afloat16",
       "merged": true,
       "state": "closed",
-      "merge_commit_sha": "18b08f4593fb3c0609cab9ada16ebfacbea1a19d",
-      "title": "perf: reuse repeated paragraph translations within a request",
-      "base_ref": "master",
-      "checked_date": "2026-11-29",
-      "merged_date": "2026-11-28",
-      "verification_status": "fresh_direct_pr_check"
-    },
-    {
-      "repository": "argosopentech/argos-translate",
-      "number": 555,
-      "url": "https://github.com/argosopentech/argos-translate/pull/555",
-      "source_url": "https://api.github.com/repos/argosopentech/argos-translate/pulls/555",
-      "author": "Afloat16",
-      "merged": true,
-      "state": "closed",
-      "merge_commit_sha": "5d65831325b9a7971431e532d2e8c98e0c577090",
-      "title": "fix: remove target language prefixes from every translated sentence",
-      "base_ref": "master",
-      "checked_date": "2026-11-29",
-      "merged_date": "2026-11-28",
-      "verification_status": "fresh_direct_pr_check"
-    },
-    {
-      "repository": "argosopentech/argos-translate",
-      "number": 556,
-      "url": "https://github.com/argosopentech/argos-translate/pull/556",
-      "source_url": "https://api.github.com/repos/argosopentech/argos-translate/pulls/556",
-      "author": "Afloat16",
-      "merged": true,
-      "state": "closed",
-      "merge_commit_sha": "f309e005ba71c5be43be5eb801e9e3536a963480",
-      "title": "fix: distinguish model versions in the download cache",
-      "base_ref": "master",
-      "checked_date": "2026-11-29",
-      "merged_date": "2026-11-28",
-      "verification_status": "fresh_direct_pr_check"
-    },
-    {
-      "repository": "mdiri-ai/SoduWork",
-      "number": 1339,
-      "url": "https://github.com/mdiri-ai/SoduWork/pull/1339",
-      "source_url": "https://api.github.com/repos/mdiri-ai/SoduWork/pulls/1339",
-      "author": "Afloat16",
-      "merged": true,
-      "state": "closed",
-      "merge_commit_sha": "3fc9e6ef16a1c80f7c37c41f4d6939f03db568b7",
-      "title": "fix(client): retry local ZIP creation after failed writes",
+      "merge_commit_sha": "f6909a088e83ab846b9644e0956541049548f54e",
+      "title": "perf(bot-link): coalesce completed-result acknowledgment saves",
       "base_ref": "main",
       "checked_date": "2026-11-29",
-      "merged_date": "2026-11-28",
+      "merged_date": "2026-11-29",
+      "verification_status": "fresh_direct_pr_check"
+    },
+    {
+      "repository": "milind-soni/OpenMausBot",
+      "number": 7378,
+      "url": "https://github.com/milind-soni/OpenMausBot/pull/7378",
+      "source_url": "https://api.github.com/repos/milind-soni/OpenMausBot/pulls/7378",
+      "author": "Afloat16",
+      "merged": true,
+      "state": "closed",
+      "merge_commit_sha": "913b8427c4de7dfeb32ec6f17926ef1d02554c33",
+      "title": "fix(skill-burger): preserve simultaneous input renames",
+      "base_ref": "main",
+      "checked_date": "2026-11-29",
+      "merged_date": "2026-11-29",
+      "verification_status": "fresh_direct_pr_check"
+    },
+    {
+      "repository": "milind-soni/OpenMausBot",
+      "number": 7386,
+      "url": "https://github.com/milind-soni/OpenMausBot/pull/7386",
+      "source_url": "https://api.github.com/repos/milind-soni/OpenMausBot/pulls/7386",
+      "author": "Afloat16",
+      "merged": true,
+      "state": "closed",
+      "merge_commit_sha": "ce9652743796cb0ef9eae6dc3c81f5dabe0c2972",
+      "title": "fix(network): share the LAN listener with tailnet IPv4 addresses",
+      "base_ref": "main",
+      "checked_date": "2026-11-29",
+      "merged_date": "2026-11-29",
+      "verification_status": "fresh_direct_pr_check"
+    },
+    {
+      "repository": "milind-soni/OpenMausBot",
+      "number": 7414,
+      "url": "https://github.com/milind-soni/OpenMausBot/pull/7414",
+      "source_url": "https://api.github.com/repos/milind-soni/OpenMausBot/pulls/7414",
+      "author": "Afloat16",
+      "merged": true,
+      "state": "closed",
+      "merge_commit_sha": "6e6e38e48a35a1081d5ee9247d21c1161c38eb1f",
+      "title": "fix(skill-burger): retain browser changes in saved workflows",
+      "base_ref": "main",
+      "checked_date": "2026-11-29",
+      "merged_date": "2026-11-29",
+      "verification_status": "fresh_direct_pr_check"
+    },
+    {
+      "repository": "milind-soni/OpenMausBot",
+      "number": 7417,
+      "url": "https://github.com/milind-soni/OpenMausBot/pull/7417",
+      "source_url": "https://api.github.com/repos/milind-soni/OpenMausBot/pulls/7417",
+      "author": "Afloat16",
+      "merged": true,
+      "state": "closed",
+      "merge_commit_sha": "0a8c2a5a786bce77b9ee6358380b16d5e4b90ff5",
+      "title": "fix(skill-burger): preserve outputs when teammates change",
+      "base_ref": "main",
+      "checked_date": "2026-11-29",
+      "merged_date": "2026-11-29",
+      "verification_status": "fresh_direct_pr_check"
+    },
+    {
+      "repository": "milind-soni/OpenMausBot",
+      "number": 7418,
+      "url": "https://github.com/milind-soni/OpenMausBot/pull/7418",
+      "source_url": "https://api.github.com/repos/milind-soni/OpenMausBot/pulls/7418",
+      "author": "Afloat16",
+      "merged": true,
+      "state": "closed",
+      "merge_commit_sha": "bf3f6d2958683b89cea5999da8f130014ff6276f",
+      "title": "fix(skill-burger): continue after all delegation parts are skipped",
+      "base_ref": "main",
+      "checked_date": "2026-11-29",
+      "merged_date": "2026-11-29",
+      "verification_status": "fresh_direct_pr_check"
+    },
+    {
+      "repository": "milind-soni/OpenMausBot",
+      "number": 7421,
+      "url": "https://github.com/milind-soni/OpenMausBot/pull/7421",
+      "source_url": "https://api.github.com/repos/milind-soni/OpenMausBot/pulls/7421",
+      "author": "Afloat16",
+      "merged": true,
+      "state": "closed",
+      "merge_commit_sha": "97487fcb71095acc7179f929d6a3ef7665482231",
+      "title": "fix(skill-burger): wait for running cloud commands before continuing",
+      "base_ref": "main",
+      "checked_date": "2026-11-29",
+      "merged_date": "2026-11-29",
+      "verification_status": "fresh_direct_pr_check"
+    },
+    {
+      "repository": "milind-soni/OpenMausBot",
+      "number": 7422,
+      "url": "https://github.com/milind-soni/OpenMausBot/pull/7422",
+      "source_url": "https://api.github.com/repos/milind-soni/OpenMausBot/pulls/7422",
+      "author": "Afloat16",
+      "merged": true,
+      "state": "closed",
+      "merge_commit_sha": "c26d24fe5db7362077883effd43bec7a05d757ee",
+      "title": "fix(skill-burger): pipe current results into delegation messages",
+      "base_ref": "main",
+      "checked_date": "2026-11-29",
+      "merged_date": "2026-11-29",
+      "verification_status": "fresh_direct_pr_check"
+    },
+    {
+      "repository": "milind-soni/OpenMausBot",
+      "number": 7425,
+      "url": "https://github.com/milind-soni/OpenMausBot/pull/7425",
+      "source_url": "https://api.github.com/repos/milind-soni/OpenMausBot/pulls/7425",
+      "author": "Afloat16",
+      "merged": true,
+      "state": "closed",
+      "merge_commit_sha": "c909bdc4b89d37d306b2023efc05e5fbdc98339d",
+      "title": "fix(skill-burger): preserve consultation and work modes",
+      "base_ref": "main",
+      "checked_date": "2026-11-29",
+      "merged_date": "2026-11-29",
+      "verification_status": "fresh_direct_pr_check"
+    },
+    {
+      "repository": "milind-soni/OpenMausBot",
+      "number": 7430,
+      "url": "https://github.com/milind-soni/OpenMausBot/pull/7430",
+      "source_url": "https://api.github.com/repos/milind-soni/OpenMausBot/pulls/7430",
+      "author": "Afloat16",
+      "merged": true,
+      "state": "closed",
+      "merge_commit_sha": "7188c30302c3a532204010377ee50de033731b46",
+      "title": "fix(skill-burger): remove nested steps with their case",
+      "base_ref": "main",
+      "checked_date": "2026-11-29",
+      "merged_date": "2026-11-29",
+      "verification_status": "fresh_direct_pr_check"
+    },
+    {
+      "repository": "milind-soni/OpenMausBot",
+      "number": 7890,
+      "url": "https://github.com/milind-soni/OpenMausBot/pull/7890",
+      "source_url": "https://api.github.com/repos/milind-soni/OpenMausBot/pulls/7890",
+      "author": "Afloat16",
+      "merged": true,
+      "state": "closed",
+      "merge_commit_sha": "04de6ea9700ff8dba5886f67d6599d16656de134",
+      "title": "perf(memory): snapshot only selected team search results",
+      "base_ref": "main",
+      "checked_date": "2026-11-29",
+      "merged_date": "2026-11-29",
+      "verification_status": "fresh_direct_pr_check"
+    },
+    {
+      "repository": "milind-soni/OpenMausBot",
+      "number": 7893,
+      "url": "https://github.com/milind-soni/OpenMausBot/pull/7893",
+      "source_url": "https://api.github.com/repos/milind-soni/OpenMausBot/pulls/7893",
+      "author": "Afloat16",
+      "merged": true,
+      "state": "closed",
+      "merge_commit_sha": "4dfe8febf6cca1192045dae04f0cc663284fab12",
+      "title": "fix(memory): accept later stated occurrences of quoted evidence",
+      "base_ref": "main",
+      "checked_date": "2026-11-29",
+      "merged_date": "2026-11-29",
+      "verification_status": "fresh_direct_pr_check"
+    },
+    {
+      "repository": "milind-soni/OpenMausBot",
+      "number": 7896,
+      "url": "https://github.com/milind-soni/OpenMausBot/pull/7896",
+      "source_url": "https://api.github.com/repos/milind-soni/OpenMausBot/pulls/7896",
+      "author": "Afloat16",
+      "merged": true,
+      "state": "closed",
+      "merge_commit_sha": "6dd0bcf95c6ff6fc838dfdfde392708a51fef65f",
+      "title": "fix(zip): complete partial metadata reads before parsing",
+      "base_ref": "main",
+      "checked_date": "2026-11-29",
+      "merged_date": "2026-11-29",
+      "verification_status": "fresh_direct_pr_check"
+    },
+    {
+      "repository": "NVIDIA/SkillEvaluator",
+      "number": 904,
+      "url": "https://github.com/NVIDIA/SkillEvaluator/pull/904",
+      "source_url": "https://api.github.com/repos/NVIDIA/SkillEvaluator/pulls/904",
+      "author": "Afloat16",
+      "merged": true,
+      "state": "closed",
+      "merge_commit_sha": "86f1f141586261e66946791e4bf66e509b336360",
+      "title": "perf(inference): read only the finding context preview",
+      "base_ref": "main",
+      "checked_date": "2026-11-29",
+      "merged_date": "2026-11-29",
+      "verification_status": "fresh_direct_pr_check"
+    },
+    {
+      "repository": "NVIDIA/SkillEvaluator",
+      "number": 912,
+      "url": "https://github.com/NVIDIA/SkillEvaluator/pull/912",
+      "source_url": "https://api.github.com/repos/NVIDIA/SkillEvaluator/pulls/912",
+      "author": "Afloat16",
+      "merged": true,
+      "state": "closed",
+      "merge_commit_sha": "f97416c41918be6cebf4551d465b478fcb98a3be",
+      "title": "perf(tier3): stream staged baseline file hashes",
+      "base_ref": "main",
+      "checked_date": "2026-11-29",
+      "merged_date": "2026-11-29",
       "verification_status": "fresh_direct_pr_check"
     },
     {
       "repository": "storytold/craft-anything",
-      "number": 2500,
-      "url": "https://github.com/storytold/craft-anything/pull/2500",
-      "source_url": "https://api.github.com/repos/storytold/craft-anything/pulls/2500",
+      "number": 2218,
+      "url": "https://github.com/storytold/craft-anything/pull/2218",
+      "source_url": "https://api.github.com/repos/storytold/craft-anything/pulls/2218",
       "author": "Afloat16",
       "merged": true,
       "state": "closed",
-      "merge_commit_sha": "db8984db47f275ef0467922df4cc0f2f0a9ef03a",
-      "title": "Keep damaged project conversations before saving over them (R2.9)",
+      "merge_commit_sha": "f468ba0f8ce9010d1f5e0bea539ba0471b1e4ae6",
+      "title": "Report unreadable website study inventories (R2.7)",
+      "base_ref": "main",
+      "checked_date": "2026-11-29",
+      "merged_date": "2026-11-29",
+      "verification_status": "fresh_direct_pr_check"
+    },
+    {
+      "repository": "storytold/craft-anything",
+      "number": 2224,
+      "url": "https://github.com/storytold/craft-anything/pull/2224",
+      "source_url": "https://api.github.com/repos/storytold/craft-anything/pulls/2224",
+      "author": "Afloat16",
+      "merged": true,
+      "state": "closed",
+      "merge_commit_sha": "8d97f59e89dc4d03af2f89bd61a947163a17b151",
+      "title": "Respect requested website language in rebuild checks",
+      "base_ref": "main",
+      "checked_date": "2026-11-29",
+      "merged_date": "2026-11-29",
+      "verification_status": "fresh_direct_pr_check"
+    },
+    {
+      "repository": "storytold/craft-anything",
+      "number": 2361,
+      "url": "https://github.com/storytold/craft-anything/pull/2361",
+      "source_url": "https://api.github.com/repos/storytold/craft-anything/pulls/2361",
+      "author": "Afloat16",
+      "merged": true,
+      "state": "closed",
+      "merge_commit_sha": "4048c1d9b1ca38ef4a9d4389d0cd24e9a2f60468",
+      "title": "Recognize seven additional GGUF weight layouts (R3.12)",
+      "base_ref": "main",
+      "checked_date": "2026-11-29",
+      "merged_date": "2026-11-29",
+      "verification_status": "fresh_direct_pr_check"
+    },
+    {
+      "repository": "storytold/craft-anything",
+      "number": 2512,
+      "url": "https://github.com/storytold/craft-anything/pull/2512",
+      "source_url": "https://api.github.com/repos/storytold/craft-anything/pulls/2512",
+      "author": "Afloat16",
+      "merged": true,
+      "state": "closed",
+      "merge_commit_sha": "4e44d18778d0e60970ccd4d98db7e215b1c702e5",
+      "title": "Keep a check's recovery guidance after retrying (R2.9)",
+      "base_ref": "main",
+      "checked_date": "2026-11-29",
+      "merged_date": "2026-11-29",
+      "verification_status": "fresh_direct_pr_check"
+    },
+    {
+      "repository": "storytold/craft-anything",
+      "number": 2513,
+      "url": "https://github.com/storytold/craft-anything/pull/2513",
+      "source_url": "https://api.github.com/repos/storytold/craft-anything/pulls/2513",
+      "author": "Afloat16",
+      "merged": true,
+      "state": "closed",
+      "merge_commit_sha": "8fb20b4b5b76c1e4b12bd4468521e9e5872c54c8",
+      "title": "Reject oversized conversation saves before making recovery copies (R2.9)",
+      "base_ref": "main",
+      "checked_date": "2026-11-29",
+      "merged_date": "2026-11-29",
+      "verification_status": "fresh_direct_pr_check"
+    },
+    {
+      "repository": "storytold/craft-anything",
+      "number": 2516,
+      "url": "https://github.com/storytold/craft-anything/pull/2516",
+      "source_url": "https://api.github.com/repos/storytold/craft-anything/pulls/2516",
+      "author": "Afloat16",
+      "merged": true,
+      "state": "closed",
+      "merge_commit_sha": "6135cd20f1bc757afeb589b00ce728e1f5357d30",
+      "title": "Keep inbox replies saved until delivery is confirmed (R2.9)",
+      "base_ref": "main",
+      "checked_date": "2026-11-29",
+      "merged_date": "2026-11-29",
+      "verification_status": "fresh_direct_pr_check"
+    },
+    {
+      "repository": "storytold/craft-anything",
+      "number": 2520,
+      "url": "https://github.com/storytold/craft-anything/pull/2520",
+      "source_url": "https://api.github.com/repos/storytold/craft-anything/pulls/2520",
+      "author": "Afloat16",
+      "merged": true,
+      "state": "closed",
+      "merge_commit_sha": "c85aceaf6cc1029e1f0158a45fbc17aab131ba5e",
+      "title": "Keep inbox replies consistent during retries and refreshes (R2.9)",
       "base_ref": "main",
       "checked_date": "2026-11-29",
       "merged_date": "2026-11-29",
       "verification_status": "fresh_direct_pr_check"
     }
   ],
-  "representative_selection_additions": [
-    {
-      "repository": "argosopentech/argos-translate",
-      "name": "Argos Translate",
-      "selected_prs": [
-        {
-          "number": 555,
-          "title": "fix: remove target language prefixes from every translated sentence",
-          "url": "https://github.com/argosopentech/argos-translate/pull/555",
-          "author": "Afloat16",
-          "merged": true,
-          "merged_date": "2026-11-28",
-          "merge_commit_sha": "5d65831325b9a7971431e532d2e8c98e0c577090",
-          "checked_date": "2026-11-29",
-          "metadata_source_url": "https://api.github.com/repos/argosopentech/argos-translate/pulls/555",
-          "files_source_url": "https://api.github.com/repos/argosopentech/argos-translate/pulls/555/files?per_page=100&page=1",
-          "file_count": 2,
-          "expected_changed_file_count": 2,
-          "files_complete": true,
-          "production_summary": "Each sentence hypothesis removes one leading token only when it exactly equals the configured target_prefix. This happens before joining token lists and decoding. Slicing avoids mutating model-owned hypotheses, subsequent literal occurrences are preserved, and the old decoded-string character-prefix removal is deleted.",
-          "committed_regression_summary": "Committed tests feed CTranslate2-shaped deterministic hypotheses through apply_packaged_translation. They cover multiple sentences, one/three hypotheses, configured/no prefix, exact-leading-token matching, later literal occurrences, absent prefixes, empty sequences, cumulative scores and input immutability.",
-          "changed_files": [
-            {
-              "path": "argostranslate/translate.py",
-              "status": "modified",
-              "additions": 8,
-              "deletions": 5,
-              "patch_present": true,
-              "blob_sha": "d6cb8b5b6aabbc2edc4374c80617b68e99302891",
-              "merged_file_url": "https://github.com/argosopentech/argos-translate/blob/5d65831325b9a7971431e532d2e8c98e0c577090/argostranslate/translate.py"
-            },
-            {
-              "path": "tests/test_translate.py",
-              "status": "modified",
-              "additions": 93,
-              "deletions": 0,
-              "patch_present": true,
-              "blob_sha": "1fb28c9f38e0a47499322b5af93a68dace66763f",
-              "merged_file_url": "https://github.com/argosopentech/argos-translate/blob/5d65831325b9a7971431e532d2e8c98e0c577090/tests/test_translate.py"
-            }
-          ]
-        },
-        {
-          "number": 556,
-          "title": "fix: distinguish model versions in the download cache",
-          "url": "https://github.com/argosopentech/argos-translate/pull/556",
-          "author": "Afloat16",
-          "merged": true,
-          "merged_date": "2026-11-28",
-          "merge_commit_sha": "f309e005ba71c5be43be5eb801e9e3536a963480",
-          "checked_date": "2026-11-29",
-          "metadata_source_url": "https://api.github.com/repos/argosopentech/argos-translate/pulls/556",
-          "files_source_url": "https://api.github.com/repos/argosopentech/argos-translate/pulls/556/files?per_page=100&page=1",
-          "file_count": 2,
-          "expected_changed_file_count": 2,
-          "files_complete": true,
-          "production_summary": "Download filenames include a SHA-256 digest of JSON metadata containing package code, package_version, argos_version and download links, alongside the existing language-pair package name. Different model metadata receives distinct cached archives, while repeated identical metadata reuses its own archive; unknown legacy unversioned archives are not reused.",
-          "committed_regression_summary": "Committed tests distinguish caches across package version, Argos version, links and model code, and verify same-metadata reuse. A real temporary archive install/update flow checks an upgrade from version 1.0 to 2.0 while the old download remains. Legacy-cache and arbitrary version-string tests verify that unknown prior archives are preserved and ignored.",
-          "changed_files": [
-            {
-              "path": "argostranslate/package.py",
-              "status": "modified",
-              "additions": 9,
-              "deletions": 1,
-              "patch_present": true,
-              "blob_sha": "2207f4b7edc332772fcf64ee596732dbfb4dbe7b",
-              "merged_file_url": "https://github.com/argosopentech/argos-translate/blob/f309e005ba71c5be43be5eb801e9e3536a963480/argostranslate/package.py"
-            },
-            {
-              "path": "tests/test_package.py",
-              "status": "modified",
-              "additions": 112,
-              "deletions": 0,
-              "patch_present": true,
-              "blob_sha": "f2b8e339ade19e44cb665338a9c45fa7ab09f97d",
-              "merged_file_url": "https://github.com/argosopentech/argos-translate/blob/f309e005ba71c5be43be5eb801e9e3536a963480/tests/test_package.py"
-            }
-          ]
-        }
-      ],
-      "engineering_en": "Remove exact sentence-leading language tokens before decoding, and key model downloads by package metadata, preventing leaked prefixes and stale archives during upgrades.",
-      "engineering_zh": "逐句移除精确匹配的起始目标语言标记，并按模型包元数据区分下载缓存，防止语言标记混入译文及升级时重用旧模型归档。",
-      "evidence": [
-        {
-          "kind": "merged_pr_metadata",
-          "pr": 554,
-          "url": "https://api.github.com/repos/argosopentech/argos-translate/pulls/554"
-        },
-        {
-          "kind": "production_and_regression_diff",
-          "pr": 554,
-          "url": "https://api.github.com/repos/argosopentech/argos-translate/pulls/554/files?per_page=100&page=1"
-        },
-        {
-          "kind": "merged_pr_metadata",
-          "pr": 555,
-          "url": "https://api.github.com/repos/argosopentech/argos-translate/pulls/555"
-        },
-        {
-          "kind": "production_and_regression_diff",
-          "pr": 555,
-          "url": "https://api.github.com/repos/argosopentech/argos-translate/pulls/555/files?per_page=100&page=1"
-        },
-        {
-          "kind": "merged_pr_metadata",
-          "pr": 556,
-          "url": "https://api.github.com/repos/argosopentech/argos-translate/pulls/556"
-        },
-        {
-          "kind": "production_and_regression_diff",
-          "pr": 556,
-          "url": "https://api.github.com/repos/argosopentech/argos-translate/pulls/556/files?per_page=100&page=1"
-        }
-      ],
-      "all_reviewed_prs": [
-        {
-          "number": 554,
-          "title": "perf: reuse repeated paragraph translations within a request",
-          "url": "https://github.com/argosopentech/argos-translate/pull/554",
-          "author": "Afloat16",
-          "merged": true,
-          "merged_date": "2026-11-28",
-          "merge_commit_sha": "18b08f4593fb3c0609cab9ada16ebfacbea1a19d",
-          "checked_date": "2026-11-29",
-          "metadata_source_url": "https://api.github.com/repos/argosopentech/argos-translate/pulls/554",
-          "files_source_url": "https://api.github.com/repos/argosopentech/argos-translate/pulls/554/files?per_page=100&page=1",
-          "file_count": 2,
-          "expected_changed_file_count": 2,
-          "files_complete": true,
-          "production_summary": "CachedTranslation first checks the current request's new_cache before the preceding request's cache, so repeated paragraphs within one request reuse their earlier translation. Existing hypothesis-count validation, paragraph occurrence order and score accumulation remain in the surrounding assembly path.",
-          "committed_regression_summary": "Committed deterministic call-count regressions cover one or three hypotheses, repeated paragraphs and blank lines, score/order preservation, reuse across requests, retention of only current-request cache entries and invalidation on changed hypothesis count.",
-          "changed_files": [
-            {
-              "path": "argostranslate/translate.py",
-              "status": "modified",
-              "additions": 3,
-              "deletions": 1,
-              "patch_present": true,
-              "blob_sha": "6a5948965bc5f5a6788a95277cb0be6525d85b8b",
-              "merged_file_url": "https://github.com/argosopentech/argos-translate/blob/18b08f4593fb3c0609cab9ada16ebfacbea1a19d/argostranslate/translate.py"
-            },
-            {
-              "path": "tests/test_translate.py",
-              "status": "modified",
-              "additions": 39,
-              "deletions": 1,
-              "patch_present": true,
-              "blob_sha": "003d0b2d503d7f5735b47b4de344b24bdaa50607",
-              "merged_file_url": "https://github.com/argosopentech/argos-translate/blob/18b08f4593fb3c0609cab9ada16ebfacbea1a19d/tests/test_translate.py"
-            }
-          ]
-        },
-        {
-          "number": 555,
-          "title": "fix: remove target language prefixes from every translated sentence",
-          "url": "https://github.com/argosopentech/argos-translate/pull/555",
-          "author": "Afloat16",
-          "merged": true,
-          "merged_date": "2026-11-28",
-          "merge_commit_sha": "5d65831325b9a7971431e532d2e8c98e0c577090",
-          "checked_date": "2026-11-29",
-          "metadata_source_url": "https://api.github.com/repos/argosopentech/argos-translate/pulls/555",
-          "files_source_url": "https://api.github.com/repos/argosopentech/argos-translate/pulls/555/files?per_page=100&page=1",
-          "file_count": 2,
-          "expected_changed_file_count": 2,
-          "files_complete": true,
-          "production_summary": "Each sentence hypothesis removes one leading token only when it exactly equals the configured target_prefix. This happens before joining token lists and decoding. Slicing avoids mutating model-owned hypotheses, subsequent literal occurrences are preserved, and the old decoded-string character-prefix removal is deleted.",
-          "committed_regression_summary": "Committed tests feed CTranslate2-shaped deterministic hypotheses through apply_packaged_translation. They cover multiple sentences, one/three hypotheses, configured/no prefix, exact-leading-token matching, later literal occurrences, absent prefixes, empty sequences, cumulative scores and input immutability.",
-          "changed_files": [
-            {
-              "path": "argostranslate/translate.py",
-              "status": "modified",
-              "additions": 8,
-              "deletions": 5,
-              "patch_present": true,
-              "blob_sha": "d6cb8b5b6aabbc2edc4374c80617b68e99302891",
-              "merged_file_url": "https://github.com/argosopentech/argos-translate/blob/5d65831325b9a7971431e532d2e8c98e0c577090/argostranslate/translate.py"
-            },
-            {
-              "path": "tests/test_translate.py",
-              "status": "modified",
-              "additions": 93,
-              "deletions": 0,
-              "patch_present": true,
-              "blob_sha": "1fb28c9f38e0a47499322b5af93a68dace66763f",
-              "merged_file_url": "https://github.com/argosopentech/argos-translate/blob/5d65831325b9a7971431e532d2e8c98e0c577090/tests/test_translate.py"
-            }
-          ]
-        },
-        {
-          "number": 556,
-          "title": "fix: distinguish model versions in the download cache",
-          "url": "https://github.com/argosopentech/argos-translate/pull/556",
-          "author": "Afloat16",
-          "merged": true,
-          "merged_date": "2026-11-28",
-          "merge_commit_sha": "f309e005ba71c5be43be5eb801e9e3536a963480",
-          "checked_date": "2026-11-29",
-          "metadata_source_url": "https://api.github.com/repos/argosopentech/argos-translate/pulls/556",
-          "files_source_url": "https://api.github.com/repos/argosopentech/argos-translate/pulls/556/files?per_page=100&page=1",
-          "file_count": 2,
-          "expected_changed_file_count": 2,
-          "files_complete": true,
-          "production_summary": "Download filenames include a SHA-256 digest of JSON metadata containing package code, package_version, argos_version and download links, alongside the existing language-pair package name. Different model metadata receives distinct cached archives, while repeated identical metadata reuses its own archive; unknown legacy unversioned archives are not reused.",
-          "committed_regression_summary": "Committed tests distinguish caches across package version, Argos version, links and model code, and verify same-metadata reuse. A real temporary archive install/update flow checks an upgrade from version 1.0 to 2.0 while the old download remains. Legacy-cache and arbitrary version-string tests verify that unknown prior archives are preserved and ignored.",
-          "changed_files": [
-            {
-              "path": "argostranslate/package.py",
-              "status": "modified",
-              "additions": 9,
-              "deletions": 1,
-              "patch_present": true,
-              "blob_sha": "2207f4b7edc332772fcf64ee596732dbfb4dbe7b",
-              "merged_file_url": "https://github.com/argosopentech/argos-translate/blob/f309e005ba71c5be43be5eb801e9e3536a963480/argostranslate/package.py"
-            },
-            {
-              "path": "tests/test_package.py",
-              "status": "modified",
-              "additions": 112,
-              "deletions": 0,
-              "patch_present": true,
-              "blob_sha": "f2b8e339ade19e44cb665338a9c45fa7ab09f97d",
-              "merged_file_url": "https://github.com/argosopentech/argos-translate/blob/f309e005ba71c5be43be5eb801e9e3536a963480/tests/test_package.py"
-            }
-          ]
-        }
-      ],
-      "selection_reason": "Select sentence-level target-prefix correctness and version-aware model download caching as complementary translation and package-lifecycle fixes. The repeated-paragraph cache improvement was also reviewed but is not added as a third example to preserve the existing row density.",
-      "limitations": [
-        "Tests were inspected, not rerun in this refresh.",
-        "Translation tests use deterministic model-shaped results; no actual inference latency or translation-quality benchmark is claimed.",
-        "Package tests use deterministic download bytes with real temporary archive installation/update paths; no new live-network validation is claimed."
-      ]
-    }
-  ],
+  "representative_selection_additions": [],
   "presentation": {
     "readme_structure_preserved": true,
     "project_cards_preserved": true,
@@ -2772,6 +2767,6 @@
     "representative_repository_count": 52,
     "representative_pr_count": 83,
     "date_format": "YYYY-MM-DD",
-    "svg_cache_version": 27
+    "svg_cache_version": 28
   }
 }

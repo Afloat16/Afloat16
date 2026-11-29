@@ -2,8 +2,8 @@
   "snapshot_date": "2026-11-29",
   "timezone": "Asia/Shanghai",
   "user": "Afloat16",
-  "baseline_commit": "a4a73d9c8ae6769c8aa23f6e245f9d34dc2d02d5",
-  "baseline_source": "https://github.com/Afloat16/Afloat16/blob/a4a73d9c8ae6769c8aa23f6e245f9d34dc2d02d5/docs/contributor-ranks-2026-11-28.json",
+  "baseline_commit": "7742d57cbc98ed44482917c2dff1624cca8d5bfe",
+  "baseline_source": "https://github.com/Afloat16/Afloat16/blob/7742d57cbc98ed44482917c2dff1624cca8d5bfe/docs/contributor-ranks-2026-11-29.json",
   "summary": {
     "status": "freshly_verified",
     "freshly_rechecked_eligible_repository_count": 53,
@@ -13,59 +13,38 @@
     "present_account_card_count": 44,
     "complete_displayed_list_absence_count": 9,
     "eligible_top30_direct_repository_count": 32,
-    "rank_changes": [
-      {
-        "repository": "DietrichGebert/ponytail",
-        "before": 32,
-        "after": 26
-      },
-      {
-        "repository": "mdiri-ai/SoduWork",
-        "before": 12,
-        "after": 10
-      },
-      {
-        "repository": "morluto/rea",
-        "before": 38,
-        "after": 37
-      },
-      {
-        "repository": "zhaoxuya520/reverse-skill",
-        "before": 8,
-        "after": 6
-      }
-    ],
+    "rank_changes": [],
     "graph_commit_changes": [
       {
-        "repository": "mdiri-ai/SoduWork",
-        "before": 27,
-        "after": 30
+        "repository": "milind-soni/OpenMausBot",
+        "before": 255,
+        "after": 271
       },
       {
-        "repository": "morluto/rea",
-        "before": 11,
-        "after": 12
+        "repository": "NVIDIA/SkillEvaluator",
+        "before": 40,
+        "after": 42
+      },
+      {
+        "repository": "stablyai/orca",
+        "before": 70,
+        "after": 71
       },
       {
         "repository": "storytold/craft-anything",
-        "before": 287,
-        "after": 288
+        "before": 288,
+        "after": 321
       }
     ],
-    "new_repository_observations": [
-      "argosopentech/argos-translate"
-    ],
-    "top30_entries": [
-      "argosopentech/argos-translate",
-      "DietrichGebert/ponytail"
-    ],
+    "new_repository_observations": [],
+    "top30_entries": [],
     "homepage_verification_date_range": [
       "2026-11-29"
     ]
   },
   "method": "Official GitHub Contributors pages, All / Commits / current default branch, observed rendered account cards. Absent-account conclusions require all displayed contributor positions to be loaded and observed. All page branches were matched against current repository metadata.",
   "notes": [
-    "All 53 eligible accepted-contribution repositories were freshly checked on 2026-11-29; no old rank observation was substituted.",
+    "All 53 eligible accepted-contribution repositories were freshly checked again on 2026-11-29 after the baseline commit; no old rank observation was substituted.",
     "GitHub graph commit counts, independently enumerated author commits, and directly merged author PR counts are distinct metrics. REST contributor ordering was not used.",
     "The nine absence checks cover eight complete 100-card displayed lists plus MiniMind’s complete 30-card list. A dash indicates absence from that displayed list, not absence of contribution."
   ],
@@ -110,7 +89,7 @@
       "graph_contributor_commit_count": 6,
       "status": "freshly_verified",
       "displayed_contributor_count": 46,
-      "observed_contributor_count": 18,
+      "observed_contributor_count": 16,
       "complete_displayed_list": false,
       "card_evidence": "Afloat16\nAfloat16\n's Commits\n6 commits\n#14",
       "settings_evidence": "Contributions per week to main, line counts have been omitted because commit count exceeds 10,000.\n\nPeriod: All",
@@ -191,7 +170,7 @@
       "graph_contributor_commit_count": 3,
       "status": "freshly_verified",
       "displayed_contributor_count": 34,
-      "observed_contributor_count": 14,
+      "observed_contributor_count": 16,
       "complete_displayed_list": false,
       "card_evidence": "Afloat16\nAfloat16\n's Commits\n3 commits\n264 ++\n8 --\n#12",
       "settings_evidence": "Contributions per week to master, excluding merge commits\n\nPeriod: All\nContributions: Commits",
@@ -201,9 +180,9 @@
         "commits": 3
       },
       "list_count_method": "Observed official UI list extent; absence requires every displayed position to be loaded and observed.",
-      "previous_contributor_position": null,
-      "previous_graph_contributor_commit_count": null,
-      "is_new_repository": true
+      "previous_contributor_position": 12,
+      "previous_graph_contributor_commit_count": 3,
+      "is_new_repository": false
     },
     {
       "repository": "betaflight/betaflight",
@@ -551,7 +530,7 @@
       "graph_contributor_commit_count": 2,
       "status": "freshly_verified",
       "displayed_contributor_count": 100,
-      "observed_contributor_count": 36,
+      "observed_contributor_count": 16,
       "complete_displayed_list": false,
       "card_evidence": "Afloat16\nAfloat16\n's Commits\n2 commits\n76 ++\n1 --\n#26",
       "settings_evidence": "Contributions per week to main, excluding merge commits\n\nPeriod: All\nContributions: Commits",
@@ -561,7 +540,7 @@
         "commits": 2
       },
       "list_count_method": "Observed official UI list extent; absence requires every displayed position to be loaded and observed.",
-      "previous_contributor_position": 32,
+      "previous_contributor_position": 26,
       "previous_graph_contributor_commit_count": 2,
       "is_new_repository": false
     },
@@ -713,7 +692,7 @@
       "graph_contributor_commit_count": 3,
       "status": "freshly_verified",
       "displayed_contributor_count": 100,
-      "observed_contributor_count": 24,
+      "observed_contributor_count": 16,
       "complete_displayed_list": false,
       "card_evidence": "Afloat16\nAfloat16\n's Commits\n3 commits\n67 ++\n17 --\n#65",
       "settings_evidence": "Contributions per week to main, excluding merge commits\n\nPeriod: All\nContributions: Commits",
@@ -1237,7 +1216,7 @@
       "graph_contributor_commit_count": 30,
       "status": "freshly_verified",
       "displayed_contributor_count": 62,
-      "observed_contributor_count": 16,
+      "observed_contributor_count": 14,
       "complete_displayed_list": false,
       "card_evidence": "Afloat16\nAfloat16\n's Commits\n30 commits\n1,933 ++\n111 --\n#10",
       "settings_evidence": "Contributions per week to main, excluding merge commits\n\nPeriod: All\nContributions: Commits",
@@ -1247,8 +1226,8 @@
         "commits": 30
       },
       "list_count_method": "Observed official UI list extent; absence requires every displayed position to be loaded and observed.",
-      "previous_contributor_position": 12,
-      "previous_graph_contributor_commit_count": 27,
+      "previous_contributor_position": 10,
+      "previous_graph_contributor_commit_count": 30,
       "is_new_repository": false
     },
     {
@@ -1387,17 +1366,17 @@
         "branch": "main"
       },
       "contributor_position": 7,
-      "graph_contributor_commit_count": 255,
+      "graph_contributor_commit_count": 271,
       "status": "freshly_verified",
       "displayed_contributor_count": 100,
       "observed_contributor_count": 12,
       "complete_displayed_list": false,
-      "card_evidence": "Afloat16\nAfloat16\n's Commits\n255 commits\n#7",
+      "card_evidence": "Afloat16\nAfloat16\n's Commits\n271 commits\n#7",
       "settings_evidence": "Contributions per week to main, line counts have been omitted because commit count exceeds 10,000.\n\nPeriod: All",
       "parsed_dom_account_card": {
         "login": "Afloat16",
         "position": 7,
-        "commits": 255
+        "commits": 271
       },
       "list_count_method": "Observed official UI list extent; absence requires every displayed position to be loaded and observed.",
       "previous_contributor_position": 7,
@@ -1427,8 +1406,8 @@
         "commits": 12
       },
       "list_count_method": "Observed official UI list extent; absence requires every displayed position to be loaded and observed.",
-      "previous_contributor_position": 38,
-      "previous_graph_contributor_commit_count": 11,
+      "previous_contributor_position": 37,
+      "previous_graph_contributor_commit_count": 12,
       "is_new_repository": false
     },
     {
@@ -1468,17 +1447,17 @@
         "branch": "main"
       },
       "contributor_position": 4,
-      "graph_contributor_commit_count": 40,
+      "graph_contributor_commit_count": 42,
       "status": "freshly_verified",
-      "displayed_contributor_count": 50,
+      "displayed_contributor_count": 52,
       "observed_contributor_count": 6,
       "complete_displayed_list": false,
-      "card_evidence": "Afloat16\nAfloat16\n's Commits\n40 commits\n5,582 ++\n294 --\n#4",
+      "card_evidence": "Afloat16\nAfloat16\n's Commits\n42 commits\n5,774 ++\n299 --\n#4",
       "settings_evidence": "Contributions per week to main, excluding merge commits\n\nPeriod: All\nContributions: Commits",
       "parsed_dom_account_card": {
         "login": "Afloat16",
         "position": 4,
-        "commits": 40
+        "commits": 42
       },
       "list_count_method": "Observed official UI list extent; absence requires every displayed position to be loaded and observed.",
       "previous_contributor_position": 4,
@@ -1525,7 +1504,7 @@
       "graph_contributor_commit_count": 2,
       "status": "freshly_verified",
       "displayed_contributor_count": 100,
-      "observed_contributor_count": 16,
+      "observed_contributor_count": 24,
       "complete_displayed_list": false,
       "card_evidence": "Afloat16\nAfloat16\n's Commits\n2 commits\n84 ++\n30 --\n#40",
       "settings_evidence": "Contributions per week to main, excluding merge commits\n\nPeriod: All\nContributions: Commits",
@@ -1792,17 +1771,17 @@
         "branch": "main"
       },
       "contributor_position": 18,
-      "graph_contributor_commit_count": 70,
+      "graph_contributor_commit_count": 71,
       "status": "freshly_verified",
       "displayed_contributor_count": 100,
       "observed_contributor_count": 22,
       "complete_displayed_list": false,
-      "card_evidence": "Afloat16\nAfloat16\n's Commits\n70 commits\n#18",
+      "card_evidence": "Afloat16\nAfloat16\n's Commits\n71 commits\n#18",
       "settings_evidence": "Contributions per week to main, line counts have been omitted because commit count exceeds 10,000.\n\nPeriod: All",
       "parsed_dom_account_card": {
         "login": "Afloat16",
         "position": 18,
-        "commits": 70
+        "commits": 71
       },
       "list_count_method": "Observed official UI list extent; absence requires every displayed position to be loaded and observed.",
       "previous_contributor_position": 18,
@@ -1819,21 +1798,21 @@
         "branch": "main"
       },
       "contributor_position": 1,
-      "graph_contributor_commit_count": 288,
+      "graph_contributor_commit_count": 321,
       "status": "freshly_verified",
       "displayed_contributor_count": 100,
       "observed_contributor_count": 6,
       "complete_displayed_list": false,
-      "card_evidence": "Afloat16\nAfloat16\n's Commits\n288 commits\n42,292 ++\n3,123 --\n#1",
+      "card_evidence": "Afloat16\nAfloat16\n's Commits\n321 commits\n50,779 ++\n7,902 --\n#1",
       "settings_evidence": "Contributions per week to main, excluding merge commits\n\nPeriod: All\nContributions: Commits",
       "parsed_dom_account_card": {
         "login": "Afloat16",
         "position": 1,
-        "commits": 288
+        "commits": 321
       },
       "list_count_method": "Observed official UI list extent; absence requires every displayed position to be loaded and observed.",
       "previous_contributor_position": 1,
-      "previous_graph_contributor_commit_count": 287,
+      "previous_graph_contributor_commit_count": 288,
       "is_new_repository": false
     },
     {
@@ -2155,7 +2134,7 @@
       "graph_contributor_commit_count": 9,
       "status": "freshly_verified",
       "displayed_contributor_count": 100,
-      "observed_contributor_count": 24,
+      "observed_contributor_count": 16,
       "complete_displayed_list": false,
       "card_evidence": "Afloat16\nAfloat16\n's Commits\n9 commits\n687 ++\n13 --\n#36",
       "settings_evidence": "Contributions per week to main, excluding merge commits\n\nPeriod: All\nContributions: Commits",
@@ -2318,7 +2297,7 @@
         "commits": 10
       },
       "list_count_method": "Observed official UI list extent; absence requires every displayed position to be loaded and observed.",
-      "previous_contributor_position": 8,
+      "previous_contributor_position": 6,
       "previous_graph_contributor_commit_count": 10,
       "is_new_repository": false
     }
