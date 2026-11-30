@@ -2,8 +2,8 @@
   "snapshot_date": "2026-11-30",
   "timezone": "Asia/Shanghai",
   "user": "Afloat16",
-  "baseline_commit": "d4ccda1e99d134d219c2b74f7e92835c2b31b1a3",
-  "baseline_source": "https://github.com/Afloat16/Afloat16/blob/d4ccda1e99d134d219c2b74f7e92835c2b31b1a3/docs/contributor-ranks-2026-11-29.json",
+  "baseline_commit": "d1a79d81b9e44dac338174e8c74bd848e2273536",
+  "baseline_source": "https://github.com/Afloat16/Afloat16/blob/d1a79d81b9e44dac338174e8c74bd848e2273536/docs/contributor-ranks-2026-11-30.json",
   "summary": {
     "status": "freshly_verified",
     "freshly_rechecked_eligible_repository_count": 53,
@@ -15,16 +15,21 @@
     "eligible_top30_direct_repository_count": 32,
     "rank_changes": [
       {
-        "repository": "google-deepmind/mujoco",
-        "before": 65,
-        "after": 69
+        "repository": "elalish/manifold",
+        "before": 6,
+        "after": 5
       }
     ],
     "graph_commit_changes": [
       {
         "repository": "elalish/manifold",
-        "before": 55,
-        "after": 56
+        "before": 56,
+        "after": 59
+      },
+      {
+        "repository": "thedotmack/claude-mem",
+        "before": 453,
+        "after": 462
       }
     ],
     "new_repository_observations": [],
@@ -35,23 +40,98 @@
   },
   "method": "Official GitHub Contributors pages, All / Commits / current default branch, observed rendered account cards. Absent-account conclusions require all displayed contributor positions to be loaded and observed. All page branches were matched against current repository metadata.",
   "notes": [
-    "All 53 eligible accepted-contribution repositories were freshly checked on 2026-11-30; no old rank observation was substituted.",
+    "All 53 eligible accepted-contribution repositories were freshly checked in this second 2026-11-30 refresh against baseline d1a79d81b9e44dac338174e8c74bd848e2273536; no old rank observation was substituted.",
     "GitHub graph commit counts, independently enumerated author commits, and directly merged author PR counts are distinct metrics. REST contributor ordering was not used.",
-    "The nine absence checks cover eight complete 100-card displayed lists plus MiniMind’s complete 30-card list. A dash indicates absence from that displayed list, not absence of contribution."
+    "The nine absence checks cover eight complete 100-card displayed lists plus MiniMind’s complete 30-card list. A dash indicates absence from that displayed list, not absence of contribution.",
+    "Initial automation waits and one partial list traversal were resolved through the rendered pages; all final repository observations are fresh and complete for their stated conclusions."
   ],
   "transient_browser_errors": [
     {
       "repository": "elalish/manifold",
       "checked_date": "2026-11-30",
-      "error": "Page.enable timed out.",
-      "recovery": "A fresh work tab in the same browser was used once; the official graph loaded and the account card was successfully observed.",
+      "error": "CDP operation exceeded its deadline before command dispatch while waiting for initial contributor headings.",
+      "error_type": "automation_wait_timeout",
+      "recovery": "Read the same page after its rendered contributor list became available. Subsequent waits used the rendered list-card selector. No prior rank was substituted.",
       "resolved": true
     },
     {
-      "repository": "milind-soni/OpenMausBot",
+      "repository": "thedotmack/claude-mem",
       "checked_date": "2026-11-30",
-      "error": "Page.enable timed out.",
-      "recovery": "A fresh work tab in the same browser was used once; the official graph loaded and the account card was successfully observed.",
+      "error": "Runtime.evaluate timed out while waiting for initial contributor headings.",
+      "error_type": "automation_wait_timeout",
+      "recovery": "Read the same page after its rendered contributor list became available. Subsequent waits used the rendered list-card selector. No prior rank was substituted.",
+      "resolved": true
+    },
+    {
+      "repository": "google-deepmind/mujoco",
+      "checked_date": "2026-11-30",
+      "error": "Playwright selector deadline exceeded while waiting for initial contributor headings.",
+      "error_type": "automation_wait_timeout",
+      "recovery": "Read the same page after its rendered contributor list became available. Subsequent waits used the rendered list-card selector. No prior rank was substituted.",
+      "resolved": true
+    },
+    {
+      "repository": "betaflight/betaflight",
+      "checked_date": "2026-11-30",
+      "error": "Playwright selector deadline exceeded while waiting for initial contributor headings.",
+      "error_type": "automation_wait_timeout",
+      "recovery": "Read the same page after its rendered contributor list became available. Subsequent waits used the rendered list-card selector. No prior rank was substituted.",
+      "resolved": true
+    },
+    {
+      "repository": "carla-simulator/carla",
+      "checked_date": "2026-11-30",
+      "error": "Playwright selector deadline exceeded while waiting for initial contributor headings.",
+      "error_type": "automation_wait_timeout",
+      "recovery": "Read the same page after its rendered contributor list became available. Subsequent waits used the rendered list-card selector. No prior rank was substituted.",
+      "resolved": true
+    },
+    {
+      "repository": "colmap/colmap",
+      "checked_date": "2026-11-30",
+      "error": "Playwright selector deadline exceeded while waiting for initial contributor headings.",
+      "error_type": "automation_wait_timeout",
+      "recovery": "Read the same page after its rendered contributor list became available. Subsequent waits used the rendered list-card selector. No prior rank was substituted.",
+      "resolved": true
+    },
+    {
+      "repository": "deepset-ai/haystack",
+      "checked_date": "2026-11-30",
+      "error": "Playwright selector deadline exceeded while waiting for initial contributor headings.",
+      "error_type": "automation_wait_timeout",
+      "recovery": "Read the same page after its rendered contributor list became available. Subsequent waits used the rendered list-card selector. No prior rank was substituted.",
+      "resolved": true
+    },
+    {
+      "repository": "Denys88/rl_games",
+      "checked_date": "2026-11-30",
+      "error": "Playwright selector deadline exceeded while waiting for initial contributor headings.",
+      "error_type": "automation_wait_timeout",
+      "recovery": "Read the same page after its rendered contributor list became available. Subsequent waits used the rendered list-card selector. No prior rank was substituted.",
+      "resolved": true
+    },
+    {
+      "repository": "DietrichGebert/ponytail",
+      "checked_date": "2026-11-30",
+      "error": "Playwright selector deadline exceeded while waiting for initial contributor headings.",
+      "error_type": "automation_wait_timeout",
+      "recovery": "Read the same page after its rendered contributor list became available. Subsequent waits used the rendered list-card selector. No prior rank was substituted.",
+      "resolved": true
+    },
+    {
+      "repository": "Edge0-AI/Edge0",
+      "checked_date": "2026-11-30",
+      "error": "Playwright selector deadline exceeded while waiting for initial contributor headings.",
+      "error_type": "automation_wait_timeout",
+      "recovery": "Read the same page after its rendered contributor list became available. Subsequent waits used the rendered list-card selector. No prior rank was substituted.",
+      "resolved": true
+    },
+    {
+      "repository": "huggingface/lerobot",
+      "checked_date": "2026-11-30",
+      "error": "Initial absence traversal observed 94 of 100 displayed positions.",
+      "error_type": "incomplete_initial_traversal",
+      "recovery": "Returned to the first displayed card and repeated the list traversal; all 100 positions were observed before recording absence.",
       "resolved": true
     }
   ],
@@ -96,7 +176,7 @@
       "graph_contributor_commit_count": 6,
       "status": "freshly_verified",
       "displayed_contributor_count": 46,
-      "observed_contributor_count": 18,
+      "observed_contributor_count": 16,
       "complete_displayed_list": false,
       "card_evidence": "Afloat16\nAfloat16\n's Commits\n6 commits\n#14",
       "settings_evidence": "Contributions per week to main, line counts have been omitted because commit count exceeds 10,000.\n\nPeriod: All",
@@ -150,7 +230,7 @@
       "graph_contributor_commit_count": 6,
       "status": "freshly_verified",
       "displayed_contributor_count": 100,
-      "observed_contributor_count": 16,
+      "observed_contributor_count": 24,
       "complete_displayed_list": false,
       "card_evidence": "Afloat16\nAfloat16\n's Commits\n6 commits\n462 ++\n14 --\n#20",
       "settings_evidence": "Contributions per week to main, excluding merge commits\n\nPeriod: All\nContributions: Commits",
@@ -591,7 +671,7 @@
       "graph_contributor_commit_count": 67,
       "status": "freshly_verified",
       "displayed_contributor_count": 62,
-      "observed_contributor_count": 6,
+      "observed_contributor_count": 10,
       "complete_displayed_list": false,
       "card_evidence": "Afloat16\nAfloat16\n's Commits\n67 commits\n8,441 ++\n463 --\n#4",
       "settings_evidence": "Contributions per week to main, excluding merge commits\n\nPeriod: All\nContributions: Commits",
@@ -614,22 +694,22 @@
         "contributions": "Commits",
         "branch": "master"
       },
-      "contributor_position": 6,
-      "graph_contributor_commit_count": 56,
+      "contributor_position": 5,
+      "graph_contributor_commit_count": 59,
       "status": "freshly_verified",
       "displayed_contributor_count": 100,
       "observed_contributor_count": 6,
       "complete_displayed_list": false,
-      "card_evidence": "Afloat16\nAfloat16\n's Commits\n56 commits\n5,360 ++\n526 --\n#6",
+      "card_evidence": "Afloat16\nAfloat16\n's Commits\n59 commits\n5,648 ++\n536 --\n#5",
       "settings_evidence": "Contributions per week to master, excluding merge commits\n\nPeriod: All\nContributions: Commits",
       "parsed_dom_account_card": {
         "login": "Afloat16",
-        "position": 6,
-        "commits": 56
+        "position": 5,
+        "commits": 59
       },
       "list_count_method": "Observed official UI list extent; absence requires every displayed position to be loaded and observed.",
       "previous_contributor_position": 6,
-      "previous_graph_contributor_commit_count": 55,
+      "previous_graph_contributor_commit_count": 56,
       "is_new_repository": false
     },
     {
@@ -645,7 +725,7 @@
       "graph_contributor_commit_count": 6,
       "status": "freshly_verified",
       "displayed_contributor_count": 88,
-      "observed_contributor_count": 16,
+      "observed_contributor_count": 14,
       "complete_displayed_list": false,
       "card_evidence": "Afloat16\nAfloat16\n's Commits\n6 commits\n#47",
       "settings_evidence": "Contributions per week to main, line counts have been omitted because commit count exceeds 10,000.\n\nPeriod: All",
@@ -672,7 +752,7 @@
       "graph_contributor_commit_count": 15,
       "status": "freshly_verified",
       "displayed_contributor_count": 24,
-      "observed_contributor_count": 6,
+      "observed_contributor_count": 8,
       "complete_displayed_list": false,
       "card_evidence": "Afloat16\nAfloat16\n's Commits\n15 commits\n1,444 ++\n75 --\n#2",
       "settings_evidence": "Contributions per week to master, excluding merge commits\n\nPeriod: All\nContributions: Commits",
@@ -709,7 +789,7 @@
         "commits": 3
       },
       "list_count_method": "Observed official UI list extent; absence requires every displayed position to be loaded and observed.",
-      "previous_contributor_position": 65,
+      "previous_contributor_position": 69,
       "previous_graph_contributor_commit_count": 3,
       "is_new_repository": false
     },
@@ -879,7 +959,7 @@
       "graph_contributor_commit_count": 5,
       "status": "freshly_verified",
       "displayed_contributor_count": 100,
-      "observed_contributor_count": 16,
+      "observed_contributor_count": 14,
       "complete_displayed_list": false,
       "card_evidence": "Afloat16\nAfloat16\n's Commits\n5 commits\n250 ++\n56 --\n#34",
       "settings_evidence": "Contributions per week to main, excluding merge commits\n\nPeriod: All\nContributions: Commits",
@@ -1016,7 +1096,7 @@
       "graph_contributor_commit_count": 36,
       "status": "freshly_verified",
       "displayed_contributor_count": 100,
-      "observed_contributor_count": 16,
+      "observed_contributor_count": 22,
       "complete_displayed_list": false,
       "card_evidence": "Afloat16\nAfloat16\n's Commits\n36 commits\n2,591 ++\n240 --\n#18",
       "settings_evidence": "Contributions per week to main, excluding merge commits\n\nPeriod: All\nContributions: Commits",
@@ -1511,7 +1591,7 @@
       "graph_contributor_commit_count": 2,
       "status": "freshly_verified",
       "displayed_contributor_count": 100,
-      "observed_contributor_count": 24,
+      "observed_contributor_count": 16,
       "complete_displayed_list": false,
       "card_evidence": "Afloat16\nAfloat16\n's Commits\n2 commits\n84 ++\n30 --\n#40",
       "settings_evidence": "Contributions per week to main, excluding merge commits\n\nPeriod: All\nContributions: Commits",
@@ -1781,7 +1861,7 @@
       "graph_contributor_commit_count": 71,
       "status": "freshly_verified",
       "displayed_contributor_count": 100,
-      "observed_contributor_count": 22,
+      "observed_contributor_count": 16,
       "complete_displayed_list": false,
       "card_evidence": "Afloat16\nAfloat16\n's Commits\n71 commits\n#18",
       "settings_evidence": "Contributions per week to main, line counts have been omitted because commit count exceeds 10,000.\n\nPeriod: All",
@@ -1958,17 +2038,17 @@
         "branch": "main"
       },
       "contributor_position": 3,
-      "graph_contributor_commit_count": 453,
+      "graph_contributor_commit_count": 462,
       "status": "freshly_verified",
       "displayed_contributor_count": 100,
       "observed_contributor_count": 6,
       "complete_displayed_list": false,
-      "card_evidence": "Afloat16\nAfloat16\n's Commits\n453 commits\n51,821 ++\n4,289 --\n#3",
+      "card_evidence": "Afloat16\nAfloat16\n's Commits\n462 commits\n52,883 ++\n4,333 --\n#3",
       "settings_evidence": "Contributions per week to main, excluding merge commits\n\nPeriod: All\nContributions: Commits",
       "parsed_dom_account_card": {
         "login": "Afloat16",
         "position": 3,
-        "commits": 453
+        "commits": 462
       },
       "list_count_method": "Observed official UI list extent; absence requires every displayed position to be loaded and observed.",
       "previous_contributor_position": 3,
