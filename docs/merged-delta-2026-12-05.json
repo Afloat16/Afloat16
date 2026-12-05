@@ -1,0 +1,257 @@
+{
+  "snapshot_date": "2026-12-05",
+  "timezone": "Asia/Shanghai",
+  "user": "Afloat16",
+  "baseline_snapshot": "2026-12-04",
+  "baseline_merged_pr_total": 2007,
+  "current_merged_pr_total": 2046,
+  "merged_pr_delta": 39,
+  "merged_repository_total": 62,
+  "query": "author:Afloat16 is:pr is:merged is:public -user:Afloat16 -org:Genesis-Embodied-AI merged:2026-12-05",
+  "search_returned": 39,
+  "grouped_repository_counts": {
+    "TensorBlock/awesome-mcp-servers": 3,
+    "Unstructured-IO/unstructured": 3,
+    "Shubhamsaboo/awesome-llm-apps": 33
+  },
+  "homepage_filter": "public upstream repositories with strictly more than 1,000 stars",
+  "star_snapshot_date": "2026-12-04",
+  "ranking_snapshot_date": "2026-12-04",
+  "verification_note": "Incremental GitHub search results for PRs merged on 2026-12-05. This file is a date-scoped delta, not a regenerated complete inventory; the complete identity and merge-SHA inventory and official contributor graph evidence remain in the 2026-12-04 snapshot. Displayed dates are YYYY-MM-DD only.",
+  "merged_prs": [
+    {
+      "repository": "TensorBlock/awesome-mcp-servers",
+      "url": "https://github.com/TensorBlock/awesome-mcp-servers/pull/7980",
+      "title": "Use Web2MD's stdio executable in generated client configs",
+      "merged_date": "2026-12-05"
+    },
+    {
+      "repository": "TensorBlock/awesome-mcp-servers",
+      "url": "https://github.com/TensorBlock/awesome-mcp-servers/pull/7989",
+      "title": "Use Hype Stack's stdio server in generated client configs",
+      "merged_date": "2026-12-05"
+    },
+    {
+      "repository": "TensorBlock/awesome-mcp-servers",
+      "url": "https://github.com/TensorBlock/awesome-mcp-servers/pull/7992",
+      "title": "Fix Kilo-Kit's stdio launch command",
+      "merged_date": "2026-12-05"
+    },
+    {
+      "repository": "Unstructured-IO/unstructured",
+      "url": "https://github.com/Unstructured-IO/unstructured/pull/4803",
+      "title": "fix(utils): handle empty token sequences in overlap analysis",
+      "merged_date": "2026-12-05"
+    },
+    {
+      "repository": "Unstructured-IO/unstructured",
+      "url": "https://github.com/Unstructured-IO/unstructured/pull/4796",
+      "title": "fix: isolate Vertex AI credentials within each embedding client",
+      "merged_date": "2026-12-05"
+    },
+    {
+      "repository": "Shubhamsaboo/awesome-llm-apps",
+      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1428",
+      "title": "perf(utility): count word frequencies in one pass",
+      "merged_date": "2026-12-05"
+    },
+    {
+      "repository": "Shubhamsaboo/awesome-llm-apps",
+      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1427",
+      "title": "fix(router): include conversation history in routed requests",
+      "merged_date": "2026-12-05"
+    },
+    {
+      "repository": "Shubhamsaboo/awesome-llm-apps",
+      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1426",
+      "title": "fix(thinkpath): validate generated paths before rendering",
+      "merged_date": "2026-12-05"
+    },
+    {
+      "repository": "Shubhamsaboo/awesome-llm-apps",
+      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1425",
+      "title": "fix(toonify): count literal token markers as data",
+      "merged_date": "2026-12-05"
+    },
+    {
+      "repository": "Shubhamsaboo/awesome-llm-apps",
+      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1424",
+      "title": "perf(voice-rag): batch embedding and vector uploads",
+      "merged_date": "2026-12-05"
+    },
+    {
+      "repository": "Shubhamsaboo/awesome-llm-apps",
+      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1423",
+      "title": "fix(rendering): select final images from multipart model streams",
+      "merged_date": "2026-12-05"
+    },
+    {
+      "repository": "Shubhamsaboo/awesome-llm-apps",
+      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1422",
+      "title": "fix(voice-tutorials): trim interrupted recordings by elapsed sample time",
+      "merged_date": "2026-12-05"
+    },
+    {
+      "repository": "Shubhamsaboo/awesome-llm-apps",
+      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1421",
+      "title": "fix(career-coach): reuse existing ADK conversation sessions",
+      "merged_date": "2026-12-05"
+    },
+    {
+      "repository": "Shubhamsaboo/awesome-llm-apps",
+      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1420",
+      "title": "fix(podcast-scheduler): recover all interrupted executions at startup",
+      "merged_date": "2026-12-05"
+    },
+    {
+      "repository": "Shubhamsaboo/awesome-llm-apps",
+      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1419",
+      "title": "fix(critique-loop): retain successful candidates after partial failures",
+      "merged_date": "2026-12-05"
+    },
+    {
+      "repository": "Shubhamsaboo/awesome-llm-apps",
+      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1418",
+      "title": "fix(adk-calculator): preserve input expression meaning",
+      "merged_date": "2026-12-05"
+    },
+    {
+      "repository": "Shubhamsaboo/awesome-llm-apps",
+      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1417",
+      "title": "fix(graph-rag): retain retrieval seeds in cited answer context",
+      "merged_date": "2026-12-05"
+    },
+    {
+      "repository": "Shubhamsaboo/awesome-llm-apps",
+      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1415",
+      "title": "fix(negotiation): validate pending turns before updating battle state",
+      "merged_date": "2026-12-05"
+    },
+    {
+      "repository": "Shubhamsaboo/awesome-llm-apps",
+      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1414",
+      "title": "fix(research-planner): require successful background completion",
+      "merged_date": "2026-12-05"
+    },
+    {
+      "repository": "Shubhamsaboo/awesome-llm-apps",
+      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1413",
+      "title": "fix(aqi-analysis): stop recommendations when measurement fetching fails",
+      "merged_date": "2026-12-05"
+    },
+    {
+      "repository": "Shubhamsaboo/awesome-llm-apps",
+      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1412",
+      "title": "fix(travel-calendar): include event identities in itinerary exports",
+      "merged_date": "2026-12-05"
+    },
+    {
+      "repository": "Shubhamsaboo/awesome-llm-apps",
+      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1411",
+      "title": "fix(knowledge-explorer): preserve stable directed relationship identities",
+      "merged_date": "2026-12-05"
+    },
+    {
+      "repository": "Shubhamsaboo/awesome-llm-apps",
+      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1408",
+      "title": "fix(llm-panel): reject duplicate model identities before paid reviews",
+      "merged_date": "2026-12-05"
+    },
+    {
+      "repository": "Shubhamsaboo/awesome-llm-apps",
+      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1406",
+      "title": "fix(recipe-agent): apply dietary filters through complex search",
+      "merged_date": "2026-12-05"
+    },
+    {
+      "repository": "Shubhamsaboo/awesome-llm-apps",
+      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1405",
+      "title": "fix(deep-research): enforce the promised one-search budget",
+      "merged_date": "2026-12-05"
+    },
+    {
+      "repository": "Shubhamsaboo/awesome-llm-apps",
+      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1404",
+      "title": "perf(audio-tour): research independent interests concurrently",
+      "merged_date": "2026-12-05"
+    },
+    {
+      "repository": "Shubhamsaboo/awesome-llm-apps",
+      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1403",
+      "title": "fix(financial-coach): reject incomplete and non-finite transaction rows",
+      "merged_date": "2026-12-05"
+    },
+    {
+      "repository": "Shubhamsaboo/awesome-llm-apps",
+      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1402",
+      "title": "fix(commit-archaeologist): treat requested filenames as literal paths",
+      "merged_date": "2026-12-05"
+    },
+    {
+      "repository": "Shubhamsaboo/awesome-llm-apps",
+      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1401",
+      "title": "fix(first-reader): preserve CJK skim boundaries and numeric signals",
+      "merged_date": "2026-12-05"
+    },
+    {
+      "repository": "Shubhamsaboo/awesome-llm-apps",
+      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1399",
+      "title": "fix(dependency-doctor): preserve npm package-name punctuation",
+      "merged_date": "2026-12-05"
+    },
+    {
+      "repository": "Shubhamsaboo/awesome-llm-apps",
+      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1398",
+      "title": "fix(generative-ui): assign distinct identities to duplicate todos",
+      "merged_date": "2026-12-05"
+    },
+    {
+      "repository": "Shubhamsaboo/awesome-llm-apps",
+      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1397",
+      "title": "fix(shadcn-agent): release checkpoint payloads when evicting threads",
+      "merged_date": "2026-12-05"
+    },
+    {
+      "repository": "Shubhamsaboo/awesome-llm-apps",
+      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1396",
+      "title": "fix(migration-agent): surface validation and planner initialization failures",
+      "merged_date": "2026-12-05"
+    },
+    {
+      "repository": "Shubhamsaboo/awesome-llm-apps",
+      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1395",
+      "title": "fix(earnings-analyst): skip invalid transcript timestamps and text",
+      "merged_date": "2026-12-05"
+    },
+    {
+      "repository": "Shubhamsaboo/awesome-llm-apps",
+      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1394",
+      "title": "fix(remote-mcp): terminate repeated tool requests after budget exhaustion",
+      "merged_date": "2026-12-05"
+    },
+    {
+      "repository": "Shubhamsaboo/awesome-llm-apps",
+      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1393",
+      "title": "fix(devpulse): retain valid results after incomplete feed entries",
+      "merged_date": "2026-12-05"
+    },
+    {
+      "repository": "Shubhamsaboo/awesome-llm-apps",
+      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1392",
+      "title": "fix(tic-tac-toe): stop accepting moves after the game ends",
+      "merged_date": "2026-12-05"
+    },
+    {
+      "repository": "Shubhamsaboo/awesome-llm-apps",
+      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1391",
+      "title": "fix(travel-planner): recover cleanly from database startup failures",
+      "merged_date": "2026-12-05"
+    },
+    {
+      "repository": "Unstructured-IO/unstructured",
+      "url": "https://github.com/Unstructured-IO/unstructured/pull/4818",
+      "title": "perf(xlsx): release worksheet frames before reading the next sheet",
+      "merged_date": "2026-12-05"
+    }
+  ]
+}
