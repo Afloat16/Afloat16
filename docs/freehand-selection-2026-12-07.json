@@ -1,0 +1,109 @@
+{
+  "snapshot_date": "2026-12-07",
+  "timezone": "Asia/Shanghai",
+  "repository": "microsoft/FreeHand",
+  "selection_status": "new_repository_representative_added",
+  "selected_pr_numbers": [
+    122,
+    136
+  ],
+  "description_en": "Complete MCP HTTP calls as soon as the matching result arrives, and reject cyclic or incomplete tool pagination instead of silently truncating available tools.",
+  "description_zh": "在匹配结果到达时完成 MCP HTTP 调用，并拒绝循环或未完成的工具分页，避免静默截断工具列表。",
+  "merged_date": "2026-12-05",
+  "direct_receipts": [
+    {
+      "repository": "microsoft/FreeHand",
+      "number": 122,
+      "url": "https://github.com/microsoft/FreeHand/pull/122",
+      "source_url": "https://api.github.com/repos/microsoft/FreeHand/pulls/122",
+      "author": "Afloat16",
+      "merged": true,
+      "state": "closed",
+      "merge_commit_sha": "dc2e22340dce9629aabba5488137cf624ba9b68f",
+      "title": "Return MCP HTTP results before the event stream closes",
+      "base_ref": "main",
+      "checked_date": "2026-12-07",
+      "merged_date": "2026-12-04",
+      "merged_local_date": "2026-12-05",
+      "verification_kind": "new_since_complete_baseline"
+    },
+    {
+      "repository": "microsoft/FreeHand",
+      "number": 136,
+      "url": "https://github.com/microsoft/FreeHand/pull/136",
+      "source_url": "https://api.github.com/repos/microsoft/FreeHand/pulls/136",
+      "author": "Afloat16",
+      "merged": true,
+      "state": "closed",
+      "merge_commit_sha": "c2001fa74b0db00bf564612e229204bb37c8f0aa",
+      "title": "Reject incomplete and cyclic MCP tool listings",
+      "base_ref": "main",
+      "checked_date": "2026-12-07",
+      "merged_date": "2026-12-04",
+      "merged_local_date": "2026-12-05",
+      "verification_kind": "new_since_complete_baseline"
+    }
+  ],
+  "description_evidence": [
+    {
+      "number": 122,
+      "url": "https://github.com/microsoft/FreeHand/pull/122",
+      "claim": "Complete an MCP HTTP call when the matching JSON-RPC result or error arrives, without waiting for the SSE stream to close. Notifications and responses for other request IDs do not complete the call.",
+      "sources": [
+        "PR metadata and body",
+        "Implementation and regression-test diffs inspected during this profile refresh"
+      ],
+      "historical_validation": {
+        "status": "reported_in_pr_body_not_rerun",
+        "regression_scope": "A local HTTP server leaves its response stream open; both regression cases fail on the base revision.",
+        "reported_command": "python -m pytest -q tests/test_mcp_sse_completion.py tests/test_mcp.py",
+        "reported_result": "9 passed",
+        "reported_limitations": "The PR author reported local browser-test startup blocked by a missing Chromium binary; the complete-suite checkbox remained open for CI."
+      }
+    },
+    {
+      "number": 136,
+      "url": "https://github.com/microsoft/FreeHand/pull/136",
+      "claim": "Reject repeated or invalid tool-list pagination cursors and report an error if the 50-page safety limit is reached without a final page. A complete 50-page listing still succeeds.",
+      "sources": [
+        "PR metadata and body",
+        "Implementation and regression-test diffs inspected during this profile refresh"
+      ],
+      "historical_validation": {
+        "status": "reported_in_pr_body_not_rerun",
+        "regression_scope": "Cycles and incomplete-list regressions fail on the base revision; the complete 50-page boundary is covered.",
+        "reported_command": "python -m pytest -q tests/test_mcp_pagination.py tests/test_mcp.py",
+        "reported_result": "10 passed",
+        "reported_limitations": "The PR author reported full local verification blocked by a missing Chromium binary and denied AF_UNIX socket creation; the complete-suite checkbox remained open for CI."
+      }
+    }
+  ],
+  "review": {
+    "checked_date": "2026-12-07",
+    "direct_pr_metadata_revalidated": true,
+    "implementation_and_test_diff_review": "Both actual code and regression-test diffs were inspected and the description was verified; tests were not rerun.",
+    "tests_run_during_profile_refresh": false,
+    "performance_claims_added": false
+  },
+  "considered_merged_prs": [
+    122,
+    123,
+    124,
+    126,
+    127,
+    128,
+    131,
+    132,
+    135,
+    136,
+    137,
+    138
+  ],
+  "evidence_source": "merged-refresh-2026-12-07.json",
+  "presentation": {
+    "existing_readme_section_structure_preserved": true,
+    "adds_row_to_existing_contribution_table": true,
+    "featured_repository_count_unchanged": 7,
+    "featured_pr_count_unchanged": 14
+  }
+}
