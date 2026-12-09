@@ -1,0 +1,2934 @@
+{
+  "snapshot_date": "2026-12-09",
+  "refresh_id": "2026-12-09-r3",
+  "timezone": "Asia/Shanghai",
+  "user": "Afloat16",
+  "baseline_commit": "650de9a42a596cae965b4f5ed31eca3175103d9f",
+  "baseline_selection_source": "https://github.com/Afloat16/Afloat16/blob/650de9a42a596cae965b4f5ed31eca3175103d9f/docs/featured-selection-2026-12-09-r2.json",
+  "statistics_snapshot_source": "https://github.com/Afloat16/Afloat16/blob/650de9a42a596cae965b4f5ed31eca3175103d9f/docs/profile-refresh-2026-12-09-r2.json",
+  "scope": "Representative-selection review for Orca and Awesome LLM Apps. Existing aggregate counts, stars and contributor-graph evidence retain the preceding statistics snapshot.",
+  "selection_criteria": [
+    "Practical importance of the changed production path",
+    "Technical substance and correct output",
+    "Reported performance or resource improvement with an explicit measurement scope",
+    "Evidence present in the merged implementation and reviewed tests"
+  ],
+  "summary": {
+    "featured_repository_total": 7,
+    "featured_pr_total": 14,
+    "changed_featured_repositories": 2,
+    "retained_featured_repositories": 5,
+    "reselected_pr_total": 4,
+    "representative_repository_total": 56,
+    "representative_pr_total": 93,
+    "retained_representative_repositories": 54,
+    "screened_merged_prs": 117,
+    "deep_review_candidates": 14,
+    "deep_review_changed_files": 40,
+    "selected_changed_files": 11,
+    "selected_merge_files_matching_reviewed_heads": 11,
+    "tests_rerun": false,
+    "benchmarks_rerun": false,
+    "statistics_requeried": false
+  },
+  "order": [
+    "affaan-m/ECC",
+    "thedotmack/claude-mem",
+    "morluto/rea",
+    "stablyai/orca",
+    "storytold/craft-anything",
+    "Shubhamsaboo/awesome-llm-apps",
+    "colmap/colmap"
+  ],
+  "entries": [
+    {
+      "repository": "affaan-m/ECC",
+      "name": "ECC",
+      "local_date": "2026-11-20",
+      "merged_local_date": "2026-11-20",
+      "description_en": "Keep provider queues responsive across event loops with safe cancellation, and limit summary parsing to recent turns (10,000→25 JSON decodes in a 10,000-record fixture; identical output).",
+      "description_zh": "实现支持安全取消的跨事件循环提供方队列，并按最近轮次限制摘要解析：在 1 万条记录的基准用例中，JSON 解析从 10,000 次降至 25 次，输出不变。",
+      "selected_pr_numbers": [
+        3911,
+        3963
+      ],
+      "selection_status": "retained_without_new_engineering_review",
+      "current_pr_review": false,
+      "original_review_date": "2026-12-02",
+      "tests_rerun": false,
+      "preceding_selection_source": "https://github.com/Afloat16/Afloat16/blob/650de9a42a596cae965b4f5ed31eca3175103d9f/docs/featured-selection-2026-12-09-r2.json",
+      "original_engineering_source": "https://github.com/Afloat16/Afloat16/blob/dd94886be78ec5368ec3e87237d606998dfdd63e/docs/engineering-selection-2026-12-02-r3.json",
+      "stars": 319727,
+      "metadata_checked_date": "2026-12-09",
+      "metadata_source": "https://github.com/Afloat16/Afloat16/blob/650de9a42a596cae965b4f5ed31eca3175103d9f/docs/metadata-refresh-2026-12-09-r2.json"
+    },
+    {
+      "repository": "thedotmack/claude-mem",
+      "name": "Claude-Mem",
+      "local_date": "2026-11-16",
+      "merged_local_date": "2026-11-16",
+      "description_en": "Index lexical ownership and memory replay lookups: a 5,000-class native-parse fixture fell 829.2 → 402.2 ms; 50 old-note replays in a 100,000-row SQLite fixture fell 1,136.405 → 0.461 ms, with matching outputs.",
+      "description_zh": "为词法归属和记忆记录回放建立索引：5,000 类原生解析基准用例从 829.2 降至 402.2 ms；10 万行 SQLite 中 50 次旧记录回放从 1,136.405 降至 0.461 ms，输出一致。",
+      "selected_pr_numbers": [
+        6122,
+        6016
+      ],
+      "selection_status": "retained_without_new_engineering_review",
+      "current_pr_review": false,
+      "original_review_date": "2026-12-02",
+      "tests_rerun": false,
+      "preceding_selection_source": "https://github.com/Afloat16/Afloat16/blob/650de9a42a596cae965b4f5ed31eca3175103d9f/docs/featured-selection-2026-12-09-r2.json",
+      "original_engineering_source": "https://github.com/Afloat16/Afloat16/blob/dd94886be78ec5368ec3e87237d606998dfdd63e/docs/engineering-selection-2026-12-02-r3.json",
+      "stars": 122283,
+      "metadata_checked_date": "2026-12-09",
+      "metadata_source": "https://github.com/Afloat16/Afloat16/blob/650de9a42a596cae965b4f5ed31eca3175103d9f/docs/metadata-refresh-2026-12-09-r2.json"
+    },
+    {
+      "repository": "morluto/rea",
+      "name": "REA",
+      "local_date": "2026-11-30",
+      "merged_local_date": "2026-11-30",
+      "description_en": "Move PNG filter dispatch outside byte loops (29–52% lower warm comparison time in six reported benchmarks) and bound text-line allocations while preserving full counts.",
+      "description_zh": "将 PNG 滤波分派移出逐字节循环，6 个已报告基准中的热态比较耗时下降 29–52%；按需分配文本行，同时保留完整行数。",
+      "selected_pr_numbers": [
+        11818,
+        10207
+      ],
+      "selection_status": "retained_without_new_engineering_review",
+      "current_pr_review": false,
+      "original_review_date": "2026-12-02",
+      "tests_rerun": false,
+      "preceding_selection_source": "https://github.com/Afloat16/Afloat16/blob/650de9a42a596cae965b4f5ed31eca3175103d9f/docs/featured-selection-2026-12-09-r2.json",
+      "original_engineering_source": "https://github.com/Afloat16/Afloat16/blob/dd94886be78ec5368ec3e87237d606998dfdd63e/docs/engineering-selection-2026-12-02-r3.json",
+      "stars": 493977,
+      "metadata_checked_date": "2026-12-09",
+      "metadata_source": "https://github.com/Afloat16/Afloat16/blob/650de9a42a596cae965b4f5ed31eca3175103d9f/docs/metadata-refresh-2026-12-09-r2.json"
+    },
+    {
+      "snapshot_date": "2026-12-09",
+      "refresh_id": "2026-12-09-r3",
+      "timezone": "Asia/Shanghai",
+      "baseline_commit": "650de9a42a596cae965b4f5ed31eca3175103d9f",
+      "user": "Afloat16",
+      "repository": "stablyai/orca",
+      "name": "Orca",
+      "scope": "Engineering selection only. Re-screen the complete current merged history; preserve existing profile statistics and ranking observations. Published evidence is a review summary with immutable source links, not an executable reproduction or a fresh benchmark claim.",
+      "selection_status": "reselected_for_practical_impact_and_supported_improvement",
+      "previous_selected_pr_numbers": [
+        49722,
+        49725
+      ],
+      "selected_pr_numbers": [
+        50315,
+        60857
+      ],
+      "description_en": "Bound retained Codex rollout text to 256 KiB (reported stress fixture: 5 MiB→≤256 KiB; 24.0→0.85 ms over 40 polls) and preserve UTF-8 across SSH packets with bounded byte capture (reported 1 MB output fixture: 3.24→0.055 ms).",
+      "description_zh": "为 Codex 跨轮询日志尾文本设置 256 KiB 上限（PR 报告的压力用例：5 MiB→≤256 KiB；40 次轮询耗时 24.0→0.85 ms），并用有界字节捕获保留 SSH 跨包 UTF-8 字符（PR 报告的 1 MB 输出用例：3.24→0.055 ms）。",
+      "local_date": "2026-12-09",
+      "date_display_policy": "Latest selected merge date in Asia/Shanghai; YYYY-MM-DD only.",
+      "summary": {
+        "merged_history_total": 50,
+        "screened_pr_total": 50,
+        "deep_review_pr_total": 8,
+        "reviewed_changed_file_total": 24,
+        "selected_pr_total": 2,
+        "selected_changed_file_total": 4,
+        "selected_merge_file_matches": 4,
+        "tests_rerun": false,
+        "benchmarks_rerun": false
+      },
+      "review_limits": [
+        "This refresh inspected source, complete diffs, committed tests and immutable file versions; it did not execute tests or benchmarks.",
+        "Timing values are historical PR-body reports for named fixtures, not independent measurements or end-to-end agent speedups.",
+        "The Codex figure is retained tail text measured as UTF-8 bytes, not process RSS or a total allocation limit; normal complete-line polling is reported as unchanged within noise.",
+        "The SSH change is a cold precheck capture path. Its 16,000-byte bound is logical retained payload per stream, and its timing measures output processing rather than remote execution or network latency.",
+        "Both selected PRs credit the original Afloat16 contribution and describe maintainer review or follow-up work; no sole-authorship claim is made."
+      ],
+      "selection_criteria": [
+        "Production path and practical engineering effect, not the largest isolated ratio.",
+        "Resource bounds and correct continuation or output behavior directly supported by merged implementation.",
+        "Committed regression evidence and agreement between reviewed head and actual merge files.",
+        "Explicit workload and attribution boundaries for historical timing claims."
+      ],
+      "history_coverage": {
+        "query_url": "https://api.github.com/search/issues?q=repo%3Astablyai%2Forca%20author%3AAfloat16%20is%3Apr%20is%3Amerged&sort=created&order=desc&per_page=100&page=1",
+        "search_result_total": 50,
+        "enumerated_result_total": 50,
+        "incomplete_results": false,
+        "pages_read": 1,
+        "per_page": 100,
+        "screened_sections": [
+          "title",
+          "What Changed",
+          "Performance"
+        ],
+        "screened_pr_numbers": [
+          60992,
+          60919,
+          60906,
+          60904,
+          60900,
+          60857,
+          60845,
+          60836,
+          60832,
+          60156,
+          60154,
+          60130,
+          50572,
+          50520,
+          50512,
+          50411,
+          50406,
+          50395,
+          50369,
+          50347,
+          50345,
+          50338,
+          50334,
+          50333,
+          50332,
+          50327,
+          50325,
+          50323,
+          50315,
+          50314,
+          50307,
+          50306,
+          50300,
+          50299,
+          50298,
+          50295,
+          50294,
+          50293,
+          49753,
+          49738,
+          49734,
+          49733,
+          49729,
+          49727,
+          49726,
+          49725,
+          49724,
+          49723,
+          49722,
+          49720
+        ],
+        "screened_prs": [
+          {
+            "number": 60992,
+            "title": "fix(images): recognize AVIF written under the generic HEIF brand",
+            "url": "https://github.com/stablyai/orca/pull/60992",
+            "body_sha256": "99dfba01f77b57f4a0ef2c8991cb0ff634b650f3a0995d851bf41323c814f831",
+            "review_depth": "title_and_substantive_body_screening",
+            "selected": false
+          },
+          {
+            "number": 60919,
+            "title": "fix(integrations): replace Linear and Jira registries atomically on write",
+            "url": "https://github.com/stablyai/orca/pull/60919",
+            "body_sha256": "d469968df0a166d8f941255e008efdaebc5b29a69ddd48cf91a073821498522e",
+            "review_depth": "full_metadata_and_complete_diffs",
+            "selected": false
+          },
+          {
+            "number": 60906,
+            "title": "fix(automations): resolve a person listed under one id by several Slack workspaces",
+            "url": "https://github.com/stablyai/orca/pull/60906",
+            "body_sha256": "1fe109dc033fd79283d9fd25856cbc92318fe8da991a1904c1a4893820957f32",
+            "review_depth": "title_and_substantive_body_screening",
+            "selected": false
+          },
+          {
+            "number": 60904,
+            "title": "fix(drive): send a shared link's resource key on Drive reads",
+            "url": "https://github.com/stablyai/orca/pull/60904",
+            "body_sha256": "01625185a83d38b1d150540aa69d65ca8dc91a864573866bc6c004e6519b8b54",
+            "review_depth": "title_and_substantive_body_screening",
+            "selected": false
+          },
+          {
+            "number": 60900,
+            "title": "fix(ai-vault): keep salvaged DSH history in the session cache",
+            "url": "https://github.com/stablyai/orca/pull/60900",
+            "body_sha256": "deff43bff21261db1485de01575ec76e7fc657b495616925e665bd46366dc9e3",
+            "review_depth": "title_and_substantive_body_screening",
+            "selected": false
+          },
+          {
+            "number": 60857,
+            "title": "fix(automations): decode SSH precheck output across packets",
+            "url": "https://github.com/stablyai/orca/pull/60857",
+            "body_sha256": "3f91e384ffd0ab70a0322a0ff0c065c51490655b4ded6b9b4a802262ebb81621",
+            "review_depth": "full_metadata_and_complete_diffs",
+            "selected": true
+          },
+          {
+            "number": 60845,
+            "title": "fix(calendar): report cancelled events as cancelled when reading",
+            "url": "https://github.com/stablyai/orca/pull/60845",
+            "body_sha256": "15f2469556011ef4b7dd1e335082c626abb0df3b80c55121c93bed0c83151331",
+            "review_depth": "title_and_substantive_body_screening",
+            "selected": false
+          },
+          {
+            "number": 60836,
+            "title": "fix(slack): finish short disk writes and stop retrying disk failures as network breaks",
+            "url": "https://github.com/stablyai/orca/pull/60836",
+            "body_sha256": "6e2a4e8d1406edd010550201562b153cd5db7fe2fe7fbc37a28fd813d86ec594",
+            "review_depth": "title_and_substantive_body_screening",
+            "selected": false
+          },
+          {
+            "number": 60832,
+            "title": "fix(calendar): accept named attendees in calendar suggest-time like calendar create",
+            "url": "https://github.com/stablyai/orca/pull/60832",
+            "body_sha256": "61baa9a195f2556b7a2e2b41b8bae21f5dccad7e66501aee48bb2ee6e0922059",
+            "review_depth": "title_and_substantive_body_screening",
+            "selected": false
+          },
+          {
+            "number": 60156,
+            "title": "fix(gmail): split long attachment filenames into RFC 2231 continuations under the MIME line limit",
+            "url": "https://github.com/stablyai/orca/pull/60156",
+            "body_sha256": "3b236f8b3a933c88cab91c174bd842f18f9dd0cc9b67122eb62ebf703e70af73",
+            "review_depth": "title_and_substantive_body_screening",
+            "selected": false
+          },
+          {
+            "number": 60154,
+            "title": "fix(azure-devops): keep truncated passing status pages neutral",
+            "url": "https://github.com/stablyai/orca/pull/60154",
+            "body_sha256": "9ad602d7daeb89f9089cd7802690a25a7eebc86ccaacb33ead911df34604bbbe",
+            "review_depth": "title_and_substantive_body_screening",
+            "selected": false
+          },
+          {
+            "number": 60130,
+            "title": "fix(agent-cli-update): check npm Claude against its npm release channel",
+            "url": "https://github.com/stablyai/orca/pull/60130",
+            "body_sha256": "66f2855101f318715ac4990c7cdffc3a3cbffa1ae2430ff271f81c4a26edad2d",
+            "review_depth": "title_and_substantive_body_screening",
+            "selected": false
+          },
+          {
+            "number": 50572,
+            "title": "fix(csv): preserve mid-cell quotes when sniffing multiline headers",
+            "url": "https://github.com/stablyai/orca/pull/50572",
+            "body_sha256": "a111eb54f29beacb5d8990316ec2d39e6aaa2421c417bc49e2099f195f892ec1",
+            "review_depth": "title_and_substantive_body_screening",
+            "selected": false
+          },
+          {
+            "number": 50520,
+            "title": "fix(google-docs): read unresolved comments across every page",
+            "url": "https://github.com/stablyai/orca/pull/50520",
+            "body_sha256": "5ed08afb3c2ed1cf542111f7963be14b1755e6bd69df259c5dc918c64eddc951",
+            "review_depth": "title_and_substantive_body_screening",
+            "selected": false
+          },
+          {
+            "number": 50512,
+            "title": "fix(google-calendar): resolve calendar names across all calendarList pages",
+            "url": "https://github.com/stablyai/orca/pull/50512",
+            "body_sha256": "02863efa5868577058a327580331a05a229234974167730ccc79b4ad2e10baa8",
+            "review_depth": "title_and_substantive_body_screening",
+            "selected": false
+          },
+          {
+            "number": 50411,
+            "title": "fix(ssh): preserve literal backslashes in quoted SSH config paths",
+            "url": "https://github.com/stablyai/orca/pull/50411",
+            "body_sha256": "0c59eb0176ec5b376c17be4767962cea09bebdbf08b2387f02a98b4f023f16d5",
+            "review_depth": "title_and_substantive_body_screening",
+            "selected": false
+          },
+          {
+            "number": 50406,
+            "title": "fix(tasks): keep mixed-quoted search phrases literal when stripping repo qualifiers",
+            "url": "https://github.com/stablyai/orca/pull/50406",
+            "body_sha256": "fc7c0082ce363bcefc606b2643a8b58e54ad20330cad9b17c713fc3aeb979ae3",
+            "review_depth": "title_and_substantive_body_screening",
+            "selected": false
+          },
+          {
+            "number": 50395,
+            "title": "fix(google): avoid argument overflow when rendering large Sheets",
+            "url": "https://github.com/stablyai/orca/pull/50395",
+            "body_sha256": "dbf6b62d9e365672364a4ff65dcf525d523bfdbeb498d15eb8afbfe861933190",
+            "review_depth": "full_metadata_and_complete_diffs",
+            "selected": false
+          },
+          {
+            "number": 50369,
+            "title": "fix(markdown): keep BOM-prefixed front matter intact when saving from rich mode",
+            "url": "https://github.com/stablyai/orca/pull/50369",
+            "body_sha256": "b62660f1892e0a7b8a52ccc3cdd91159fdb9d4c3f8f61dc88940545a30e852f0",
+            "review_depth": "title_and_substantive_body_screening",
+            "selected": false
+          },
+          {
+            "number": 50347,
+            "title": "fix(browser): skip incomplete Safari cookie records during import",
+            "url": "https://github.com/stablyai/orca/pull/50347",
+            "body_sha256": "475d53a323efd2481c4bb32cde5b5a00b9dc498719fe1317ef0ab3bc74da0647",
+            "review_depth": "title_and_substantive_body_screening",
+            "selected": false
+          },
+          {
+            "number": 50345,
+            "title": "fix(metadata): decode numeric HTML references with browser scalar rules",
+            "url": "https://github.com/stablyai/orca/pull/50345",
+            "body_sha256": "06f0a0ba2a119c636f1057e1a0b99befc2a83659a95247f57dd292b9e2473945",
+            "review_depth": "title_and_substantive_body_screening",
+            "selected": false
+          },
+          {
+            "number": 50338,
+            "title": "fix(images): accept case-insensitive image MIME types in data-URI builder",
+            "url": "https://github.com/stablyai/orca/pull/50338",
+            "body_sha256": "6003d7103737deba740b1e66b2ff84b2fab77d50863de110f53e9b13682cd101",
+            "review_depth": "title_and_substantive_body_screening",
+            "selected": false
+          },
+          {
+            "number": 50334,
+            "title": "fix(skills): serialize append, commit, take and cancel within each upload session",
+            "url": "https://github.com/stablyai/orca/pull/50334",
+            "body_sha256": "4e81db06bb0b068aafa747944912a9220eeb32c13dde8b82b7b03202ced9770a",
+            "review_depth": "full_metadata_and_complete_diffs",
+            "selected": false
+          },
+          {
+            "number": 50333,
+            "title": "fix(ai-vault): bound CodeBuddy prompt-derived session titles",
+            "url": "https://github.com/stablyai/orca/pull/50333",
+            "body_sha256": "a4eef3b09b90f0b7c340560c0e509cc8795d3c6fe11e32751bfcc3c14cf075a9",
+            "review_depth": "full_metadata_and_complete_diffs",
+            "selected": false
+          },
+          {
+            "number": 50332,
+            "title": "fix(ai-vault): keep per-message timestamps in Devin session history",
+            "url": "https://github.com/stablyai/orca/pull/50332",
+            "body_sha256": "d93c9304e7051ad2b22ff05a172b291b74980dcdcc1a8734e15b08e2ef009bb5",
+            "review_depth": "title_and_substantive_body_screening",
+            "selected": false
+          },
+          {
+            "number": 50327,
+            "title": "fix(notifications): recover burst cooldowns after a backward clock step",
+            "url": "https://github.com/stablyai/orca/pull/50327",
+            "body_sha256": "5dfd4bd56858c038672d655332adb83cf9b4143156abd817b44e80f187de3f01",
+            "review_depth": "title_and_substantive_body_screening",
+            "selected": false
+          },
+          {
+            "number": 50325,
+            "title": "fix(ai-vault): index Claude and Pi thinking block text in session search",
+            "url": "https://github.com/stablyai/orca/pull/50325",
+            "body_sha256": "899fe9993f4214f7b5d6dc542b7af1fd019a2f7ccbef44d87073e8bf62811bdf",
+            "review_depth": "title_and_substantive_body_screening",
+            "selected": false
+          },
+          {
+            "number": 50323,
+            "title": "fix(files): keep symlinks when saving binary files through dangling links",
+            "url": "https://github.com/stablyai/orca/pull/50323",
+            "body_sha256": "63c22d88e985a45a63b01cf6633ed76bd538ceac8adb84e721b437d67dd88606",
+            "review_depth": "title_and_substantive_body_screening",
+            "selected": false
+          },
+          {
+            "number": 50315,
+            "title": "fix(codex): cap unfinished rollout lines at the 256 KiB line limit across status polls",
+            "url": "https://github.com/stablyai/orca/pull/50315",
+            "body_sha256": "6204b6f4ce5b6796f0ccc00ae9bb574b53776abb705bd70af47db20185d0a0a6",
+            "review_depth": "full_metadata_and_complete_diffs",
+            "selected": true
+          },
+          {
+            "number": 50314,
+            "title": "fix(ai-vault): keep full Grok prompts when İ shifts user_query offsets",
+            "url": "https://github.com/stablyai/orca/pull/50314",
+            "body_sha256": "fc4967b23102da59439737795642a9ce0e9e75df047a68cbe2cc7172ab823870",
+            "review_depth": "title_and_substantive_body_screening",
+            "selected": false
+          },
+          {
+            "number": 50307,
+            "title": "fix(agent-teams): preserve tmux send-keys argument boundaries",
+            "url": "https://github.com/stablyai/orca/pull/50307",
+            "body_sha256": "c1008f6c5064c7382fd2cfacd7a99d9584148cd282e6f8805e0d576cdb3591f2",
+            "review_depth": "title_and_substantive_body_screening",
+            "selected": false
+          },
+          {
+            "number": 50306,
+            "title": "fix(rpc): require complete numeric ids in JSON-RPC prefixes",
+            "url": "https://github.com/stablyai/orca/pull/50306",
+            "body_sha256": "a05251ef55924e57954518cd0685e462a57899e05e3d94c567898b84fde711c1",
+            "review_depth": "title_and_substantive_body_screening",
+            "selected": false
+          },
+          {
+            "number": 50300,
+            "title": "fix(link-preview): honor HTML byte-order marks before charset declarations",
+            "url": "https://github.com/stablyai/orca/pull/50300",
+            "body_sha256": "869afce2d1d851f752a8054c45596096f50677027c99f33686fbe21fe07605b7",
+            "review_depth": "title_and_substantive_body_screening",
+            "selected": false
+          },
+          {
+            "number": 50299,
+            "title": "fix(browser): reject truncated quoted fields in password CSV imports",
+            "url": "https://github.com/stablyai/orca/pull/50299",
+            "body_sha256": "84f1f2727e6a5634bc6c0679e5e377e1072a4234c4384ef4c74a38ed62bdd1c7",
+            "review_depth": "title_and_substantive_body_screening",
+            "selected": false
+          },
+          {
+            "number": 50298,
+            "title": "fix(process): keep multibyte characters intact across pipe reads",
+            "url": "https://github.com/stablyai/orca/pull/50298",
+            "body_sha256": "4fc9e4c9a518257a1fa0ed1ea0c8e75bf1041045108751b00383cd3b53b69e56",
+            "review_depth": "title_and_substantive_body_screening",
+            "selected": false
+          },
+          {
+            "number": 50295,
+            "title": "fix(sidebar): ignore unavailable replies from superseded feed reads",
+            "url": "https://github.com/stablyai/orca/pull/50295",
+            "body_sha256": "97a4f42b550aea1e98ca4cd5a558c02e3765524617b73eb022b5a0ef8bbf2ae1",
+            "review_depth": "title_and_substantive_body_screening",
+            "selected": false
+          },
+          {
+            "number": 50294,
+            "title": "fix(remote-runtime): don't retire a runtime that answered during a heartbeat probe",
+            "url": "https://github.com/stablyai/orca/pull/50294",
+            "body_sha256": "5156de0f21839da328f9968b6ec9dc7b7213b839368fa777e0d686b1d3413224",
+            "review_depth": "title_and_substantive_body_screening",
+            "selected": false
+          },
+          {
+            "number": 50293,
+            "title": "fix(tasks): keep quoted search phrases literal when stripping repo qualifiers",
+            "url": "https://github.com/stablyai/orca/pull/50293",
+            "body_sha256": "d153d4fe1860ad38b57619d8b5a32f76aa028fc2367f1d6ae87c1d8a1d6c686d",
+            "review_depth": "title_and_substantive_body_screening",
+            "selected": false
+          },
+          {
+            "number": 49753,
+            "title": "fix(markdown): keep code spans within their GFM table cell",
+            "url": "https://github.com/stablyai/orca/pull/49753",
+            "body_sha256": "7b4f15ea53f00c61e10b0db702241c2f886d5b658b145b0c4c99e3239e7065be",
+            "review_depth": "title_and_substantive_body_screening",
+            "selected": false
+          },
+          {
+            "number": 49738,
+            "title": "fix(terminal): keep percent-encoded colons in file:// link names instead of reading them as line numbers",
+            "url": "https://github.com/stablyai/orca/pull/49738",
+            "body_sha256": "b7ec29cf8d9650d97391947509854e053a6660aa802aa9f3677dfff119fab65f",
+            "review_depth": "title_and_substantive_body_screening",
+            "selected": false
+          },
+          {
+            "number": 49734,
+            "title": "fix(file-access): keep the base drive or UNC share for backslash-rooted paths",
+            "url": "https://github.com/stablyai/orca/pull/49734",
+            "body_sha256": "7075b3d1bf4708084122314840cf018abc0c47e4af0f684ac2b21fe2c7c377fe",
+            "review_depth": "title_and_substantive_body_screening",
+            "selected": false
+          },
+          {
+            "number": 49733,
+            "title": "fix(terminal): strip OSC/DCS/APC payloads from observed terminal text",
+            "url": "https://github.com/stablyai/orca/pull/49733",
+            "body_sha256": "2c57599041ad5f4e35c436970383ca0135175b77b7bdb84c7e77925f2c2d8ffd",
+            "review_depth": "full_metadata_and_complete_diffs",
+            "selected": false
+          },
+          {
+            "number": 49729,
+            "title": "fix(tools): keep text pages and truncated tool output on code point boundaries",
+            "url": "https://github.com/stablyai/orca/pull/49729",
+            "body_sha256": "4dab35b0b2beb9db8869d934d3434e7e1706265478e1cd356c5b9676bfde647c",
+            "review_depth": "title_and_substantive_body_screening",
+            "selected": false
+          },
+          {
+            "number": 49727,
+            "title": "fix(automations): start a fresh external probe after a cancelled one",
+            "url": "https://github.com/stablyai/orca/pull/49727",
+            "body_sha256": "cabcb2743e26185c7afdbec0e9f5a118fe0d6dd49c0b7bc4ce140770c53782ea",
+            "review_depth": "title_and_substantive_body_screening",
+            "selected": false
+          },
+          {
+            "number": 49726,
+            "title": "fix(automations): keep full OpenClaw prompts so search matches past the preview",
+            "url": "https://github.com/stablyai/orca/pull/49726",
+            "body_sha256": "031f2637e6079b6e8cde30a0d27a89df591311aa207bd7b1547640601146f0cb",
+            "review_depth": "title_and_substantive_body_screening",
+            "selected": false
+          },
+          {
+            "number": 49725,
+            "title": "fix(runtime): honor coalescer maxWaitMs deadline under churn",
+            "url": "https://github.com/stablyai/orca/pull/49725",
+            "body_sha256": "8d2fa8d52e997d7bc4219c39d4a3b30b2cc7aeb51ebf64ab526a8149f628a766",
+            "review_depth": "title_and_substantive_body_screening",
+            "selected": false
+          },
+          {
+            "number": 49724,
+            "title": "fix(remote-runtime): skip opening timed subscriptions canceled before their open microtask",
+            "url": "https://github.com/stablyai/orca/pull/49724",
+            "body_sha256": "8e69c0cc8d4aef32c97a2a6fd45f9fa1f3a91f8808b94916ff5f040b97b53b6d",
+            "review_depth": "title_and_substantive_body_screening",
+            "selected": false
+          },
+          {
+            "number": 49723,
+            "title": "fix(concurrency): return a stable abort error for non-Error abort reasons",
+            "url": "https://github.com/stablyai/orca/pull/49723",
+            "body_sha256": "1d052b171a91a89019431a4f962db0bebf0d3262089ff3d07ea715cfbe5bd8ef",
+            "review_depth": "full_metadata_and_complete_diffs",
+            "selected": false
+          },
+          {
+            "number": 49722,
+            "title": "fix(concurrency): reject synchronous worker errors in small batches",
+            "url": "https://github.com/stablyai/orca/pull/49722",
+            "body_sha256": "ee40dcd3eef0531e1dbc094aa7af03ea3f9b8b2eac25b69deac219d7897b4a62",
+            "review_depth": "title_and_substantive_body_screening",
+            "selected": false
+          },
+          {
+            "number": 49720,
+            "title": "fix(automations): require decimal cron numbers in new schedule input",
+            "url": "https://github.com/stablyai/orca/pull/49720",
+            "body_sha256": "c33c12b39e7960a2eee720dd9334fcf56def556d2fc12c1aa62383098a78e06f",
+            "review_depth": "title_and_substantive_body_screening",
+            "selected": false
+          }
+        ],
+        "deep_review_candidate_count": 8,
+        "deep_review_changed_file_count": 24,
+        "selected_changed_file_count": 4,
+        "selected_merge_file_count": 4,
+        "all_selected_head_blobs_match_merge_blobs": true,
+        "tests_rerun": false,
+        "benchmarks_rerun": false
+      },
+      "prs": [
+        {
+          "repository": "stablyai/orca",
+          "number": 50315,
+          "url": "https://github.com/stablyai/orca/pull/50315",
+          "source_url": "https://api.github.com/repos/stablyai/orca/pulls/50315",
+          "title": "fix(codex): cap unfinished rollout lines at the 256 KiB line limit across status polls",
+          "author": "Afloat16",
+          "merged": true,
+          "state": "closed",
+          "public": true,
+          "base_ref": "main",
+          "base_commit_sha": "2638aeb6c8905b224faa99ab2271cc29f01a0e62",
+          "head_commit_sha": "5c2e5ddbf8c0bb94ed50b2ce252725c9c64cf1ad",
+          "merge_commit_sha": "16bfaac53ee9d579460810527a043fd777ad6b59",
+          "merged_date": "2026-11-27",
+          "merged_local_date": "2026-11-27",
+          "checked_date": "2026-12-09",
+          "changed_files_count": 2,
+          "all_changed_files_retrieved": true,
+          "all_patch_line_counts_match": true,
+          "merge_files_match_reviewed_head": true,
+          "file_list_source": "https://api.github.com/repos/stablyai/orca/pulls/50315/files?per_page=100&page=1",
+          "body_sha256": "6204b6f4ce5b6796f0ccc00ae9bb574b53776abb705bd70af47db20185d0a0a6",
+          "source_files": [
+            {
+              "filename": "src/shared/agent-hook-listener/providers/codex/codex-rollout-jsonl-cursor.test.ts",
+              "head_blob_sha": "01fc5c33ebd2e852d1391823a6a162d946f1835f",
+              "additions": 25,
+              "deletions": 1,
+              "complete_patch_line_counts_match": true,
+              "patch_sha256": "c4722d71b36130c4ea603328411ab15cd9f337233ddc9811d8c4f024c0e02bf9",
+              "head_source_url": "https://github.com/stablyai/orca/blob/5c2e5ddbf8c0bb94ed50b2ce252725c9c64cf1ad/src/shared/agent-hook-listener/providers/codex/codex-rollout-jsonl-cursor.test.ts",
+              "merge_blob_sha": "01fc5c33ebd2e852d1391823a6a162d946f1835f",
+              "merge_matches_reviewed_head": true,
+              "merge_source_url": "https://github.com/stablyai/orca/blob/16bfaac53ee9d579460810527a043fd777ad6b59/src/shared/agent-hook-listener/providers/codex/codex-rollout-jsonl-cursor.test.ts",
+              "merge_content_sha256": "48166f308c0899ae8dfb3e6528d4942af89a34c37ec71f030fe9fb6552f1fe95"
+            },
+            {
+              "filename": "src/shared/agent-hook-listener/providers/codex/codex-rollout-jsonl-format.ts",
+              "head_blob_sha": "f538e8e4c22f52efc1d0cf659c22d6e505be70f7",
+              "additions": 20,
+              "deletions": 5,
+              "complete_patch_line_counts_match": true,
+              "patch_sha256": "33f50a65ed457dae57d1fd167cf1a92e7e483ab023b1bd15fd276c0b7e2681ca",
+              "head_source_url": "https://github.com/stablyai/orca/blob/5c2e5ddbf8c0bb94ed50b2ce252725c9c64cf1ad/src/shared/agent-hook-listener/providers/codex/codex-rollout-jsonl-format.ts",
+              "merge_blob_sha": "f538e8e4c22f52efc1d0cf659c22d6e505be70f7",
+              "merge_matches_reviewed_head": true,
+              "merge_source_url": "https://github.com/stablyai/orca/blob/16bfaac53ee9d579460810527a043fd777ad6b59/src/shared/agent-hook-listener/providers/codex/codex-rollout-jsonl-format.ts",
+              "merge_content_sha256": "d4a3ff5348b40fe6e9d5071f2e2ace58d1334c6731080ecd5f29f0ca6cdb1a1a"
+            }
+          ],
+          "tests_rerun": false,
+          "benchmarks_rerun": false,
+          "review": {
+            "decision": "selected",
+            "reason": "A bounded cursor state fixes accumulation across real recurring Codex status polls. It combines a directly inspected retained-text bound, resynchronization after omitted records, complete committed regression coverage of the selected behavior, and a clearly scoped historical benchmark with large resource savings.",
+            "production_scope": "Codex rollout status polling; planJsonlRead, alignJsonlCursorBytes and applyJsonlCursorBytes propagate the discard state across reads and re-align prefetched data.",
+            "implementation_summary": "Apply the existing supported-line limit to the unfinished tail between polls, carry the discard state through failed and empty reads, and resume on a subsequent complete record. File shrink handling resets the state through the existing cursor rules.",
+            "reported_results": [
+              {
+                "scenario": "Reported stress fixture covering 40 polls of an oversized unfinished line",
+                "metric": "retained cursor tail measured as UTF-8 bytes",
+                "before": "5 MiB",
+                "after": "at most 256 KiB",
+                "timing_scope": "total production plan/apply time over the whole 40-poll scenario; best of several runs",
+                "time_before_ms": 24.0,
+                "time_after_ms": 0.85,
+                "provenance": "PR body, Performance section",
+                "independently_rerun": false
+              },
+              {
+                "scenario": "Reported normal complete-line fixture covering 2,000 polls",
+                "time_before_ms_range": [
+                  3.6,
+                  4.2
+                ],
+                "time_after_ms_range": [
+                  3.8,
+                  4.1
+                ],
+                "interpretation": "within noise; no general typical-case speedup is claimed",
+                "independently_rerun": false
+              }
+            ],
+            "committed_regression_review": "The added test verifies the retained-text limit, then checks that parsing resumes with subsequent complete records. Production and regression blobs match the merged commit.",
+            "limits": [
+              "The 256 KiB figure is a logical retained-tail bound measured as UTF-8 bytes, not a bound on process RSS, all allocations, or the whole file.",
+              "The reported timing gain belongs to the stress fixture and is not a general agent-speed or model-inference result.",
+              "Normal complete-line polling is reported as essentially unchanged; a large valid split line is slightly slower.",
+              "Only static source and test review was performed here. The test suite, probes and timing benchmark were not rerun.",
+              "The timing benchmark script is not included among this PR's two changed files; timing values are attributed to its body.",
+              "The PR credits Afloat16's original fix and a maintainer follow-up that moved the bound into the cursor format module and folded the regression into the existing test file."
+            ]
+          }
+        },
+        {
+          "repository": "stablyai/orca",
+          "number": 60857,
+          "url": "https://github.com/stablyai/orca/pull/60857",
+          "source_url": "https://api.github.com/repos/stablyai/orca/pulls/60857",
+          "title": "fix(automations): decode SSH precheck output across packets",
+          "author": "Afloat16",
+          "merged": true,
+          "state": "closed",
+          "public": true,
+          "base_ref": "main",
+          "base_commit_sha": "19bf33c26f256bf0389b4c3e34de9bc0fb300e15",
+          "head_commit_sha": "3d9612d9238e283855fd5c1da929da5f13ac3fe7",
+          "merge_commit_sha": "5bfd78c2368b995a3b46bd40efb85dc4113b94e3",
+          "merged_date": "2026-12-08",
+          "merged_local_date": "2026-12-09",
+          "checked_date": "2026-12-09",
+          "changed_files_count": 2,
+          "all_changed_files_retrieved": true,
+          "all_patch_line_counts_match": true,
+          "merge_files_match_reviewed_head": true,
+          "file_list_source": "https://api.github.com/repos/stablyai/orca/pulls/60857/files?per_page=100&page=1",
+          "body_sha256": "3f91e384ffd0ab70a0322a0ff0c065c51490655b4ded6b9b4a802262ebb81621",
+          "source_files": [
+            {
+              "filename": "src/main/automations/dispatch/precheck-runner.test.ts",
+              "head_blob_sha": "bcf39bdc95cba3961a6bf9831c81051fff32f96b",
+              "additions": 34,
+              "deletions": 1,
+              "complete_patch_line_counts_match": true,
+              "patch_sha256": "0f5bf133db03d8dc3549518b9278324931cafbf6f2edab75dc8f52db82de6d14",
+              "head_source_url": "https://github.com/stablyai/orca/blob/3d9612d9238e283855fd5c1da929da5f13ac3fe7/src/main/automations/dispatch/precheck-runner.test.ts",
+              "merge_blob_sha": "bcf39bdc95cba3961a6bf9831c81051fff32f96b",
+              "merge_matches_reviewed_head": true,
+              "merge_source_url": "https://github.com/stablyai/orca/blob/5bfd78c2368b995a3b46bd40efb85dc4113b94e3/src/main/automations/dispatch/precheck-runner.test.ts",
+              "merge_content_sha256": "d3ead0e0ffe26d47e7086a46a8f8db874b0626f155adc7d174a2c5bb4571c913"
+            },
+            {
+              "filename": "src/main/automations/dispatch/precheck-runner.ts",
+              "head_blob_sha": "8303010471a2f52df4426fc20c1c3ca568133bc6",
+              "additions": 23,
+              "deletions": 14,
+              "complete_patch_line_counts_match": true,
+              "patch_sha256": "f7bbeebf1ab6900b50ad883aa2fa7992722122d36b54570330bbb23365d59bb4",
+              "head_source_url": "https://github.com/stablyai/orca/blob/3d9612d9238e283855fd5c1da929da5f13ac3fe7/src/main/automations/dispatch/precheck-runner.ts",
+              "merge_blob_sha": "8303010471a2f52df4426fc20c1c3ca568133bc6",
+              "merge_matches_reviewed_head": true,
+              "merge_source_url": "https://github.com/stablyai/orca/blob/5bfd78c2368b995a3b46bd40efb85dc4113b94e3/src/main/automations/dispatch/precheck-runner.ts",
+              "merge_content_sha256": "4273e3773a712dc9c396e72b384009447ebbef1d9b5ea9bea9b194a2f927f683"
+            }
+          ],
+          "tests_rerun": false,
+          "benchmarks_rerun": false,
+          "review": {
+            "decision": "selected",
+            "reason": "A production remote-automation capture path now shares the existing bounded byte sink, preserves split UTF-8 output, and avoids repeated decoding and string-tail work. The effect is observable in real output correctness and directly bounded retained payload, with a substantial but explicitly scoped historical capture benchmark.",
+            "production_scope": "runAutomationPrecheck -> runSshPrecheck -> runSshChannelPrecheck in the main process, once per automation run with an SSH precheck. This is a cold path.",
+            "implementation_summary": "Reuse the existing local-runner byte-tail sink for SSH stdout and stderr. Decode once when the run settles, discard leading continuation bytes at a truncated boundary, and retain the existing result shape, 4,000-character display cap and truncation flags. Local Windows decoding remains unchanged.",
+            "reported_results": [
+              {
+                "scenario": "Reported 1 MB ASCII SSH-output capture fixture",
+                "metric": "average processing time per run",
+                "time_before_ms": 3.24,
+                "time_after_ms": 0.055,
+                "provenance": "PR body, Performance section",
+                "independently_rerun": false
+              },
+              {
+                "scenario": "Reported 1 MB CJK SSH-output capture fixture",
+                "metric": "average processing time per run",
+                "time_before_ms": 6.62,
+                "time_after_ms": 0.079,
+                "provenance": "PR body, Performance section",
+                "independently_rerun": false
+              },
+              {
+                "scenario": "Source-level bound for each SSH output stream",
+                "retained_payload_limit_bytes": 16000,
+                "independently_rerun": false,
+                "verification": "4000-character constant multiplied by four; createOutputSink tail path delegates to GrowingByteBuffer.appendRetainedSuffix."
+              }
+            ],
+            "committed_regression_review": "The added regression drives runAutomationPrecheck through a mocked SSH channel and checks exact CJK/emoji stdout and accented stderr after packet splitting. Production and regression blobs match the merged commit.",
+            "limits": [
+              "The 16,000-byte figure describes retained output payload per stream, not the buffer allocator capacity or total process memory; it is not 16 KiB.",
+              "The benchmark measures output handling, not remote command execution time, network latency, complete automation latency, or model inference.",
+              "This path is cold; a short ordinary output has no meaningful speedup. The very fragmented reported stress case still includes a data event above 16 ms, so no universal stall-elimination claim is made.",
+              "The committed test uses a mocked SSH channel. No SSH connection, remote command, project test suite or benchmark was run in this refresh.",
+              "The timing benchmark script is not included among this PR's two changed files; timing values are attributed to its body.",
+              "The PR credits Afloat16's original fix. Its final reviewed implementation reused the existing byte sink instead of retaining the original per-stream StringDecoder design."
+            ]
+          }
+        }
+      ],
+      "candidate_comparison": [
+        {
+          "number": 50315,
+          "title": "fix(codex): cap unfinished rollout lines at the 256 KiB line limit across status polls",
+          "url": "https://github.com/stablyai/orca/pull/50315",
+          "merge_commit_sha": "16bfaac53ee9d579460810527a043fd777ad6b59",
+          "merged_local_date": "2026-11-27",
+          "source_files": [
+            {
+              "filename": "src/shared/agent-hook-listener/providers/codex/codex-rollout-jsonl-cursor.test.ts",
+              "head_blob_sha": "01fc5c33ebd2e852d1391823a6a162d946f1835f",
+              "additions": 25,
+              "deletions": 1,
+              "complete_patch_line_counts_match": true,
+              "patch_sha256": "c4722d71b36130c4ea603328411ab15cd9f337233ddc9811d8c4f024c0e02bf9",
+              "head_source_url": "https://github.com/stablyai/orca/blob/5c2e5ddbf8c0bb94ed50b2ce252725c9c64cf1ad/src/shared/agent-hook-listener/providers/codex/codex-rollout-jsonl-cursor.test.ts",
+              "merge_blob_sha": "01fc5c33ebd2e852d1391823a6a162d946f1835f",
+              "merge_matches_reviewed_head": true,
+              "merge_source_url": "https://github.com/stablyai/orca/blob/16bfaac53ee9d579460810527a043fd777ad6b59/src/shared/agent-hook-listener/providers/codex/codex-rollout-jsonl-cursor.test.ts",
+              "merge_content_sha256": "48166f308c0899ae8dfb3e6528d4942af89a34c37ec71f030fe9fb6552f1fe95"
+            },
+            {
+              "filename": "src/shared/agent-hook-listener/providers/codex/codex-rollout-jsonl-format.ts",
+              "head_blob_sha": "f538e8e4c22f52efc1d0cf659c22d6e505be70f7",
+              "additions": 20,
+              "deletions": 5,
+              "complete_patch_line_counts_match": true,
+              "patch_sha256": "33f50a65ed457dae57d1fd167cf1a92e7e483ab023b1bd15fd276c0b7e2681ca",
+              "head_source_url": "https://github.com/stablyai/orca/blob/5c2e5ddbf8c0bb94ed50b2ce252725c9c64cf1ad/src/shared/agent-hook-listener/providers/codex/codex-rollout-jsonl-format.ts",
+              "merge_blob_sha": "f538e8e4c22f52efc1d0cf659c22d6e505be70f7",
+              "merge_matches_reviewed_head": true,
+              "merge_source_url": "https://github.com/stablyai/orca/blob/16bfaac53ee9d579460810527a043fd777ad6b59/src/shared/agent-hook-listener/providers/codex/codex-rollout-jsonl-format.ts",
+              "merge_content_sha256": "d4a3ff5348b40fe6e9d5071f2e2ace58d1334c6731080ecd5f29f0ca6cdb1a1a"
+            }
+          ],
+          "decision": "selected",
+          "reason": "A bounded cursor state fixes accumulation across real recurring Codex status polls. It combines a directly inspected retained-text bound, resynchronization after omitted records, complete committed regression coverage of the selected behavior, and a clearly scoped historical benchmark with large resource savings.",
+          "production_scope": "Codex rollout status polling; planJsonlRead, alignJsonlCursorBytes and applyJsonlCursorBytes propagate the discard state across reads and re-align prefetched data.",
+          "implementation_summary": "Apply the existing supported-line limit to the unfinished tail between polls, carry the discard state through failed and empty reads, and resume on a subsequent complete record. File shrink handling resets the state through the existing cursor rules.",
+          "reported_results": [
+            {
+              "scenario": "Reported stress fixture covering 40 polls of an oversized unfinished line",
+              "metric": "retained cursor tail measured as UTF-8 bytes",
+              "before": "5 MiB",
+              "after": "at most 256 KiB",
+              "timing_scope": "total production plan/apply time over the whole 40-poll scenario; best of several runs",
+              "time_before_ms": 24.0,
+              "time_after_ms": 0.85,
+              "provenance": "PR body, Performance section",
+              "independently_rerun": false
+            },
+            {
+              "scenario": "Reported normal complete-line fixture covering 2,000 polls",
+              "time_before_ms_range": [
+                3.6,
+                4.2
+              ],
+              "time_after_ms_range": [
+                3.8,
+                4.1
+              ],
+              "interpretation": "within noise; no general typical-case speedup is claimed",
+              "independently_rerun": false
+            }
+          ],
+          "committed_regression_review": "The added test verifies the retained-text limit, then checks that parsing resumes with subsequent complete records. Production and regression blobs match the merged commit.",
+          "limits": [
+            "The 256 KiB figure is a logical retained-tail bound measured as UTF-8 bytes, not a bound on process RSS, all allocations, or the whole file.",
+            "The reported timing gain belongs to the stress fixture and is not a general agent-speed or model-inference result.",
+            "Normal complete-line polling is reported as essentially unchanged; a large valid split line is slightly slower.",
+            "Only static source and test review was performed here. The test suite, probes and timing benchmark were not rerun.",
+            "The timing benchmark script is not included among this PR's two changed files; timing values are attributed to its body.",
+            "The PR credits Afloat16's original fix and a maintainer follow-up that moved the bound into the cursor format module and folded the regression into the existing test file."
+          ]
+        },
+        {
+          "number": 60857,
+          "title": "fix(automations): decode SSH precheck output across packets",
+          "url": "https://github.com/stablyai/orca/pull/60857",
+          "merge_commit_sha": "5bfd78c2368b995a3b46bd40efb85dc4113b94e3",
+          "merged_local_date": "2026-12-09",
+          "source_files": [
+            {
+              "filename": "src/main/automations/dispatch/precheck-runner.test.ts",
+              "head_blob_sha": "bcf39bdc95cba3961a6bf9831c81051fff32f96b",
+              "additions": 34,
+              "deletions": 1,
+              "complete_patch_line_counts_match": true,
+              "patch_sha256": "0f5bf133db03d8dc3549518b9278324931cafbf6f2edab75dc8f52db82de6d14",
+              "head_source_url": "https://github.com/stablyai/orca/blob/3d9612d9238e283855fd5c1da929da5f13ac3fe7/src/main/automations/dispatch/precheck-runner.test.ts",
+              "merge_blob_sha": "bcf39bdc95cba3961a6bf9831c81051fff32f96b",
+              "merge_matches_reviewed_head": true,
+              "merge_source_url": "https://github.com/stablyai/orca/blob/5bfd78c2368b995a3b46bd40efb85dc4113b94e3/src/main/automations/dispatch/precheck-runner.test.ts",
+              "merge_content_sha256": "d3ead0e0ffe26d47e7086a46a8f8db874b0626f155adc7d174a2c5bb4571c913"
+            },
+            {
+              "filename": "src/main/automations/dispatch/precheck-runner.ts",
+              "head_blob_sha": "8303010471a2f52df4426fc20c1c3ca568133bc6",
+              "additions": 23,
+              "deletions": 14,
+              "complete_patch_line_counts_match": true,
+              "patch_sha256": "f7bbeebf1ab6900b50ad883aa2fa7992722122d36b54570330bbb23365d59bb4",
+              "head_source_url": "https://github.com/stablyai/orca/blob/3d9612d9238e283855fd5c1da929da5f13ac3fe7/src/main/automations/dispatch/precheck-runner.ts",
+              "merge_blob_sha": "8303010471a2f52df4426fc20c1c3ca568133bc6",
+              "merge_matches_reviewed_head": true,
+              "merge_source_url": "https://github.com/stablyai/orca/blob/5bfd78c2368b995a3b46bd40efb85dc4113b94e3/src/main/automations/dispatch/precheck-runner.ts",
+              "merge_content_sha256": "4273e3773a712dc9c396e72b384009447ebbef1d9b5ea9bea9b194a2f927f683"
+            }
+          ],
+          "decision": "selected",
+          "reason": "A production remote-automation capture path now shares the existing bounded byte sink, preserves split UTF-8 output, and avoids repeated decoding and string-tail work. The effect is observable in real output correctness and directly bounded retained payload, with a substantial but explicitly scoped historical capture benchmark.",
+          "production_scope": "runAutomationPrecheck -> runSshPrecheck -> runSshChannelPrecheck in the main process, once per automation run with an SSH precheck. This is a cold path.",
+          "implementation_summary": "Reuse the existing local-runner byte-tail sink for SSH stdout and stderr. Decode once when the run settles, discard leading continuation bytes at a truncated boundary, and retain the existing result shape, 4,000-character display cap and truncation flags. Local Windows decoding remains unchanged.",
+          "reported_results": [
+            {
+              "scenario": "Reported 1 MB ASCII SSH-output capture fixture",
+              "metric": "average processing time per run",
+              "time_before_ms": 3.24,
+              "time_after_ms": 0.055,
+              "provenance": "PR body, Performance section",
+              "independently_rerun": false
+            },
+            {
+              "scenario": "Reported 1 MB CJK SSH-output capture fixture",
+              "metric": "average processing time per run",
+              "time_before_ms": 6.62,
+              "time_after_ms": 0.079,
+              "provenance": "PR body, Performance section",
+              "independently_rerun": false
+            },
+            {
+              "scenario": "Source-level bound for each SSH output stream",
+              "retained_payload_limit_bytes": 16000,
+              "independently_rerun": false,
+              "verification": "4000-character constant multiplied by four; createOutputSink tail path delegates to GrowingByteBuffer.appendRetainedSuffix."
+            }
+          ],
+          "committed_regression_review": "The added regression drives runAutomationPrecheck through a mocked SSH channel and checks exact CJK/emoji stdout and accented stderr after packet splitting. Production and regression blobs match the merged commit.",
+          "limits": [
+            "The 16,000-byte figure describes retained output payload per stream, not the buffer allocator capacity or total process memory; it is not 16 KiB.",
+            "The benchmark measures output handling, not remote command execution time, network latency, complete automation latency, or model inference.",
+            "This path is cold; a short ordinary output has no meaningful speedup. The very fragmented reported stress case still includes a data event above 16 ms, so no universal stall-elimination claim is made.",
+            "The committed test uses a mocked SSH channel. No SSH connection, remote command, project test suite or benchmark was run in this refresh.",
+            "The timing benchmark script is not included among this PR's two changed files; timing values are attributed to its body.",
+            "The PR credits Afloat16's original fix. Its final reviewed implementation reused the existing byte sink instead of retaining the original per-stream StringDecoder design."
+          ]
+        },
+        {
+          "number": 49733,
+          "title": "fix(terminal): strip OSC/DCS/APC payloads from observed terminal text",
+          "url": "https://github.com/stablyai/orca/pull/49733",
+          "merge_commit_sha": "2b33f1c1b47fad6f48ff2a5a7d1e81c8306f3449",
+          "merged_local_date": "2026-11-27",
+          "source_files": [
+            {
+              "filename": "config/scripts/performance/terminal-stream/terminal-control-strip-benchmark.mjs",
+              "head_blob_sha": "4a098ed535be6ba364b5c08b4543214c679c7325",
+              "additions": 7,
+              "deletions": 6,
+              "complete_patch_line_counts_match": true,
+              "patch_sha256": "79fe3fd38ce4bc0b0e328299671b5fa9270d9ab57297b10d514612ac0e50b8aa",
+              "head_source_url": "https://github.com/stablyai/orca/blob/2987a77c37baf84f772350a3a09bee996dec7eae/config/scripts/performance/terminal-stream/terminal-control-strip-benchmark.mjs"
+            },
+            {
+              "filename": "src/shared/agent-status/output/command-code-output-status.test.ts",
+              "head_blob_sha": "bc9a2cfff2885d083b90347bba4854e2befd73b3",
+              "additions": 20,
+              "deletions": 0,
+              "complete_patch_line_counts_match": true,
+              "patch_sha256": "4ecf06d150ea363a09f6024ed684dbf3cc10191322e4bc353dd1a204f5e719ac",
+              "head_source_url": "https://github.com/stablyai/orca/blob/2987a77c37baf84f772350a3a09bee996dec7eae/src/shared/agent-status/output/command-code-output-status.test.ts"
+            },
+            {
+              "filename": "src/shared/agent-status/output/command-code-output-status.ts",
+              "head_blob_sha": "1473989128f9ff96a96a29d04e6ff20d46e695e5",
+              "additions": 3,
+              "deletions": 1,
+              "complete_patch_line_counts_match": true,
+              "patch_sha256": "a0b8490aed9b46eea97d91a3c3ca9dfa3efa1dc3cd29d43ea806a9bc0b93abc3",
+              "head_source_url": "https://github.com/stablyai/orca/blob/2987a77c37baf84f772350a3a09bee996dec7eae/src/shared/agent-status/output/command-code-output-status.ts"
+            },
+            {
+              "filename": "src/shared/terminal/protocol/escape/terminal-control-stripping.test.ts",
+              "head_blob_sha": "df7ad020cfbd9689d10b4ef5030c0d5dcd15ebeb",
+              "additions": 12,
+              "deletions": 0,
+              "complete_patch_line_counts_match": true,
+              "patch_sha256": "b70c8a37bd02b8341ada8c5a9834099002e15d9abdfa3ea93cba7e54155aea9b",
+              "head_source_url": "https://github.com/stablyai/orca/blob/2987a77c37baf84f772350a3a09bee996dec7eae/src/shared/terminal/protocol/escape/terminal-control-stripping.test.ts"
+            },
+            {
+              "filename": "src/shared/terminal/protocol/escape/terminal-control-stripping.ts",
+              "head_blob_sha": "5b125e84f183871112614dff8fe38cecb71bf333",
+              "additions": 3,
+              "deletions": 5,
+              "complete_patch_line_counts_match": true,
+              "patch_sha256": "fb77fb5de5da17ca1828ee3eff89acb89ff15648452a0ea3ae32d5e2a29cec41",
+              "head_source_url": "https://github.com/stablyai/orca/blob/2987a77c37baf84f772350a3a09bee996dec7eae/src/shared/terminal/protocol/escape/terminal-control-stripping.ts"
+            }
+          ],
+          "decision": "strong_alternative_not_selected",
+          "reason": "Important terminal-observer correctness and a real hot path, with committed sanitizer and detector tests plus benchmark-source alignment. The largest 4–5x ratios are for large or unfinished control-string microbenchmarks; normal 4 KiB observations and the bounded end-to-end detector change much less. The selected work has a clearer retained-resource improvement and complementary remote-output behavior.",
+          "production_scope": "Shared terminal control stripping and Command Code status observer in the main process and renderer/mobile-related consumers.",
+          "limits": [
+            "Do not turn the isolated sanitizer ratios into a complete agent throughput claim. No tests or benchmarks were rerun."
+          ]
+        },
+        {
+          "number": 50395,
+          "title": "fix(google): avoid argument overflow when rendering large Sheets",
+          "url": "https://github.com/stablyai/orca/pull/50395",
+          "merge_commit_sha": "d025623ad688dea51320636feecab5f0920a3d66",
+          "merged_local_date": "2026-11-27",
+          "source_files": [
+            {
+              "filename": "src/main/google/google-sheets.ts",
+              "head_blob_sha": "ff4487522baff4a6013f1a908b121de11782c6e9",
+              "additions": 1,
+              "deletions": 1,
+              "complete_patch_line_counts_match": true,
+              "patch_sha256": "d9ac470c07b9375e9a1e60e36e7c15c56e8f735672da8d81d9897aa710a2c38e",
+              "head_source_url": "https://github.com/stablyai/orca/blob/2ae3c70537e3494b9f6c96240573cabe3b88d26e/src/main/google/google-sheets.ts"
+            },
+            {
+              "filename": "src/shared/google/sheets-a1-native.test.ts",
+              "head_blob_sha": "59e9ca14f8caf446ef60d723262127aa6f25fb54",
+              "additions": 11,
+              "deletions": 0,
+              "complete_patch_line_counts_match": true,
+              "patch_sha256": "dd8743d120c964859683a018a15ca005b45e40a2cf5d3160077fc51a820707f7",
+              "head_source_url": "https://github.com/stablyai/orca/blob/2ae3c70537e3494b9f6c96240573cabe3b88d26e/src/shared/google/sheets-a1-native.test.ts"
+            },
+            {
+              "filename": "src/shared/google/sheets-a1.ts",
+              "head_blob_sha": "c01d950715b28534b6d1bf6c17057ef1de28a2d0",
+              "additions": 1,
+              "deletions": 1,
+              "complete_patch_line_counts_match": true,
+              "patch_sha256": "5aa4bc2ba0835fcb0918b51a3e7a20c7639f16453ad779cdfdef4f70d98d7586",
+              "head_source_url": "https://github.com/stablyai/orca/blob/2ae3c70537e3494b9f6c96240573cabe3b88d26e/src/shared/google/sheets-a1.ts"
+            }
+          ],
+          "decision": "strong_alternative_not_selected",
+          "reason": "Fixes large-sheet rendering and continuation failures using a linear width reduction and a committed native Node test. The measured speedup is only the width-calculation helper, below one millisecond even at 100,000 rows, so it is less representative of the agent harness than the selected stateful capture fixes.",
+          "production_scope": "Google Sheets text rendering and continuation-range construction.",
+          "limits": [
+            "Network reads and total Sheet rendering time are not measured by the quoted width microbenchmarks. No tests or benchmarks were rerun."
+          ]
+        },
+        {
+          "number": 50334,
+          "title": "fix(skills): serialize append, commit, take and cancel within each upload session",
+          "url": "https://github.com/stablyai/orca/pull/50334",
+          "merge_commit_sha": "3a30120d419884317edf19e7107de7a020f41055",
+          "merged_local_date": "2026-11-27",
+          "source_files": [
+            {
+              "filename": "src/main/skills/runtime-upload/skill-upload-session-order.test.ts",
+              "head_blob_sha": "482a3736ef873f3e6b4837fe3f9f3b6adede98cb",
+              "additions": 42,
+              "deletions": 0,
+              "complete_patch_line_counts_match": true,
+              "patch_sha256": "39ebcb66366cd892396e73ac2b5d7a062655d1d26f34d1c94fa09863815ab4fe",
+              "head_source_url": "https://github.com/stablyai/orca/blob/e5e162d07f8b39a55b0fd975fbb2574e1a81d66e/src/main/skills/runtime-upload/skill-upload-session-order.test.ts"
+            },
+            {
+              "filename": "src/main/skills/runtime-upload/skill-upload-session-service.ts",
+              "head_blob_sha": "517f4717b27318c18f7810e4f2d688d3b3099be7",
+              "additions": 18,
+              "deletions": 21,
+              "complete_patch_line_counts_match": true,
+              "patch_sha256": "5b558d510b6268fe441a47fdeb8bdd33615b0472733b7bcc82f520664905d5a1",
+              "head_source_url": "https://github.com/stablyai/orca/blob/e5e162d07f8b39a55b0fd975fbb2574e1a81d66e/src/main/skills/runtime-upload/skill-upload-session-service.ts"
+            }
+          ],
+          "decision": "strong_alternative_not_selected",
+          "reason": "Serializes append/commit/take/cancel per upload while retaining cross-upload concurrency and lifecycle admission. Its committed exact-byte regression is substantial correctness work, but normal sequential timings are unchanged and burst timings become slower because retries are correctly verified. Best retained as a reliability alternative, not a speedup claim.",
+          "production_scope": "Skill-upload session lifecycle and idempotent retries.",
+          "limits": [
+            "PR-reported broad skills suite includes one unrelated existing failure. No tests or benchmarks were rerun."
+          ]
+        },
+        {
+          "number": 60919,
+          "title": "fix(integrations): replace Linear and Jira registries atomically on write",
+          "url": "https://github.com/stablyai/orca/pull/60919",
+          "merge_commit_sha": "d7cff69262570d6a9bba322d96c58867bdd86490",
+          "merged_local_date": "2026-12-09",
+          "source_files": [
+            {
+              "filename": "src/main/credentials/credential-file-io.test.ts",
+              "head_blob_sha": "ea9abc0ca3622d23825bbeb5b71e5b8e417bf0cf",
+              "additions": 102,
+              "deletions": 0,
+              "complete_patch_line_counts_match": true,
+              "patch_sha256": "ef97fcd97e3ead3e7f9d01d2fc24d5464b5c6d67784276ae16818a7be237a336",
+              "head_source_url": "https://github.com/stablyai/orca/blob/19812ad017a7b76d3e090da344f50e95caaf5110/src/main/credentials/credential-file-io.test.ts"
+            },
+            {
+              "filename": "src/main/credentials/credential-file-io.ts",
+              "head_blob_sha": "1c0487165c988f42ab0723b79dd4ecd1ca08ab57",
+              "additions": 15,
+              "deletions": 7,
+              "complete_patch_line_counts_match": true,
+              "patch_sha256": "cfb3a9990d4839099d1b2b2ec81b6e0d50dfcc68224c4592d707e6420dbf9a53",
+              "head_source_url": "https://github.com/stablyai/orca/blob/19812ad017a7b76d3e090da344f50e95caaf5110/src/main/credentials/credential-file-io.ts"
+            },
+            {
+              "filename": "src/main/jira/site-credential-store.ts",
+              "head_blob_sha": "e8541962a532d17f39d3481df34713d808dca31b",
+              "additions": 7,
+              "deletions": 6,
+              "complete_patch_line_counts_match": true,
+              "patch_sha256": "857e7d3d34e76dddb9c6a36120a2382f57cd923ab6ffc6d1c4801ac96417cd6d",
+              "head_source_url": "https://github.com/stablyai/orca/blob/19812ad017a7b76d3e090da344f50e95caaf5110/src/main/jira/site-credential-store.ts"
+            },
+            {
+              "filename": "src/main/linear/accounts/linear-workspace-registry.ts",
+              "head_blob_sha": "4d81a4794fab2e7058ca201e9e62c37cfd9fad6a",
+              "additions": 7,
+              "deletions": 6,
+              "complete_patch_line_counts_match": true,
+              "patch_sha256": "2904184703962d3aa6afa4c04261779629274bf080ea56507b5d3cd214723016",
+              "head_source_url": "https://github.com/stablyai/orca/blob/19812ad017a7b76d3e090da344f50e95caaf5110/src/main/linear/accounts/linear-workspace-registry.ts"
+            }
+          ],
+          "decision": "strong_alternative_not_selected",
+          "reason": "Protects Linear/Jira registry contents on interrupted regular-file replacement and integrates bounded Windows rename retries with publication fences. Significant durability work, but extra staging I/O makes saves slower, and symlink writes deliberately remain non-atomic. The selected pair better matches the requested conspicuous resource and output-processing improvements.",
+          "production_scope": "User-triggered integration-registry persistence and shared credential-file staging.",
+          "limits": [
+            "Atomicity applies to regular files, not the intentionally preserved symlink path. No tests or benchmarks were rerun."
+          ]
+        },
+        {
+          "number": 50333,
+          "title": "fix(ai-vault): bound CodeBuddy prompt-derived session titles",
+          "url": "https://github.com/stablyai/orca/pull/50333",
+          "merge_commit_sha": "e59e85fe73ff0043a2b3f24698e42d06dd9ee0d8",
+          "merged_local_date": "2026-11-27",
+          "source_files": [
+            {
+              "filename": "src/main/ai-vault-search/storage/session-search-schema.ts",
+              "head_blob_sha": "5e884a75b5f52a87447b77bfbbd9d391c7ce7162",
+              "additions": 3,
+              "deletions": 1,
+              "complete_patch_line_counts_match": true,
+              "patch_sha256": "e70e0da3e367c6d0813394183d264d5ac2bd09d086bad894ebc2fd234045a6cf",
+              "head_source_url": "https://github.com/stablyai/orca/blob/2d2e61b0f64b0ab3dc7d18f9adfe6854a3d7d0c8/src/main/ai-vault-search/storage/session-search-schema.ts"
+            },
+            {
+              "filename": "src/main/ai-vault/parse-cache/session-parse-cache-database.ts",
+              "head_blob_sha": "0c3761432859c3542efa75e305dbe27ff44a568d",
+              "additions": 5,
+              "deletions": 0,
+              "complete_patch_line_counts_match": true,
+              "patch_sha256": "4fe7e1831c720da159ea04f5f91b70622abfd8018ac1a0c90e74ac3651e8a8cb",
+              "head_source_url": "https://github.com/stablyai/orca/blob/2d2e61b0f64b0ab3dc7d18f9adfe6854a3d7d0c8/src/main/ai-vault/parse-cache/session-parse-cache-database.ts"
+            },
+            {
+              "filename": "src/main/ai-vault/scanners/codebuddy/session-scanner-codebuddy-parser.ts",
+              "head_blob_sha": "38ee0c7a3973c38a84b975eae73f6424dd961df3",
+              "additions": 1,
+              "deletions": 1,
+              "complete_patch_line_counts_match": true,
+              "patch_sha256": "dde6a684c4206437703c0af9f593aa60e5c91b3eb8897b75438b5c76a4d7cb8f",
+              "head_source_url": "https://github.com/stablyai/orca/blob/2d2e61b0f64b0ab3dc7d18f9adfe6854a3d7d0c8/src/main/ai-vault/scanners/codebuddy/session-scanner-codebuddy-parser.ts"
+            },
+            {
+              "filename": "src/main/ai-vault/scanners/codebuddy/session-scanner-codebuddy-title.test.ts",
+              "head_blob_sha": "5f423b6b7bd3aea90f04f6998c27e49e3e4d78a5",
+              "additions": 22,
+              "deletions": 0,
+              "complete_patch_line_counts_match": true,
+              "patch_sha256": "b2f8f5a8869a4ca246ff3e2d27f521e0ebe9108afd7914795f2b11154ee65c15",
+              "head_source_url": "https://github.com/stablyai/orca/blob/2d2e61b0f64b0ab3dc7d18f9adfe6854a3d7d0c8/src/main/ai-vault/scanners/codebuddy/session-scanner-codebuddy-title.test.ts"
+            }
+          ],
+          "decision": "strong_alternative_not_selected",
+          "reason": "Bounds CodeBuddy prompt-derived titles and repairs both parse and search caches. Useful state normalization, but the title change reuses an existing normalizer and the largest query-time comparison concerns a one-time cache repair rather than recurring agent execution.",
+          "production_scope": "AI Vault scanner, parse cache and session-history search index.",
+          "limits": [
+            "The 96-code-unit title bound does not truncate stored transcript content. No tests or benchmarks were rerun."
+          ]
+        },
+        {
+          "number": 49723,
+          "title": "fix(concurrency): return a stable abort error for non-Error abort reasons",
+          "url": "https://github.com/stablyai/orca/pull/49723",
+          "merge_commit_sha": "bf089dde64fa09579a1a9226631fc868318ac592",
+          "merged_local_date": "2026-11-27",
+          "source_files": [
+            {
+              "filename": "src/shared/concurrency/abort-signal-reason.test.ts",
+              "head_blob_sha": "e224202f4e69e38ebf99adf978635f3aec1e7cb7",
+              "additions": 18,
+              "deletions": 0,
+              "complete_patch_line_counts_match": true,
+              "patch_sha256": "eb9bba70c65be52862834ae0d00e728f2d2a2cc1fbc1a03754282693d9b9c870",
+              "head_source_url": "https://github.com/stablyai/orca/blob/b3e151561d9c0f5ff1f1920a2c2f7cb6b7c4a83f/src/shared/concurrency/abort-signal-reason.test.ts"
+            },
+            {
+              "filename": "src/shared/concurrency/abort-signal-reason.ts",
+              "head_blob_sha": "5af4dba556694735ec26878757d00935acdb308f",
+              "additions": 8,
+              "deletions": 1,
+              "complete_patch_line_counts_match": true,
+              "patch_sha256": "ac9e1eb8105243dd5a5b880cf4c38bf95dd483a59e1e4ad7450e4aa4714997da",
+              "head_source_url": "https://github.com/stablyai/orca/blob/b3e151561d9c0f5ff1f1920a2c2f7cb6b7c4a83f/src/shared/concurrency/abort-signal-reason.ts"
+            }
+          ],
+          "decision": "strong_alternative_not_selected",
+          "reason": "Correctly preserves abort-reason identity via a WeakMap and has a focused regression. The dramatic repeated-lookup ratio comes from avoiding Error-stack allocation on a cold cancellation path; first lookup still allocates and typical Error reasons are unchanged. It would overemphasize a microbenchmark relative to the selected work.",
+          "production_scope": "Shared cancellation normalization, propagated to agent/session lifecycle consumers.",
+          "limits": [
+            "No application-level speed improvement is established. No tests or benchmarks were rerun."
+          ]
+        }
+      ],
+      "previous_selection_comparison": [
+        {
+          "number": 49722,
+          "url": "https://github.com/stablyai/orca/pull/49722",
+          "reason": "Consistent promise rejection is useful correctness work, but its body explicitly reports no performance improvement and the scope is a small-batch error path."
+        },
+        {
+          "number": 49725,
+          "url": "https://github.com/stablyai/orca/pull/49725",
+          "reason": "Correct deadline handling is useful scheduling work, but per-schedule cost is effectively unchanged and the current pair demonstrates more visible retained-resource and output-correctness effects."
+        }
+      ],
+      "dependency_review": [
+        {
+          "path": "src/shared/automations/launch/automation-precheck.ts",
+          "ref": "5bfd78c2368b995a3b46bd40efb85dc4113b94e3",
+          "blob_sha": "422ba5ef58ad79d7a8516d785974732bfc33c64e",
+          "content_sha256": "38701187aa243414b82c9e40643eadd9f6207edda5ea3f7781a3bf80f2b95b49",
+          "source_url": "https://github.com/stablyai/orca/blob/5bfd78c2368b995a3b46bd40efb85dc4113b94e3/src/shared/automations/launch/automation-precheck.ts"
+        },
+        {
+          "path": "src/packages/process-host/src/bounded-output-sink.ts",
+          "ref": "5bfd78c2368b995a3b46bd40efb85dc4113b94e3",
+          "blob_sha": "b63a852f7111ffb64c250bac35a587498be4b09e",
+          "content_sha256": "a3f0b81ef98280f86c63dde977f5bda83095eb90e9426c90d92533bad35b17e5",
+          "source_url": "https://github.com/stablyai/orca/blob/5bfd78c2368b995a3b46bd40efb85dc4113b94e3/src/packages/process-host/src/bounded-output-sink.ts"
+        },
+        {
+          "path": "src/packages/process-host/src/growing-byte-buffer.ts",
+          "ref": "5bfd78c2368b995a3b46bd40efb85dc4113b94e3",
+          "blob_sha": "c384d228bea407a8b2ba87112609a97f48bf19da",
+          "content_sha256": "69ba4875b314316fa94c5eada15b6e333625d0d63fc23bcacb692a5782d8d16a",
+          "source_url": "https://github.com/stablyai/orca/blob/5bfd78c2368b995a3b46bd40efb85dc4113b94e3/src/packages/process-host/src/growing-byte-buffer.ts"
+        }
+      ],
+      "validation_scope": {
+        "current_review": "read-only GitHub metadata, complete changed-file patches, selected merged file contents and bounded-sink dependencies",
+        "test_execution": "none",
+        "benchmark_execution": "none",
+        "network_or_shell_execution_of_upstream_code": "none",
+        "timing_provenance": "Historical numbers reported in the selected PR bodies; not independently rerun or generalized to application throughput.",
+        "attribution": "Afloat16 is the merged PR author; both PR bodies also describe maintainer review/follow-up contributions.",
+        "raw_reproduction_content_published": false
+      },
+      "current_pr_review": true,
+      "stars": 167454,
+      "metadata_checked_date": "2026-12-09",
+      "metadata_source": "https://github.com/Afloat16/Afloat16/blob/650de9a42a596cae965b4f5ed31eca3175103d9f/docs/metadata-refresh-2026-12-09-r2.json"
+    },
+    {
+      "repository": "storytold/craft-anything",
+      "name": "Craft Anything",
+      "local_date": "2026-11-25",
+      "merged_local_date": "2026-11-25",
+      "description_en": "Bound native data-flow graph construction before decoding (105.389→0.173 ms in a synthetic fixture) and reuse byte-verified evidence (five unchanged refreshes: 256.61→28.55 ms in a development test).",
+      "description_zh": "在解码前按节点预算约束原生数据流构图（合成用例 105.389→0.173 ms）；用完整字节摘要复用证据，开发测试中 5 次未变刷新从 256.61 ms 降至 28.55 ms。",
+      "selected_pr_numbers": [
+        1598,
+        2211
+      ],
+      "selection_status": "retained_without_new_engineering_review",
+      "current_pr_review": false,
+      "original_review_date": "2026-12-02",
+      "tests_rerun": false,
+      "preceding_selection_source": "https://github.com/Afloat16/Afloat16/blob/650de9a42a596cae965b4f5ed31eca3175103d9f/docs/featured-selection-2026-12-09-r2.json",
+      "original_engineering_source": "https://github.com/Afloat16/Afloat16/blob/dd94886be78ec5368ec3e87237d606998dfdd63e/docs/engineering-selection-2026-12-02-r3.json",
+      "stars": 50704,
+      "metadata_checked_date": "2026-12-09",
+      "metadata_source": "https://github.com/Afloat16/Afloat16/blob/650de9a42a596cae965b4f5ed31eca3175103d9f/docs/metadata-refresh-2026-12-09-r2.json"
+    },
+    {
+      "snapshot_date": "2026-12-09",
+      "refresh_id": "2026-12-09-r3",
+      "timezone": "Asia/Shanghai",
+      "user": "Afloat16",
+      "baseline_commit": "650de9a42a596cae965b4f5ed31eca3175103d9f",
+      "baseline_source": "https://github.com/Afloat16/Afloat16/blob/650de9a42a596cae965b4f5ed31eca3175103d9f/docs/featured-selection-2026-12-09-r2.json",
+      "repository": "Shubhamsaboo/awesome-llm-apps",
+      "name": "Awesome LLM Apps",
+      "review_purpose": "Reselect the most representative and most clearly improved merged contributions across the complete authored merged history, prioritizing practical impact and evidence quality over the largest advertised multiplier.",
+      "selected_pr_numbers": [
+        1460,
+        1452
+      ],
+      "previous_selected_pr_numbers": [
+        1364,
+        1366
+      ],
+      "local_date": "2026-12-09",
+      "merged_local_date": "2026-12-09",
+      "description_en": "Vectorize multimodal RAG projection and keep embedding waits outside the index lock (reported local snapshot for 500 sources at 768 dimensions: 3,427.70→473.48 ms); read video frames in batches of six, reducing reported peak Python allocations by about 90% in a fixture with 60 frames.",
+      "description_zh": "向量化多模态 RAG 投影，并将嵌入等待移出索引锁（已报告的 500 源×768 维本地快照：3,427.70→473.48 ms）；视频帧按 6 帧分批读取，60 帧用例的 Python 峰值分配约降低 90%。",
+      "description_scope": "The CPU and allocation figures describe separate historical local fixtures in two applications. Both selected implementation/test diffs and merged file identities were inspected; timings and allocations were not rerun.",
+      "search_verification": {
+        "source_url": "https://api.github.com/search/issues?q=author%3AAfloat16%20repo%3AShubhamsaboo%2Fawesome-llm-apps%20is%3Apr%20is%3Amerged&per_page=100&page=1&sort=created&order=desc",
+        "query": "author:Afloat16 repo:Shubhamsaboo/awesome-llm-apps is:pr is:merged",
+        "total_count": 67,
+        "incomplete_results": false,
+        "per_page": 100,
+        "pages": 1,
+        "returned": 67,
+        "unique_identities": 67,
+        "complete": true,
+        "all_titles_and_bodies_screened": true
+      },
+      "summary": {
+        "merged_prs_screened": 67,
+        "complete_diff_candidates_reviewed": 6,
+        "complete_diff_files_reviewed": 16,
+        "selected_pr_count": 2,
+        "selected_changed_files_reviewed": 7,
+        "selected_merge_files_identical_to_pr_head": 7,
+        "tests_rerun": false,
+        "benchmarks_rerun": false,
+        "no_network_or_model_execution": true
+      },
+      "screened_merged_prs": [
+        {
+          "number": 1491,
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1491",
+          "title": "fix(vc-diligence): date projections and close failed charts",
+          "author": "Afloat16",
+          "merged_date": "2026-12-08",
+          "merged_local_date": "2026-12-09",
+          "full_diff_reviewed": false,
+          "title_and_body_screened": true
+        },
+        {
+          "number": 1490,
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1490",
+          "title": "fix(multi-memory): use session credentials for memory and chat",
+          "author": "Afloat16",
+          "merged_date": "2026-12-08",
+          "merged_local_date": "2026-12-09",
+          "full_diff_reviewed": false,
+          "title_and_body_screened": true
+        },
+        {
+          "number": 1489,
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1489",
+          "title": "fix(qwen-rag): preserve retrievable state after failed ingestion",
+          "author": "Afloat16",
+          "merged_date": "2026-12-08",
+          "merged_local_date": "2026-12-09",
+          "full_diff_reviewed": false,
+          "title_and_body_screened": true
+        },
+        {
+          "number": 1488,
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1488",
+          "title": "fix(fraud-investigation): floor decimal capacity inputs exactly",
+          "author": "Afloat16",
+          "merged_date": "2026-12-08",
+          "merged_local_date": "2026-12-09",
+          "full_diff_reviewed": false,
+          "title_and_body_screened": true
+        },
+        {
+          "number": 1487,
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1487",
+          "title": "fix(launch-intelligence): invalidate reports when the company changes",
+          "author": "Afloat16",
+          "merged_date": "2026-12-08",
+          "merged_local_date": "2026-12-09",
+          "full_diff_reviewed": false,
+          "title_and_body_screened": true
+        },
+        {
+          "number": 1486,
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1486",
+          "title": "fix(mixture): preserve usable references and the original question",
+          "author": "Afloat16",
+          "merged_date": "2026-12-08",
+          "merged_local_date": "2026-12-09",
+          "full_diff_reviewed": false,
+          "title_and_body_screened": true
+        },
+        {
+          "number": 1485,
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1485",
+          "title": "fix(sessions): honor storage lifetime in the Streamlit demo",
+          "author": "Afloat16",
+          "merged_date": "2026-12-08",
+          "merged_local_date": "2026-12-09",
+          "full_diff_reviewed": false,
+          "title_and_body_screened": true
+        },
+        {
+          "number": 1484,
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1484",
+          "title": "fix(substack): reuse the newsletter index between questions",
+          "author": "Afloat16",
+          "merged_date": "2026-12-08",
+          "merged_local_date": "2026-12-09",
+          "full_diff_reviewed": false,
+          "title_and_body_screened": true
+        },
+        {
+          "number": 1483,
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1483",
+          "title": "fix(personalized-memory): use the pinned Mem0 response contract",
+          "author": "Afloat16",
+          "merged_date": "2026-12-08",
+          "merged_local_date": "2026-12-09",
+          "full_diff_reviewed": false,
+          "title_and_body_screened": true
+        },
+        {
+          "number": 1482,
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1482",
+          "title": "fix(mcp-app-builder): preserve live workspace files during export",
+          "author": "Afloat16",
+          "merged_date": "2026-12-08",
+          "merged_local_date": "2026-12-09",
+          "full_diff_reviewed": false,
+          "title_and_body_screened": true
+        },
+        {
+          "number": 1480,
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1480",
+          "title": "fix(mcp-showcase): retain unspent portfolio allocation as cash",
+          "author": "Afloat16",
+          "merged_date": "2026-12-08",
+          "merged_local_date": "2026-12-09",
+          "full_diff_reviewed": false,
+          "title_and_body_screened": true
+        },
+        {
+          "number": 1478,
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1478",
+          "title": "fix(thinkpath): ignore superseded automatic path refreshes",
+          "author": "Afloat16",
+          "merged_date": "2026-12-08",
+          "merged_local_date": "2026-12-09",
+          "full_diff_reviewed": false,
+          "title_and_body_screened": true
+        },
+        {
+          "number": 1476,
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1476",
+          "title": "fix(utility): calculate date breakdowns using calendar months",
+          "author": "Afloat16",
+          "merged_date": "2026-12-08",
+          "merged_local_date": "2026-12-09",
+          "full_diff_reviewed": false,
+          "title_and_body_screened": true
+        },
+        {
+          "number": 1475,
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1475",
+          "title": "fix(dependency-doctor): handle absent PyPI yank reasons",
+          "author": "Afloat16",
+          "merged_date": "2026-12-08",
+          "merged_local_date": "2026-12-09",
+          "full_diff_reviewed": false,
+          "title_and_body_screened": true
+        },
+        {
+          "number": 1474,
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1474",
+          "title": "fix(excaliflow): accept IPv6 loopback for Ollama suggestions",
+          "author": "Afloat16",
+          "merged_date": "2026-12-08",
+          "merged_local_date": "2026-12-09",
+          "full_diff_reviewed": false,
+          "title_and_body_screened": true
+        },
+        {
+          "number": 1473,
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1473",
+          "title": "fix(ripple): validate classification results per batch",
+          "author": "Afloat16",
+          "merged_date": "2026-12-08",
+          "merged_local_date": "2026-12-09",
+          "full_diff_reviewed": false,
+          "title_and_body_screened": true
+        },
+        {
+          "number": 1472,
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1472",
+          "title": "fix(needle): preserve Unicode characters at passage boundaries",
+          "author": "Afloat16",
+          "merged_date": "2026-12-08",
+          "merged_local_date": "2026-12-09",
+          "full_diff_reviewed": false,
+          "title_and_body_screened": true
+        },
+        {
+          "number": 1471,
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1471",
+          "title": "fix(vision-rag): reuse processed PDF uploads across reruns",
+          "author": "Afloat16",
+          "merged_date": "2026-12-08",
+          "merged_local_date": "2026-12-09",
+          "full_diff_reviewed": false,
+          "title_and_body_screened": true
+        },
+        {
+          "number": 1470,
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1470",
+          "title": "fix(rag-routing): reuse retrieved documents when generating the answer",
+          "author": "Afloat16",
+          "merged_date": "2026-12-08",
+          "merged_local_date": "2026-12-09",
+          "full_diff_reviewed": false,
+          "title_and_body_screened": true
+        },
+        {
+          "number": 1469,
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1469",
+          "title": "fix(beifong): correct FAISS similarity and small-IVF searches",
+          "author": "Afloat16",
+          "merged_date": "2026-12-08",
+          "merged_local_date": "2026-12-09",
+          "full_diff_reviewed": false,
+          "title_and_body_screened": true
+        },
+        {
+          "number": 1461,
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1461",
+          "title": "fix(uiux): accept typed inputs from ADK function tools",
+          "author": "Afloat16",
+          "merged_date": "2026-12-08",
+          "merged_local_date": "2026-12-09",
+          "full_diff_reviewed": false,
+          "title_and_body_screened": true
+        },
+        {
+          "number": 1460,
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1460",
+          "title": "perf(multimodal-rag): keep projection and ingestion responsive",
+          "author": "Afloat16",
+          "merged_date": "2026-12-08",
+          "merged_local_date": "2026-12-09",
+          "full_diff_reviewed": true,
+          "title_and_body_screened": true
+        },
+        {
+          "number": 1456,
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1456",
+          "title": "fix(negotiation): isolate battle state by ADK session",
+          "author": "Afloat16",
+          "merged_date": "2026-12-08",
+          "merged_local_date": "2026-12-09",
+          "full_diff_reviewed": false,
+          "title_and_body_screened": true
+        },
+        {
+          "number": 1455,
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1455",
+          "title": "fix(first-reader): preserve terminal reading positions in later reactions",
+          "author": "Afloat16",
+          "merged_date": "2026-12-08",
+          "merged_local_date": "2026-12-09",
+          "full_diff_reviewed": false,
+          "title_and_body_screened": true
+        },
+        {
+          "number": 1454,
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1454",
+          "title": "fix(graveyard): refresh reports when no abandoned projects remain",
+          "author": "Afloat16",
+          "merged_date": "2026-12-08",
+          "merged_local_date": "2026-12-09",
+          "full_diff_reviewed": false,
+          "title_and_body_screened": true
+        },
+        {
+          "number": 1453,
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1453",
+          "title": "fix(speech-trainer): keep failed transcription out of speech metrics",
+          "author": "Afloat16",
+          "merged_date": "2026-12-08",
+          "merged_local_date": "2026-12-09",
+          "full_diff_reviewed": false,
+          "title_and_body_screened": true
+        },
+        {
+          "number": 1452,
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1452",
+          "title": "perf(video): bound frame buffers to the active embedding batch",
+          "author": "Afloat16",
+          "merged_date": "2026-12-08",
+          "merged_local_date": "2026-12-09",
+          "full_diff_reviewed": true,
+          "title_and_body_screened": true
+        },
+        {
+          "number": 1428,
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1428",
+          "title": "perf(utility): count word frequencies in one pass",
+          "author": "Afloat16",
+          "merged_date": "2026-12-05",
+          "merged_local_date": "2026-12-05",
+          "full_diff_reviewed": true,
+          "title_and_body_screened": true
+        },
+        {
+          "number": 1427,
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1427",
+          "title": "fix(router): include conversation history in routed requests",
+          "author": "Afloat16",
+          "merged_date": "2026-12-05",
+          "merged_local_date": "2026-12-05",
+          "full_diff_reviewed": false,
+          "title_and_body_screened": true
+        },
+        {
+          "number": 1426,
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1426",
+          "title": "fix(thinkpath): validate generated paths before rendering",
+          "author": "Afloat16",
+          "merged_date": "2026-12-05",
+          "merged_local_date": "2026-12-05",
+          "full_diff_reviewed": false,
+          "title_and_body_screened": true
+        },
+        {
+          "number": 1425,
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1425",
+          "title": "fix(toonify): count literal token markers as data",
+          "author": "Afloat16",
+          "merged_date": "2026-12-05",
+          "merged_local_date": "2026-12-05",
+          "full_diff_reviewed": false,
+          "title_and_body_screened": true
+        },
+        {
+          "number": 1424,
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1424",
+          "title": "perf(voice-rag): batch embedding and vector uploads",
+          "author": "Afloat16",
+          "merged_date": "2026-12-05",
+          "merged_local_date": "2026-12-05",
+          "full_diff_reviewed": true,
+          "title_and_body_screened": true
+        },
+        {
+          "number": 1423,
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1423",
+          "title": "fix(rendering): select final images from multipart model streams",
+          "author": "Afloat16",
+          "merged_date": "2026-12-05",
+          "merged_local_date": "2026-12-05",
+          "full_diff_reviewed": false,
+          "title_and_body_screened": true
+        },
+        {
+          "number": 1422,
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1422",
+          "title": "fix(voice-tutorials): trim interrupted recordings by elapsed sample time",
+          "author": "Afloat16",
+          "merged_date": "2026-12-05",
+          "merged_local_date": "2026-12-05",
+          "full_diff_reviewed": false,
+          "title_and_body_screened": true
+        },
+        {
+          "number": 1421,
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1421",
+          "title": "fix(career-coach): reuse existing ADK conversation sessions",
+          "author": "Afloat16",
+          "merged_date": "2026-12-05",
+          "merged_local_date": "2026-12-05",
+          "full_diff_reviewed": false,
+          "title_and_body_screened": true
+        },
+        {
+          "number": 1420,
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1420",
+          "title": "fix(podcast-scheduler): recover all interrupted executions at startup",
+          "author": "Afloat16",
+          "merged_date": "2026-12-05",
+          "merged_local_date": "2026-12-05",
+          "full_diff_reviewed": false,
+          "title_and_body_screened": true
+        },
+        {
+          "number": 1419,
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1419",
+          "title": "fix(critique-loop): retain successful candidates after partial failures",
+          "author": "Afloat16",
+          "merged_date": "2026-12-05",
+          "merged_local_date": "2026-12-05",
+          "full_diff_reviewed": false,
+          "title_and_body_screened": true
+        },
+        {
+          "number": 1418,
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1418",
+          "title": "fix(adk-calculator): preserve input expression meaning",
+          "author": "Afloat16",
+          "merged_date": "2026-12-05",
+          "merged_local_date": "2026-12-05",
+          "full_diff_reviewed": false,
+          "title_and_body_screened": true
+        },
+        {
+          "number": 1417,
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1417",
+          "title": "fix(graph-rag): retain retrieval seeds in cited answer context",
+          "author": "Afloat16",
+          "merged_date": "2026-12-05",
+          "merged_local_date": "2026-12-05",
+          "full_diff_reviewed": false,
+          "title_and_body_screened": true
+        },
+        {
+          "number": 1415,
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1415",
+          "title": "fix(negotiation): validate pending turns before updating battle state",
+          "author": "Afloat16",
+          "merged_date": "2026-12-05",
+          "merged_local_date": "2026-12-05",
+          "full_diff_reviewed": false,
+          "title_and_body_screened": true
+        },
+        {
+          "number": 1414,
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1414",
+          "title": "fix(research-planner): require successful background completion",
+          "author": "Afloat16",
+          "merged_date": "2026-12-05",
+          "merged_local_date": "2026-12-05",
+          "full_diff_reviewed": false,
+          "title_and_body_screened": true
+        },
+        {
+          "number": 1413,
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1413",
+          "title": "fix(aqi-analysis): stop recommendations when measurement fetching fails",
+          "author": "Afloat16",
+          "merged_date": "2026-12-05",
+          "merged_local_date": "2026-12-05",
+          "full_diff_reviewed": false,
+          "title_and_body_screened": true
+        },
+        {
+          "number": 1412,
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1412",
+          "title": "fix(travel-calendar): include event identities in itinerary exports",
+          "author": "Afloat16",
+          "merged_date": "2026-12-05",
+          "merged_local_date": "2026-12-05",
+          "full_diff_reviewed": false,
+          "title_and_body_screened": true
+        },
+        {
+          "number": 1411,
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1411",
+          "title": "fix(knowledge-explorer): preserve stable directed relationship identities",
+          "author": "Afloat16",
+          "merged_date": "2026-12-05",
+          "merged_local_date": "2026-12-05",
+          "full_diff_reviewed": false,
+          "title_and_body_screened": true
+        },
+        {
+          "number": 1408,
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1408",
+          "title": "fix(llm-panel): reject duplicate model identities before paid reviews",
+          "author": "Afloat16",
+          "merged_date": "2026-12-05",
+          "merged_local_date": "2026-12-05",
+          "full_diff_reviewed": false,
+          "title_and_body_screened": true
+        },
+        {
+          "number": 1406,
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1406",
+          "title": "fix(recipe-agent): apply dietary filters through complex search",
+          "author": "Afloat16",
+          "merged_date": "2026-12-05",
+          "merged_local_date": "2026-12-05",
+          "full_diff_reviewed": false,
+          "title_and_body_screened": true
+        },
+        {
+          "number": 1405,
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1405",
+          "title": "fix(deep-research): enforce the promised one-search budget",
+          "author": "Afloat16",
+          "merged_date": "2026-12-05",
+          "merged_local_date": "2026-12-05",
+          "full_diff_reviewed": false,
+          "title_and_body_screened": true
+        },
+        {
+          "number": 1404,
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1404",
+          "title": "perf(audio-tour): research independent interests concurrently",
+          "author": "Afloat16",
+          "merged_date": "2026-12-05",
+          "merged_local_date": "2026-12-05",
+          "full_diff_reviewed": true,
+          "title_and_body_screened": true
+        },
+        {
+          "number": 1403,
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1403",
+          "title": "fix(financial-coach): reject incomplete and non-finite transaction rows",
+          "author": "Afloat16",
+          "merged_date": "2026-12-05",
+          "merged_local_date": "2026-12-05",
+          "full_diff_reviewed": false,
+          "title_and_body_screened": true
+        },
+        {
+          "number": 1402,
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1402",
+          "title": "fix(commit-archaeologist): treat requested filenames as literal paths",
+          "author": "Afloat16",
+          "merged_date": "2026-12-05",
+          "merged_local_date": "2026-12-05",
+          "full_diff_reviewed": false,
+          "title_and_body_screened": true
+        },
+        {
+          "number": 1401,
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1401",
+          "title": "fix(first-reader): preserve CJK skim boundaries and numeric signals",
+          "author": "Afloat16",
+          "merged_date": "2026-12-05",
+          "merged_local_date": "2026-12-05",
+          "full_diff_reviewed": false,
+          "title_and_body_screened": true
+        },
+        {
+          "number": 1399,
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1399",
+          "title": "fix(dependency-doctor): preserve npm package-name punctuation",
+          "author": "Afloat16",
+          "merged_date": "2026-12-05",
+          "merged_local_date": "2026-12-05",
+          "full_diff_reviewed": false,
+          "title_and_body_screened": true
+        },
+        {
+          "number": 1398,
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1398",
+          "title": "fix(generative-ui): assign distinct identities to duplicate todos",
+          "author": "Afloat16",
+          "merged_date": "2026-12-05",
+          "merged_local_date": "2026-12-05",
+          "full_diff_reviewed": false,
+          "title_and_body_screened": true
+        },
+        {
+          "number": 1397,
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1397",
+          "title": "fix(shadcn-agent): release checkpoint payloads when evicting threads",
+          "author": "Afloat16",
+          "merged_date": "2026-12-05",
+          "merged_local_date": "2026-12-05",
+          "full_diff_reviewed": true,
+          "title_and_body_screened": true
+        },
+        {
+          "number": 1396,
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1396",
+          "title": "fix(migration-agent): surface validation and planner initialization failures",
+          "author": "Afloat16",
+          "merged_date": "2026-12-05",
+          "merged_local_date": "2026-12-05",
+          "full_diff_reviewed": false,
+          "title_and_body_screened": true
+        },
+        {
+          "number": 1395,
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1395",
+          "title": "fix(earnings-analyst): skip invalid transcript timestamps and text",
+          "author": "Afloat16",
+          "merged_date": "2026-12-05",
+          "merged_local_date": "2026-12-05",
+          "full_diff_reviewed": false,
+          "title_and_body_screened": true
+        },
+        {
+          "number": 1394,
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1394",
+          "title": "fix(remote-mcp): terminate repeated tool requests after budget exhaustion",
+          "author": "Afloat16",
+          "merged_date": "2026-12-05",
+          "merged_local_date": "2026-12-05",
+          "full_diff_reviewed": false,
+          "title_and_body_screened": true
+        },
+        {
+          "number": 1393,
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1393",
+          "title": "fix(devpulse): retain valid results after incomplete feed entries",
+          "author": "Afloat16",
+          "merged_date": "2026-12-05",
+          "merged_local_date": "2026-12-05",
+          "full_diff_reviewed": false,
+          "title_and_body_screened": true
+        },
+        {
+          "number": 1392,
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1392",
+          "title": "fix(tic-tac-toe): stop accepting moves after the game ends",
+          "author": "Afloat16",
+          "merged_date": "2026-12-05",
+          "merged_local_date": "2026-12-05",
+          "full_diff_reviewed": false,
+          "title_and_body_screened": true
+        },
+        {
+          "number": 1391,
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1391",
+          "title": "fix(travel-planner): recover cleanly from database startup failures",
+          "author": "Afloat16",
+          "merged_date": "2026-12-05",
+          "merged_local_date": "2026-12-05",
+          "full_diff_reviewed": false,
+          "title_and_body_screened": true
+        },
+        {
+          "number": 1369,
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1369",
+          "title": "fix(ag2): preserve local retrieval and structured replies",
+          "author": "Afloat16",
+          "merged_date": "2026-12-02",
+          "merged_local_date": "2026-12-02",
+          "full_diff_reviewed": false,
+          "title_and_body_screened": true
+        },
+        {
+          "number": 1368,
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1368",
+          "title": "fix(insurance-advisor): preserve currency and percentage units",
+          "author": "Afloat16",
+          "merged_date": "2026-12-02",
+          "merged_local_date": "2026-12-02",
+          "full_diff_reviewed": false,
+          "title_and_body_screened": true
+        },
+        {
+          "number": 1367,
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1367",
+          "title": "fix(mcp-router): clean startup failures and preserve tool errors",
+          "author": "Afloat16",
+          "merged_date": "2026-12-02",
+          "merged_local_date": "2026-12-02",
+          "full_diff_reviewed": false,
+          "title_and_body_screened": true
+        },
+        {
+          "number": 1366,
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1366",
+          "title": "fix(multimodal-rag): preserve ingestion state and clean up requests",
+          "author": "Afloat16",
+          "merged_date": "2026-12-02",
+          "merged_local_date": "2026-12-02",
+          "full_diff_reviewed": false,
+          "title_and_body_screened": true
+        },
+        {
+          "number": 1365,
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1365",
+          "title": "fix(typed-rag): preserve citation and ingestion correctness",
+          "author": "Afloat16",
+          "merged_date": "2026-12-02",
+          "merged_local_date": "2026-12-02",
+          "full_diff_reviewed": false,
+          "title_and_body_screened": true
+        },
+        {
+          "number": 1364,
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1364",
+          "title": "fix(video): preserve frame embeddings and clean up deleted frames",
+          "author": "Afloat16",
+          "merged_date": "2026-12-02",
+          "merged_local_date": "2026-12-02",
+          "full_diff_reviewed": false,
+          "title_and_body_screened": true
+        },
+        {
+          "number": 1363,
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1363",
+          "title": "fix(beifong): consolidate feed and article correctness fixes",
+          "author": "Afloat16",
+          "merged_date": "2026-12-02",
+          "merged_local_date": "2026-12-02",
+          "full_diff_reviewed": false,
+          "title_and_body_screened": true
+        }
+      ],
+      "candidates": [
+        {
+          "repository": "Shubhamsaboo/awesome-llm-apps",
+          "number": 1460,
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1460",
+          "source_url": "https://api.github.com/repos/Shubhamsaboo/awesome-llm-apps/pulls/1460",
+          "title": "perf(multimodal-rag): keep projection and ingestion responsive",
+          "author": "Afloat16",
+          "merged": true,
+          "state": "closed",
+          "public": true,
+          "base_ref": "main",
+          "base_commit_sha": "6927eee5c8d460b17bf44c05915d15ca9bd94098",
+          "head_commit_sha": "9405c31964f1112ab12bc0225c5e1974e6fd56e1",
+          "merge_commit_sha": "0fe96f671afe864f41e652abeb26fb6eb7f48bcb",
+          "merged_date": "2026-12-08",
+          "merged_local_date": "2026-12-09",
+          "checked_date": "2026-12-09",
+          "selected": true,
+          "selection_reason": "Strongest combination of a production RAG path CPU improvement, removal of provider waiting from the shared-index critical section, geometric preservation evidence, and actual FastAPI/SDK offline request tests. The reported timings cover complete store snapshots, not only an extracted arithmetic loop.",
+          "implementation_review": "Replace the two nested Python covariance-vector products with float64 NumPy einsum contractions during each of three 24-iteration PCA components. Do not construct a dimensions-squared covariance matrix. Move text, file and query embedding outside the shared index lock; atomically publish each completed source/chunks/event and take a coherent retrieval snapshot after query embedding.",
+          "description_source": "Current PR body and complete changed-file patches; production functions and selected committed regression code inspected, no repository code executed in this review.",
+          "changed_files_count": 5,
+          "file_list_source": "https://api.github.com/repos/Shubhamsaboo/awesome-llm-apps/pulls/1460/files?per_page=100&page=1",
+          "all_changed_files_retrieved": true,
+          "all_patch_line_counts_match": true,
+          "patch_completeness": [
+            {
+              "filename": "rag_tutorials/multimodal_agentic_rag/README.md",
+              "expected_additions": 9,
+              "actual_additions": 9,
+              "expected_deletions": 0,
+              "actual_deletions": 0,
+              "complete": true
+            },
+            {
+              "filename": "rag_tutorials/multimodal_agentic_rag/backend/rag_store.py",
+              "expected_additions": 69,
+              "actual_additions": 69,
+              "expected_deletions": 67,
+              "actual_deletions": 67,
+              "complete": true
+            },
+            {
+              "filename": "rag_tutorials/multimodal_agentic_rag/backend/requirements.txt",
+              "expected_additions": 1,
+              "actual_additions": 1,
+              "expected_deletions": 0,
+              "actual_deletions": 0,
+              "complete": true
+            },
+            {
+              "filename": "rag_tutorials/multimodal_agentic_rag/backend/test_concurrent_requests.py",
+              "expected_additions": 152,
+              "actual_additions": 152,
+              "expected_deletions": 0,
+              "actual_deletions": 0,
+              "complete": true
+            },
+            {
+              "filename": "rag_tutorials/multimodal_agentic_rag/backend/test_projection.py",
+              "expected_additions": 130,
+              "actual_additions": 130,
+              "expected_deletions": 0,
+              "actual_deletions": 0,
+              "complete": true
+            }
+          ],
+          "tests_rerun": false,
+          "benchmarks_rerun": false,
+          "merge_file_verification": [
+            {
+              "path": "rag_tutorials/multimodal_agentic_rag/README.md",
+              "pr_head_blob_sha": "f1072bc4e3bfaad9852009af1bcc8751f565c410",
+              "merged_blob_sha": "f1072bc4e3bfaad9852009af1bcc8751f565c410",
+              "identical": true,
+              "source_url": "https://github.com/Shubhamsaboo/awesome-llm-apps/blob/0fe96f671afe864f41e652abeb26fb6eb7f48bcb/rag_tutorials/multimodal_agentic_rag/README.md"
+            },
+            {
+              "path": "rag_tutorials/multimodal_agentic_rag/backend/rag_store.py",
+              "pr_head_blob_sha": "ff2d4fd039a99b9fc8496ff5a70f1d1edc14dac6",
+              "merged_blob_sha": "ff2d4fd039a99b9fc8496ff5a70f1d1edc14dac6",
+              "identical": true,
+              "source_url": "https://github.com/Shubhamsaboo/awesome-llm-apps/blob/0fe96f671afe864f41e652abeb26fb6eb7f48bcb/rag_tutorials/multimodal_agentic_rag/backend/rag_store.py"
+            },
+            {
+              "path": "rag_tutorials/multimodal_agentic_rag/backend/requirements.txt",
+              "pr_head_blob_sha": "0581d72ba7da5641e9581992750ef33a05cce4c3",
+              "merged_blob_sha": "0581d72ba7da5641e9581992750ef33a05cce4c3",
+              "identical": true,
+              "source_url": "https://github.com/Shubhamsaboo/awesome-llm-apps/blob/0fe96f671afe864f41e652abeb26fb6eb7f48bcb/rag_tutorials/multimodal_agentic_rag/backend/requirements.txt"
+            },
+            {
+              "path": "rag_tutorials/multimodal_agentic_rag/backend/test_concurrent_requests.py",
+              "pr_head_blob_sha": "7b64bd88f637765e66444a109fc620bacc915d25",
+              "merged_blob_sha": "7b64bd88f637765e66444a109fc620bacc915d25",
+              "identical": true,
+              "source_url": "https://github.com/Shubhamsaboo/awesome-llm-apps/blob/0fe96f671afe864f41e652abeb26fb6eb7f48bcb/rag_tutorials/multimodal_agentic_rag/backend/test_concurrent_requests.py"
+            },
+            {
+              "path": "rag_tutorials/multimodal_agentic_rag/backend/test_projection.py",
+              "pr_head_blob_sha": "776500b6d73e35a9bc2ceabb99c9d39d4b978578",
+              "merged_blob_sha": "776500b6d73e35a9bc2ceabb99c9d39d4b978578",
+              "identical": true,
+              "source_url": "https://github.com/Shubhamsaboo/awesome-llm-apps/blob/0fe96f671afe864f41e652abeb26fb6eb7f48bcb/rag_tutorials/multimodal_agentic_rag/backend/test_projection.py"
+            }
+          ],
+          "source_files": [
+            {
+              "sha": "f1072bc4e3bfaad9852009af1bcc8751f565c410",
+              "filename": "rag_tutorials/multimodal_agentic_rag/README.md",
+              "status": "modified",
+              "additions": 9,
+              "deletions": 0,
+              "changes": 9,
+              "blob_url": "https://github.com/Shubhamsaboo/awesome-llm-apps/blob/9405c31964f1112ab12bc0225c5e1974e6fd56e1/rag_tutorials%2Fmultimodal_agentic_rag%2FREADME.md"
+            },
+            {
+              "sha": "ff2d4fd039a99b9fc8496ff5a70f1d1edc14dac6",
+              "filename": "rag_tutorials/multimodal_agentic_rag/backend/rag_store.py",
+              "status": "modified",
+              "additions": 69,
+              "deletions": 67,
+              "changes": 136,
+              "blob_url": "https://github.com/Shubhamsaboo/awesome-llm-apps/blob/9405c31964f1112ab12bc0225c5e1974e6fd56e1/rag_tutorials%2Fmultimodal_agentic_rag%2Fbackend%2Frag_store.py"
+            },
+            {
+              "sha": "0581d72ba7da5641e9581992750ef33a05cce4c3",
+              "filename": "rag_tutorials/multimodal_agentic_rag/backend/requirements.txt",
+              "status": "modified",
+              "additions": 1,
+              "deletions": 0,
+              "changes": 1,
+              "blob_url": "https://github.com/Shubhamsaboo/awesome-llm-apps/blob/9405c31964f1112ab12bc0225c5e1974e6fd56e1/rag_tutorials%2Fmultimodal_agentic_rag%2Fbackend%2Frequirements.txt"
+            },
+            {
+              "sha": "7b64bd88f637765e66444a109fc620bacc915d25",
+              "filename": "rag_tutorials/multimodal_agentic_rag/backend/test_concurrent_requests.py",
+              "status": "added",
+              "additions": 152,
+              "deletions": 0,
+              "changes": 152,
+              "blob_url": "https://github.com/Shubhamsaboo/awesome-llm-apps/blob/9405c31964f1112ab12bc0225c5e1974e6fd56e1/rag_tutorials%2Fmultimodal_agentic_rag%2Fbackend%2Ftest_concurrent_requests.py"
+            },
+            {
+              "sha": "776500b6d73e35a9bc2ceabb99c9d39d4b978578",
+              "filename": "rag_tutorials/multimodal_agentic_rag/backend/test_projection.py",
+              "status": "added",
+              "additions": 130,
+              "deletions": 0,
+              "changes": 130,
+              "blob_url": "https://github.com/Shubhamsaboo/awesome-llm-apps/blob/9405c31964f1112ab12bc0225c5e1974e6fd56e1/rag_tutorials%2Fmultimodal_agentic_rag%2Fbackend%2Ftest_projection.py"
+            }
+          ],
+          "body_source_url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1460"
+        },
+        {
+          "repository": "Shubhamsaboo/awesome-llm-apps",
+          "number": 1452,
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1452",
+          "source_url": "https://api.github.com/repos/Shubhamsaboo/awesome-llm-apps/pulls/1452",
+          "title": "perf(video): bound frame buffers to the active embedding batch",
+          "author": "Afloat16",
+          "merged": true,
+          "state": "closed",
+          "public": true,
+          "base_ref": "main",
+          "base_commit_sha": "6927eee5c8d460b17bf44c05915d15ca9bd94098",
+          "head_commit_sha": "0778e9ee0b4c012fdba645017cae59124462ad1b",
+          "merge_commit_sha": "a28510c5b9b4a7152ef6b96a3ff0281d43cf5f69",
+          "merged_date": "2026-12-08",
+          "merged_local_date": "2026-12-09",
+          "checked_date": "2026-12-09",
+          "selected": true,
+          "selection_reason": "A concrete peak-allocation reduction in the actual video-ingestion function, backed by a directly inspectable six-frame lifetime bound and a normal-import regression with actual Google SDK serialization and temporary Chroma. This adds resource scalability beyond the previously featured frame/vector correctness repair.",
+          "implementation_review": "Remove the eager all-frame byte list. Read only the current group of up to six JPEGs immediately before embedding and drop that batch before the progress callback. Keep all embedding vectors, frame metadata and the final single Chroma write.",
+          "description_source": "Current PR body and complete changed-file patches; production functions and selected committed regression code inspected, no repository code executed in this review.",
+          "changed_files_count": 2,
+          "file_list_source": "https://api.github.com/repos/Shubhamsaboo/awesome-llm-apps/pulls/1452/files?per_page=100&page=1",
+          "all_changed_files_retrieved": true,
+          "all_patch_line_counts_match": true,
+          "patch_completeness": [
+            {
+              "filename": "advanced_llm_apps/multimodal_video_moment_finder/backend/test_video_store.py",
+              "expected_additions": 25,
+              "actual_additions": 25,
+              "expected_deletions": 0,
+              "actual_deletions": 0,
+              "complete": true
+            },
+            {
+              "filename": "advanced_llm_apps/multimodal_video_moment_finder/backend/video_store.py",
+              "expected_additions": 6,
+              "actual_additions": 6,
+              "expected_deletions": 8,
+              "actual_deletions": 8,
+              "complete": true
+            }
+          ],
+          "tests_rerun": false,
+          "benchmarks_rerun": false,
+          "merge_file_verification": [
+            {
+              "path": "advanced_llm_apps/multimodal_video_moment_finder/backend/test_video_store.py",
+              "pr_head_blob_sha": "664521ac77212f2c60b2eff5f5ec6db6303a8fc5",
+              "merged_blob_sha": "664521ac77212f2c60b2eff5f5ec6db6303a8fc5",
+              "identical": true,
+              "source_url": "https://github.com/Shubhamsaboo/awesome-llm-apps/blob/a28510c5b9b4a7152ef6b96a3ff0281d43cf5f69/advanced_llm_apps/multimodal_video_moment_finder/backend/test_video_store.py"
+            },
+            {
+              "path": "advanced_llm_apps/multimodal_video_moment_finder/backend/video_store.py",
+              "pr_head_blob_sha": "47a0ef9baa3621621dc26481191d0675b2488fd2",
+              "merged_blob_sha": "47a0ef9baa3621621dc26481191d0675b2488fd2",
+              "identical": true,
+              "source_url": "https://github.com/Shubhamsaboo/awesome-llm-apps/blob/a28510c5b9b4a7152ef6b96a3ff0281d43cf5f69/advanced_llm_apps/multimodal_video_moment_finder/backend/video_store.py"
+            }
+          ],
+          "source_files": [
+            {
+              "sha": "664521ac77212f2c60b2eff5f5ec6db6303a8fc5",
+              "filename": "advanced_llm_apps/multimodal_video_moment_finder/backend/test_video_store.py",
+              "status": "modified",
+              "additions": 25,
+              "deletions": 0,
+              "changes": 25,
+              "blob_url": "https://github.com/Shubhamsaboo/awesome-llm-apps/blob/0778e9ee0b4c012fdba645017cae59124462ad1b/advanced_llm_apps%2Fmultimodal_video_moment_finder%2Fbackend%2Ftest_video_store.py"
+            },
+            {
+              "sha": "47a0ef9baa3621621dc26481191d0675b2488fd2",
+              "filename": "advanced_llm_apps/multimodal_video_moment_finder/backend/video_store.py",
+              "status": "modified",
+              "additions": 6,
+              "deletions": 8,
+              "changes": 14,
+              "blob_url": "https://github.com/Shubhamsaboo/awesome-llm-apps/blob/0778e9ee0b4c012fdba645017cae59124462ad1b/advanced_llm_apps%2Fmultimodal_video_moment_finder%2Fbackend%2Fvideo_store.py"
+            }
+          ],
+          "body_source_url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1452"
+        },
+        {
+          "repository": "Shubhamsaboo/awesome-llm-apps",
+          "number": 1424,
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1424",
+          "source_url": "https://api.github.com/repos/Shubhamsaboo/awesome-llm-apps/pulls/1424",
+          "title": "perf(voice-rag): batch embedding and vector uploads",
+          "author": "Afloat16",
+          "merged": true,
+          "state": "closed",
+          "public": true,
+          "base_ref": "main",
+          "base_commit_sha": "b3b6915e897d44f2721144ba325d317938eb8cc0",
+          "head_commit_sha": "6f0b54512552c353edcc1c95648514a96c6b3f00",
+          "merge_commit_sha": "79dddc942ec9c2f7200ffa4f2dc75be1bf62aabb",
+          "merged_date": "2026-12-05",
+          "merged_local_date": "2026-12-05",
+          "checked_date": "2026-12-09",
+          "selected": false,
+          "selection_reason": "Useful bounded batching with a clear 130-to-3 reduction in embedding-function and Qdrant upsert calls, but this is an operation-count result from an isolated production function with substituted boundaries, not measured remote traffic or elapsed ingestion latency. The selected two give stronger measured CPU/allocation examples and normal-import integration coverage.",
+          "implementation_review": "Embed and upsert at most 64 chunks together, require one vector per input chunk and preserve vector/payload alignment.",
+          "description_source": "Current PR body and complete changed-file patches; production functions and selected committed regression code inspected, no repository code executed in this review.",
+          "changed_files_count": 3,
+          "file_list_source": "https://api.github.com/repos/Shubhamsaboo/awesome-llm-apps/pulls/1424/files?per_page=100&page=1",
+          "all_changed_files_retrieved": true,
+          "all_patch_line_counts_match": true,
+          "patch_completeness": [
+            {
+              "filename": "voice_ai_agents/voice_rag_openaisdk/README.md",
+              "expected_additions": 8,
+              "actual_additions": 8,
+              "expected_deletions": 2,
+              "actual_deletions": 2,
+              "complete": true
+            },
+            {
+              "filename": "voice_ai_agents/voice_rag_openaisdk/rag_voice.py",
+              "expected_additions": 9,
+              "actual_additions": 9,
+              "expected_deletions": 4,
+              "actual_deletions": 4,
+              "complete": true
+            },
+            {
+              "filename": "voice_ai_agents/voice_rag_openaisdk/test_embedding_batches.py",
+              "expected_additions": 68,
+              "actual_additions": 68,
+              "expected_deletions": 0,
+              "actual_deletions": 0,
+              "complete": true
+            }
+          ],
+          "tests_rerun": false,
+          "benchmarks_rerun": false,
+          "merge_file_verification": null,
+          "source_files": [
+            {
+              "sha": "7bbc5b52e4f45f134d15b9f0040d5e9d894fd19e",
+              "filename": "voice_ai_agents/voice_rag_openaisdk/README.md",
+              "status": "modified",
+              "additions": 8,
+              "deletions": 2,
+              "changes": 10,
+              "blob_url": "https://github.com/Shubhamsaboo/awesome-llm-apps/blob/6f0b54512552c353edcc1c95648514a96c6b3f00/voice_ai_agents%2Fvoice_rag_openaisdk%2FREADME.md"
+            },
+            {
+              "sha": "5fbc6241127afe4727a1594d9d4e59ed868a1301",
+              "filename": "voice_ai_agents/voice_rag_openaisdk/rag_voice.py",
+              "status": "modified",
+              "additions": 9,
+              "deletions": 4,
+              "changes": 13,
+              "blob_url": "https://github.com/Shubhamsaboo/awesome-llm-apps/blob/6f0b54512552c353edcc1c95648514a96c6b3f00/voice_ai_agents%2Fvoice_rag_openaisdk%2Frag_voice.py"
+            },
+            {
+              "sha": "f2e28e5bec55ddffb71e1adc62d8653669193503",
+              "filename": "voice_ai_agents/voice_rag_openaisdk/test_embedding_batches.py",
+              "status": "added",
+              "additions": 68,
+              "deletions": 0,
+              "changes": 68,
+              "blob_url": "https://github.com/Shubhamsaboo/awesome-llm-apps/blob/6f0b54512552c353edcc1c95648514a96c6b3f00/voice_ai_agents%2Fvoice_rag_openaisdk%2Ftest_embedding_batches.py"
+            }
+          ],
+          "body_source_url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1424"
+        },
+        {
+          "repository": "Shubhamsaboo/awesome-llm-apps",
+          "number": 1428,
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1428",
+          "source_url": "https://api.github.com/repos/Shubhamsaboo/awesome-llm-apps/pulls/1428",
+          "title": "perf(utility): count word frequencies in one pass",
+          "author": "Afloat16",
+          "merged": true,
+          "state": "closed",
+          "public": true,
+          "base_ref": "main",
+          "base_commit_sha": "b3b6915e897d44f2721144ba325d317938eb8cc0",
+          "head_commit_sha": "e7e9383253e226bb39ee2dbd4edf9b164d885fa4",
+          "merge_commit_sha": "fe5c7daac92b565c3c8bde8754966a9259b4714e",
+          "merged_date": "2026-12-05",
+          "merged_local_date": "2026-12-05",
+          "checked_date": "2026-12-09",
+          "selected": false,
+          "selection_reason": "The single-pass frequency count has strong deterministic operation-count evidence, but affects a small utility operation rather than the central multimodal RAG/video ingestion paths selected for this row.",
+          "implementation_review": "Use Counter(t.lower().split()).most_common() instead of rescanning the full text for every distinct word; retain all vocabulary and define first-appearance tie ordering.",
+          "description_source": "Current PR body and complete changed-file patches; production functions and selected committed regression code inspected, no repository code executed in this review.",
+          "changed_files_count": 2,
+          "file_list_source": "https://api.github.com/repos/Shubhamsaboo/awesome-llm-apps/pulls/1428/files?per_page=100&page=1",
+          "all_changed_files_retrieved": true,
+          "all_patch_line_counts_match": true,
+          "patch_completeness": [
+            {
+              "filename": "ai_agent_framework_crash_course/google_adk_crash_course/4_tool_using_agent/4_2_function_tools/utility_agent/test_word_frequency.py",
+              "expected_additions": 62,
+              "actual_additions": 62,
+              "expected_deletions": 0,
+              "actual_deletions": 0,
+              "complete": true
+            },
+            {
+              "filename": "ai_agent_framework_crash_course/google_adk_crash_course/4_tool_using_agent/4_2_function_tools/utility_agent/tools.py",
+              "expected_additions": 5,
+              "actual_additions": 5,
+              "expected_deletions": 2,
+              "actual_deletions": 2,
+              "complete": true
+            }
+          ],
+          "tests_rerun": false,
+          "benchmarks_rerun": false,
+          "merge_file_verification": null,
+          "source_files": [
+            {
+              "sha": "55539f394e3ba96bba44a8e5fe5fcb0844485f7b",
+              "filename": "ai_agent_framework_crash_course/google_adk_crash_course/4_tool_using_agent/4_2_function_tools/utility_agent/test_word_frequency.py",
+              "status": "added",
+              "additions": 62,
+              "deletions": 0,
+              "changes": 62,
+              "blob_url": "https://github.com/Shubhamsaboo/awesome-llm-apps/blob/e7e9383253e226bb39ee2dbd4edf9b164d885fa4/ai_agent_framework_crash_course%2Fgoogle_adk_crash_course%2F4_tool_using_agent%2F4_2_function_tools%2Futility_agent%2Ftest_word_frequency.py"
+            },
+            {
+              "sha": "760e748694c70c1c9b353e01047355f7c49900f5",
+              "filename": "ai_agent_framework_crash_course/google_adk_crash_course/4_tool_using_agent/4_2_function_tools/utility_agent/tools.py",
+              "status": "modified",
+              "additions": 5,
+              "deletions": 2,
+              "changes": 7,
+              "blob_url": "https://github.com/Shubhamsaboo/awesome-llm-apps/blob/e7e9383253e226bb39ee2dbd4edf9b164d885fa4/ai_agent_framework_crash_course%2Fgoogle_adk_crash_course%2F4_tool_using_agent%2F4_2_function_tools%2Futility_agent%2Ftools.py"
+            }
+          ],
+          "body_source_url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1428"
+        },
+        {
+          "repository": "Shubhamsaboo/awesome-llm-apps",
+          "number": 1404,
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1404",
+          "source_url": "https://api.github.com/repos/Shubhamsaboo/awesome-llm-apps/pulls/1404",
+          "title": "perf(audio-tour): research independent interests concurrently",
+          "author": "Afloat16",
+          "merged": true,
+          "state": "closed",
+          "public": true,
+          "base_ref": "main",
+          "base_commit_sha": "b3b6915e897d44f2721144ba325d317938eb8cc0",
+          "head_commit_sha": "3758d7cb6a0b2397b2ee4c63c245bb0bf54e7d05",
+          "merge_commit_sha": "8821780a7e8497fd7435b3d1835b487acef55f54",
+          "merged_date": "2026-12-05",
+          "merged_local_date": "2026-12-05",
+          "checked_date": "2026-12-09",
+          "selected": false,
+          "selection_reason": "Representative agent orchestration and useful cancellation cleanup, but the evidence proves concurrent start and sibling cancellation rather than reporting an elapsed-time speedup. It is a useful supporting resume example, not one of the two strongest measured improvements.",
+          "implementation_review": "Start independent selected specialists together, gather results in the original presentation order, and cancel/await siblings when the tour fails or is cancelled.",
+          "description_source": "Current PR body and complete changed-file patches; production functions and selected committed regression code inspected, no repository code executed in this review.",
+          "changed_files_count": 2,
+          "file_list_source": "https://api.github.com/repos/Shubhamsaboo/awesome-llm-apps/pulls/1404/files?per_page=100&page=1",
+          "all_changed_files_retrieved": true,
+          "all_patch_line_counts_match": true,
+          "patch_completeness": [
+            {
+              "filename": "voice_ai_agents/ai_audio_tour_agent/manager.py",
+              "expected_additions": 22,
+              "actual_additions": 22,
+              "expected_deletions": 13,
+              "actual_deletions": 13,
+              "complete": true
+            },
+            {
+              "filename": "voice_ai_agents/ai_audio_tour_agent/test_parallel_research.py",
+              "expected_additions": 71,
+              "actual_additions": 71,
+              "expected_deletions": 0,
+              "actual_deletions": 0,
+              "complete": true
+            }
+          ],
+          "tests_rerun": false,
+          "benchmarks_rerun": false,
+          "merge_file_verification": null,
+          "source_files": [
+            {
+              "sha": "3de2f18e0bd0ff46b52468561dddc1b7695bd287",
+              "filename": "voice_ai_agents/ai_audio_tour_agent/manager.py",
+              "status": "modified",
+              "additions": 22,
+              "deletions": 13,
+              "changes": 35,
+              "blob_url": "https://github.com/Shubhamsaboo/awesome-llm-apps/blob/3758d7cb6a0b2397b2ee4c63c245bb0bf54e7d05/voice_ai_agents%2Fai_audio_tour_agent%2Fmanager.py"
+            },
+            {
+              "sha": "b28e587f4cc500a54be1e47e25a780b4dff82adc",
+              "filename": "voice_ai_agents/ai_audio_tour_agent/test_parallel_research.py",
+              "status": "added",
+              "additions": 71,
+              "deletions": 0,
+              "changes": 71,
+              "blob_url": "https://github.com/Shubhamsaboo/awesome-llm-apps/blob/3758d7cb6a0b2397b2ee4c63c245bb0bf54e7d05/voice_ai_agents%2Fai_audio_tour_agent%2Ftest_parallel_research.py"
+            }
+          ],
+          "body_source_url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1404"
+        },
+        {
+          "repository": "Shubhamsaboo/awesome-llm-apps",
+          "number": 1397,
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1397",
+          "source_url": "https://api.github.com/repos/Shubhamsaboo/awesome-llm-apps/pulls/1397",
+          "title": "fix(shadcn-agent): release checkpoint payloads when evicting threads",
+          "author": "Afloat16",
+          "merged": true,
+          "state": "closed",
+          "public": true,
+          "base_ref": "main",
+          "base_commit_sha": "b3b6915e897d44f2721144ba325d317938eb8cc0",
+          "head_commit_sha": "b3e7ba0d13ec819ba7820c667cfbf019d7138656",
+          "merge_commit_sha": "a9f507f6ebabb0a6f11de783d7b4f25f7ac54329",
+          "merged_date": "2026-12-05",
+          "merged_local_date": "2026-12-05",
+          "checked_date": "2026-12-09",
+          "selected": false,
+          "selection_reason": "Important checkpoint resource-lifecycle correction, but its evidence verifies removal of channel blobs and pending writes instead of measuring total process memory; the maximum thread count also does not bound payload growth within an individual thread.",
+          "implementation_review": "Use LangGraph's full thread deletion API for eviction, clear bookkeeping on explicit deletion and only track successful saves.",
+          "description_source": "Current PR body and complete changed-file patches; production functions and selected committed regression code inspected, no repository code executed in this review.",
+          "changed_files_count": 2,
+          "file_list_source": "https://api.github.com/repos/Shubhamsaboo/awesome-llm-apps/pulls/1397/files?per_page=100&page=1",
+          "all_changed_files_retrieved": true,
+          "all_patch_line_counts_match": true,
+          "patch_completeness": [
+            {
+              "filename": "generative_ui_agents/ai-shadcn-component-generator/apps/agent/src/bounded_memory_saver.py",
+              "expected_additions": 9,
+              "actual_additions": 9,
+              "expected_deletions": 5,
+              "actual_deletions": 5,
+              "complete": true
+            },
+            {
+              "filename": "generative_ui_agents/ai-shadcn-component-generator/apps/agent/test_bounded_memory_saver.py",
+              "expected_additions": 52,
+              "actual_additions": 52,
+              "expected_deletions": 0,
+              "actual_deletions": 0,
+              "complete": true
+            }
+          ],
+          "tests_rerun": false,
+          "benchmarks_rerun": false,
+          "merge_file_verification": null,
+          "source_files": [
+            {
+              "sha": "444437b19ad44a63168d03e5f0194c6633d700bd",
+              "filename": "generative_ui_agents/ai-shadcn-component-generator/apps/agent/src/bounded_memory_saver.py",
+              "status": "modified",
+              "additions": 9,
+              "deletions": 5,
+              "changes": 14,
+              "blob_url": "https://github.com/Shubhamsaboo/awesome-llm-apps/blob/b3e7ba0d13ec819ba7820c667cfbf019d7138656/generative_ui_agents%2Fai-shadcn-component-generator%2Fapps%2Fagent%2Fsrc%2Fbounded_memory_saver.py"
+            },
+            {
+              "sha": "5e2237c5d023b7d06d1d438bb10c1406f488d52c",
+              "filename": "generative_ui_agents/ai-shadcn-component-generator/apps/agent/test_bounded_memory_saver.py",
+              "status": "added",
+              "additions": 52,
+              "deletions": 0,
+              "changes": 52,
+              "blob_url": "https://github.com/Shubhamsaboo/awesome-llm-apps/blob/b3e7ba0d13ec819ba7820c667cfbf019d7138656/generative_ui_agents%2Fai-shadcn-component-generator%2Fapps%2Fagent%2Ftest_bounded_memory_saver.py"
+            }
+          ],
+          "body_source_url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1397"
+        }
+      ],
+      "prs": [
+        {
+          "repository": "Shubhamsaboo/awesome-llm-apps",
+          "number": 1460,
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1460",
+          "source_url": "https://api.github.com/repos/Shubhamsaboo/awesome-llm-apps/pulls/1460",
+          "title": "perf(multimodal-rag): keep projection and ingestion responsive",
+          "author": "Afloat16",
+          "merged": true,
+          "state": "closed",
+          "public": true,
+          "base_ref": "main",
+          "base_commit_sha": "6927eee5c8d460b17bf44c05915d15ca9bd94098",
+          "head_commit_sha": "9405c31964f1112ab12bc0225c5e1974e6fd56e1",
+          "merge_commit_sha": "0fe96f671afe864f41e652abeb26fb6eb7f48bcb",
+          "merged_date": "2026-12-08",
+          "merged_local_date": "2026-12-09",
+          "checked_date": "2026-12-09",
+          "selected": true,
+          "selection_reason": "Strongest combination of a production RAG path CPU improvement, removal of provider waiting from the shared-index critical section, geometric preservation evidence, and actual FastAPI/SDK offline request tests. The reported timings cover complete store snapshots, not only an extracted arithmetic loop.",
+          "implementation_review": "Replace the two nested Python covariance-vector products with float64 NumPy einsum contractions during each of three 24-iteration PCA components. Do not construct a dimensions-squared covariance matrix. Move text, file and query embedding outside the shared index lock; atomically publish each completed source/chunks/event and take a coherent retrieval snapshot after query embedding.",
+          "description_source": "Current PR body and complete changed-file patches; production functions and selected committed regression code inspected, no repository code executed in this review.",
+          "changed_files_count": 5,
+          "file_list_source": "https://api.github.com/repos/Shubhamsaboo/awesome-llm-apps/pulls/1460/files?per_page=100&page=1",
+          "all_changed_files_retrieved": true,
+          "all_patch_line_counts_match": true,
+          "patch_completeness": [
+            {
+              "filename": "rag_tutorials/multimodal_agentic_rag/README.md",
+              "expected_additions": 9,
+              "actual_additions": 9,
+              "expected_deletions": 0,
+              "actual_deletions": 0,
+              "complete": true
+            },
+            {
+              "filename": "rag_tutorials/multimodal_agentic_rag/backend/rag_store.py",
+              "expected_additions": 69,
+              "actual_additions": 69,
+              "expected_deletions": 67,
+              "actual_deletions": 67,
+              "complete": true
+            },
+            {
+              "filename": "rag_tutorials/multimodal_agentic_rag/backend/requirements.txt",
+              "expected_additions": 1,
+              "actual_additions": 1,
+              "expected_deletions": 0,
+              "actual_deletions": 0,
+              "complete": true
+            },
+            {
+              "filename": "rag_tutorials/multimodal_agentic_rag/backend/test_concurrent_requests.py",
+              "expected_additions": 152,
+              "actual_additions": 152,
+              "expected_deletions": 0,
+              "actual_deletions": 0,
+              "complete": true
+            },
+            {
+              "filename": "rag_tutorials/multimodal_agentic_rag/backend/test_projection.py",
+              "expected_additions": 130,
+              "actual_additions": 130,
+              "expected_deletions": 0,
+              "actual_deletions": 0,
+              "complete": true
+            }
+          ],
+          "tests_rerun": false,
+          "benchmarks_rerun": false,
+          "merge_file_verification": [
+            {
+              "path": "rag_tutorials/multimodal_agentic_rag/README.md",
+              "pr_head_blob_sha": "f1072bc4e3bfaad9852009af1bcc8751f565c410",
+              "merged_blob_sha": "f1072bc4e3bfaad9852009af1bcc8751f565c410",
+              "identical": true,
+              "source_url": "https://github.com/Shubhamsaboo/awesome-llm-apps/blob/0fe96f671afe864f41e652abeb26fb6eb7f48bcb/rag_tutorials/multimodal_agentic_rag/README.md"
+            },
+            {
+              "path": "rag_tutorials/multimodal_agentic_rag/backend/rag_store.py",
+              "pr_head_blob_sha": "ff2d4fd039a99b9fc8496ff5a70f1d1edc14dac6",
+              "merged_blob_sha": "ff2d4fd039a99b9fc8496ff5a70f1d1edc14dac6",
+              "identical": true,
+              "source_url": "https://github.com/Shubhamsaboo/awesome-llm-apps/blob/0fe96f671afe864f41e652abeb26fb6eb7f48bcb/rag_tutorials/multimodal_agentic_rag/backend/rag_store.py"
+            },
+            {
+              "path": "rag_tutorials/multimodal_agentic_rag/backend/requirements.txt",
+              "pr_head_blob_sha": "0581d72ba7da5641e9581992750ef33a05cce4c3",
+              "merged_blob_sha": "0581d72ba7da5641e9581992750ef33a05cce4c3",
+              "identical": true,
+              "source_url": "https://github.com/Shubhamsaboo/awesome-llm-apps/blob/0fe96f671afe864f41e652abeb26fb6eb7f48bcb/rag_tutorials/multimodal_agentic_rag/backend/requirements.txt"
+            },
+            {
+              "path": "rag_tutorials/multimodal_agentic_rag/backend/test_concurrent_requests.py",
+              "pr_head_blob_sha": "7b64bd88f637765e66444a109fc620bacc915d25",
+              "merged_blob_sha": "7b64bd88f637765e66444a109fc620bacc915d25",
+              "identical": true,
+              "source_url": "https://github.com/Shubhamsaboo/awesome-llm-apps/blob/0fe96f671afe864f41e652abeb26fb6eb7f48bcb/rag_tutorials/multimodal_agentic_rag/backend/test_concurrent_requests.py"
+            },
+            {
+              "path": "rag_tutorials/multimodal_agentic_rag/backend/test_projection.py",
+              "pr_head_blob_sha": "776500b6d73e35a9bc2ceabb99c9d39d4b978578",
+              "merged_blob_sha": "776500b6d73e35a9bc2ceabb99c9d39d4b978578",
+              "identical": true,
+              "source_url": "https://github.com/Shubhamsaboo/awesome-llm-apps/blob/0fe96f671afe864f41e652abeb26fb6eb7f48bcb/rag_tutorials/multimodal_agentic_rag/backend/test_projection.py"
+            }
+          ],
+          "source_files": [
+            {
+              "sha": "f1072bc4e3bfaad9852009af1bcc8751f565c410",
+              "filename": "rag_tutorials/multimodal_agentic_rag/README.md",
+              "status": "modified",
+              "additions": 9,
+              "deletions": 0,
+              "changes": 9,
+              "blob_url": "https://github.com/Shubhamsaboo/awesome-llm-apps/blob/9405c31964f1112ab12bc0225c5e1974e6fd56e1/rag_tutorials%2Fmultimodal_agentic_rag%2FREADME.md"
+            },
+            {
+              "sha": "ff2d4fd039a99b9fc8496ff5a70f1d1edc14dac6",
+              "filename": "rag_tutorials/multimodal_agentic_rag/backend/rag_store.py",
+              "status": "modified",
+              "additions": 69,
+              "deletions": 67,
+              "changes": 136,
+              "blob_url": "https://github.com/Shubhamsaboo/awesome-llm-apps/blob/9405c31964f1112ab12bc0225c5e1974e6fd56e1/rag_tutorials%2Fmultimodal_agentic_rag%2Fbackend%2Frag_store.py"
+            },
+            {
+              "sha": "0581d72ba7da5641e9581992750ef33a05cce4c3",
+              "filename": "rag_tutorials/multimodal_agentic_rag/backend/requirements.txt",
+              "status": "modified",
+              "additions": 1,
+              "deletions": 0,
+              "changes": 1,
+              "blob_url": "https://github.com/Shubhamsaboo/awesome-llm-apps/blob/9405c31964f1112ab12bc0225c5e1974e6fd56e1/rag_tutorials%2Fmultimodal_agentic_rag%2Fbackend%2Frequirements.txt"
+            },
+            {
+              "sha": "7b64bd88f637765e66444a109fc620bacc915d25",
+              "filename": "rag_tutorials/multimodal_agentic_rag/backend/test_concurrent_requests.py",
+              "status": "added",
+              "additions": 152,
+              "deletions": 0,
+              "changes": 152,
+              "blob_url": "https://github.com/Shubhamsaboo/awesome-llm-apps/blob/9405c31964f1112ab12bc0225c5e1974e6fd56e1/rag_tutorials%2Fmultimodal_agentic_rag%2Fbackend%2Ftest_concurrent_requests.py"
+            },
+            {
+              "sha": "776500b6d73e35a9bc2ceabb99c9d39d4b978578",
+              "filename": "rag_tutorials/multimodal_agentic_rag/backend/test_projection.py",
+              "status": "added",
+              "additions": 130,
+              "deletions": 0,
+              "changes": 130,
+              "blob_url": "https://github.com/Shubhamsaboo/awesome-llm-apps/blob/9405c31964f1112ab12bc0225c5e1974e6fd56e1/rag_tutorials%2Fmultimodal_agentic_rag%2Fbackend%2Ftest_projection.py"
+            }
+          ],
+          "body_source_url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1460"
+        },
+        {
+          "repository": "Shubhamsaboo/awesome-llm-apps",
+          "number": 1452,
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1452",
+          "source_url": "https://api.github.com/repos/Shubhamsaboo/awesome-llm-apps/pulls/1452",
+          "title": "perf(video): bound frame buffers to the active embedding batch",
+          "author": "Afloat16",
+          "merged": true,
+          "state": "closed",
+          "public": true,
+          "base_ref": "main",
+          "base_commit_sha": "6927eee5c8d460b17bf44c05915d15ca9bd94098",
+          "head_commit_sha": "0778e9ee0b4c012fdba645017cae59124462ad1b",
+          "merge_commit_sha": "a28510c5b9b4a7152ef6b96a3ff0281d43cf5f69",
+          "merged_date": "2026-12-08",
+          "merged_local_date": "2026-12-09",
+          "checked_date": "2026-12-09",
+          "selected": true,
+          "selection_reason": "A concrete peak-allocation reduction in the actual video-ingestion function, backed by a directly inspectable six-frame lifetime bound and a normal-import regression with actual Google SDK serialization and temporary Chroma. This adds resource scalability beyond the previously featured frame/vector correctness repair.",
+          "implementation_review": "Remove the eager all-frame byte list. Read only the current group of up to six JPEGs immediately before embedding and drop that batch before the progress callback. Keep all embedding vectors, frame metadata and the final single Chroma write.",
+          "description_source": "Current PR body and complete changed-file patches; production functions and selected committed regression code inspected, no repository code executed in this review.",
+          "changed_files_count": 2,
+          "file_list_source": "https://api.github.com/repos/Shubhamsaboo/awesome-llm-apps/pulls/1452/files?per_page=100&page=1",
+          "all_changed_files_retrieved": true,
+          "all_patch_line_counts_match": true,
+          "patch_completeness": [
+            {
+              "filename": "advanced_llm_apps/multimodal_video_moment_finder/backend/test_video_store.py",
+              "expected_additions": 25,
+              "actual_additions": 25,
+              "expected_deletions": 0,
+              "actual_deletions": 0,
+              "complete": true
+            },
+            {
+              "filename": "advanced_llm_apps/multimodal_video_moment_finder/backend/video_store.py",
+              "expected_additions": 6,
+              "actual_additions": 6,
+              "expected_deletions": 8,
+              "actual_deletions": 8,
+              "complete": true
+            }
+          ],
+          "tests_rerun": false,
+          "benchmarks_rerun": false,
+          "merge_file_verification": [
+            {
+              "path": "advanced_llm_apps/multimodal_video_moment_finder/backend/test_video_store.py",
+              "pr_head_blob_sha": "664521ac77212f2c60b2eff5f5ec6db6303a8fc5",
+              "merged_blob_sha": "664521ac77212f2c60b2eff5f5ec6db6303a8fc5",
+              "identical": true,
+              "source_url": "https://github.com/Shubhamsaboo/awesome-llm-apps/blob/a28510c5b9b4a7152ef6b96a3ff0281d43cf5f69/advanced_llm_apps/multimodal_video_moment_finder/backend/test_video_store.py"
+            },
+            {
+              "path": "advanced_llm_apps/multimodal_video_moment_finder/backend/video_store.py",
+              "pr_head_blob_sha": "47a0ef9baa3621621dc26481191d0675b2488fd2",
+              "merged_blob_sha": "47a0ef9baa3621621dc26481191d0675b2488fd2",
+              "identical": true,
+              "source_url": "https://github.com/Shubhamsaboo/awesome-llm-apps/blob/a28510c5b9b4a7152ef6b96a3ff0281d43cf5f69/advanced_llm_apps/multimodal_video_moment_finder/backend/video_store.py"
+            }
+          ],
+          "source_files": [
+            {
+              "sha": "664521ac77212f2c60b2eff5f5ec6db6303a8fc5",
+              "filename": "advanced_llm_apps/multimodal_video_moment_finder/backend/test_video_store.py",
+              "status": "modified",
+              "additions": 25,
+              "deletions": 0,
+              "changes": 25,
+              "blob_url": "https://github.com/Shubhamsaboo/awesome-llm-apps/blob/0778e9ee0b4c012fdba645017cae59124462ad1b/advanced_llm_apps%2Fmultimodal_video_moment_finder%2Fbackend%2Ftest_video_store.py"
+            },
+            {
+              "sha": "47a0ef9baa3621621dc26481191d0675b2488fd2",
+              "filename": "advanced_llm_apps/multimodal_video_moment_finder/backend/video_store.py",
+              "status": "modified",
+              "additions": 6,
+              "deletions": 8,
+              "changes": 14,
+              "blob_url": "https://github.com/Shubhamsaboo/awesome-llm-apps/blob/0778e9ee0b4c012fdba645017cae59124462ad1b/advanced_llm_apps%2Fmultimodal_video_moment_finder%2Fbackend%2Fvideo_store.py"
+            }
+          ],
+          "body_source_url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1452"
+        }
+      ],
+      "reported_measurements": [
+        {
+          "number": 1460,
+          "measurement_origin": "author_reported_historical_benchmark_in_current_PR_body",
+          "independently_rerun": false,
+          "measurement": "Full MultimodalRagStore.snapshot() CPU time including source aggregation and PCA projection",
+          "unit": "ms",
+          "fixtures": [
+            {
+              "sources": 25,
+              "dimensions": 768,
+              "before": 152.13,
+              "after": 29.69,
+              "reported_speedup": 5.12
+            },
+            {
+              "sources": 100,
+              "dimensions": 768,
+              "before": 561.33,
+              "after": 55.64,
+              "reported_speedup": 10.09
+            },
+            {
+              "sources": 500,
+              "dimensions": 768,
+              "before": 3427.7,
+              "after": 473.48,
+              "reported_speedup": 7.24
+            }
+          ],
+          "method": "One chunk per source; normalized vectors from numpy.random.default_rng(712); one warm-up; median of three timed full snapshots on each checkout.",
+          "environment": "Linux, Python 3.12.16, NumPy 2.5.5, Google ADK 2.16.0, GenAI 3.7.0; shared host.",
+          "source_url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1460",
+          "implementation_version_verification": {
+            "source_commit": "bb8ccec35a3679d0c94c5d7391f629d1ea95b94a",
+            "final_head": "9405c31964f1112ab12bc0225c5e1974e6fd56e1",
+            "merge_commit": "0fe96f671afe864f41e652abeb26fb6eb7f48bcb",
+            "functions": [
+              {
+                "function": "_pca_projection",
+                "identical_after_lock_followup": true
+              },
+              {
+                "function": "snapshot",
+                "identical_after_lock_followup": true
+              },
+              {
+                "function": "_source_vectors",
+                "identical_after_lock_followup": true
+              },
+              {
+                "function": "_source_point",
+                "identical_after_lock_followup": true
+              }
+            ],
+            "source_url": "https://github.com/Shubhamsaboo/awesome-llm-apps/blob/bb8ccec35a3679d0c94c5d7391f629d1ea95b94a/rag_tutorials/multimodal_agentic_rag/backend/rag_store.py"
+          },
+          "reported_correctness": "The three benchmark corpora and 75 boundary fixtures had identical four-decimal coordinates; retrieval payloads matched the benchmark queries. The committed tests exercise degenerate inputs, geometric invariants, preserved input/order, real store API ingestion/retrieval, and concurrency through an offline SDK HTTP transport.",
+          "reported_test_result": "16 tests passed; the four new concurrency cases timed out on the unchanged base because provider waiting held the index lock.",
+          "evidence_bounds": [
+            "The numeric results are historical PR-reported measurements, not measurements performed during this homepage review.",
+            "The measurement excludes provider latency, answer generation, HTTP serving and browser rendering; it is not an end-to-end application throughput number.",
+            "The CPU projection itself still holds the index lock; only remote embedding waits move outside it.",
+            "The vectorized matrix adds approximately 2.93 MiB for the 500-by-768 case while existing centered Python lists remain.",
+            "Fixture agreement does not promise bitwise equivalence for every nearly degenerate eigenspace.",
+            "The concurrency tests inspect real FastAPI and SDK behavior with an offline transport; live provider throughput and File API polling were not tested."
+          ]
+        },
+        {
+          "number": 1452,
+          "measurement_origin": "author_reported_historical_benchmark_in_current_PR_body",
+          "independently_rerun": false,
+          "measurement": "Peak traced Python allocations during actual video ingestion with controlled frame extraction, embedding and index boundaries",
+          "unit": "bytes",
+          "before": 73810925,
+          "after": 7387671,
+          "computed_reduction_percent": 89.99108736274475,
+          "fixture": {
+            "jpeg_count": 60,
+            "bytes_per_jpeg": 1229556,
+            "active_batch_size": 6
+          },
+          "method": "tracemalloc peak in a deterministic local 60-JPEG fixture; deterministic embedding boundary and an in-memory index sink. Frame count, metadata and vector inputs reported equal.",
+          "environment": "Linux, Python 3.12.16, google-genai 3.7.0, Chroma 1.5.9, Pillow 13.0.0.",
+          "source_url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1452",
+          "reported_test_result": "8 tests passed. The added 13-frame test reads 6, 12 and 13 frames at successive progress callbacks, sends embedding batches of 6, 6 and 1, and indexes all 13 frames in order; the unchanged base reads all 13 before the first batch finishes.",
+          "evidence_bounds": [
+            "The numeric results are historical PR-reported measurements, not measurements performed during this homepage review.",
+            "This is tracemalloc peak Python allocation data for the bounded fixture, not operating-system RSS or whole-process/video-service memory.",
+            "The benchmark substitutes the embedding boundary and uses an in-memory index sink; the committed regression separately uses real SDK serialization, offline HTTP transport and a temporary real Chroma database.",
+            "No live model request or FFmpeg run was claimed by these tests.",
+            "Only retained JPEG bytes are bounded by the batch. Embedding vectors, frame metadata and the final Chroma write still scale with the number of frames."
+          ]
+        }
+      ],
+      "previous_selection_assessment": [
+        {
+          "number": 1364,
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1364",
+          "reason": "Corrects essential frame/vector cardinality and deletion behavior. Retain as historical correctness evidence; #1452 improves the same working ingestion path's resource scaling with a reported allocation reduction."
+        },
+        {
+          "number": 1366,
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1366",
+          "reason": "Corrects atomic ingestion and cleanup. #1460 preserves that atomic publication behavior while removing provider waits from the shared lock and speeding the actual snapshot path; it is a stronger current representative of the same application."
+        }
+      ],
+      "review_limits": [
+        "No upstream test, benchmark, model, hosted service or FFmpeg command was executed in this selection review.",
+        "All 67 merged PR titles and current bodies were screened. Six shortlisted changes received complete diff inspection; the selected seven files were additionally fetched at merge commits and matched their PR-head Git blob identities.",
+        "Selection is a reasoned fit to the user's request for representative, visibly improved engineering. It is not a claim that every contribution in the repository is a performance change."
+      ],
+      "raw_evidence_policy": "Full current PR bodies and complete patch text were inspected and retained in the local review record. This public summary keeps source URLs, immutable commit/blob identities, full-file coverage receipts, measured-result attribution and limitations.",
+      "selection_status": "reselected_for_practical_impact_and_supported_improvement",
+      "current_pr_review": true,
+      "stars": 147346,
+      "metadata_checked_date": "2026-12-09",
+      "metadata_source": "https://github.com/Afloat16/Afloat16/blob/650de9a42a596cae965b4f5ed31eca3175103d9f/docs/metadata-refresh-2026-12-09-r2.json"
+    },
+    {
+      "repository": "colmap/colmap",
+      "name": "COLMAP",
+      "local_date": "2026-11-28",
+      "merged_local_date": "2026-11-28",
+      "description_en": "Preserve requested image crops during undistortion and export; apply FAISS thread limits to vocabulary construction and search, restoring OpenMP settings before rethrowing exceptions.",
+      "description_zh": "在去畸变与导出中保留请求的图像裁剪范围，并让词典构建和搜索遵守 FAISS 线程上限，恢复 OpenMP 设置后再传播异常。",
+      "selected_pr_numbers": [
+        5121,
+        5132
+      ],
+      "selection_status": "retained_without_new_engineering_review",
+      "current_pr_review": false,
+      "original_review_date": "2026-12-02",
+      "tests_rerun": false,
+      "preceding_selection_source": "https://github.com/Afloat16/Afloat16/blob/650de9a42a596cae965b4f5ed31eca3175103d9f/docs/featured-selection-2026-12-09-r2.json",
+      "original_engineering_source": "https://github.com/Afloat16/Afloat16/blob/dd94886be78ec5368ec3e87237d606998dfdd63e/docs/engineering-selection-2026-12-02-r3.json",
+      "stars": 13398,
+      "metadata_checked_date": "2026-12-09",
+      "metadata_source": "https://github.com/Afloat16/Afloat16/blob/650de9a42a596cae965b4f5ed31eca3175103d9f/docs/metadata-refresh-2026-12-09-r2.json"
+    }
+  ],
+  "benchmark_attribution": "All numeric performance results newly displayed for Orca and Awesome LLM Apps are historical PR reports. This review inspected implementation, committed regression code, metric definitions and immutable source versions; it did not rerun the tests or benchmarks."
+}
