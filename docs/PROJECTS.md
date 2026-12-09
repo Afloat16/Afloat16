@@ -1,6 +1,6 @@
 # Project inventory
 
-Updated **2026-12-09**. Account: [Afloat16](https://github.com/Afloat16). The same **16 selected public, non-fork software projects** are retained; the separate profile repository is excluded from software totals. Stars and pinned default-branch heads were freshly checked for all 16 in this refresh. The current evidence identifies its pinned preceding baseline commit. All 16 software heads exactly match their previously verified histories. Display dates show the day only. [Current evidence](owned-projects-refresh-2026-12-09.json).
+Updated **2026-12-09**. Account: [Afloat16](https://github.com/Afloat16). The same **16 selected public, non-fork software projects** are retained; the separate profile repository is excluded from software totals. Stars and pinned default-branch heads were freshly checked for all 16 in this refresh. The current evidence identifies its pinned preceding baseline commit. All 16 software heads exactly match their previously verified histories. Display dates show the day only. [Current evidence](owned-projects-refresh-2026-12-09-r2.json).
 
 The existing three-column project-card layout, descriptions and card order are preserved. Research to Fix remains immediately after AI-Memory-Book. AI-Memory-Book remains **v0.13.0** and Anti-REA Forge remains **v1.4.0**. The five already-labelled published release versions (Anti-REA Forge, AI-Memory-Book, ModelDock, Jev MCP and Agent Action Notifier) were freshly checked on **2026-12-09** and are unchanged; all pinned README heads are also unchanged. Other project descriptions retain their earlier evidence.
 
@@ -27,7 +27,7 @@ The existing three-column project-card layout, descriptions and card order are p
 
 Sorted by stars, then reachable default-branch commits, then name. These are repository history counts, including merge commits, rather than personal authored-commit counts. All 16 software heads exactly match their previously verified histories.
 
-The software projects total **43 stars, 1 fork and 1,280 reachable default-branch commits**. The separate profile repository is excluded from these software totals. Exact heads, comparisons and version sources are in the [current refresh](owned-projects-refresh-2026-12-09.json) · [preceding complete evidence](https://github.com/Afloat16/Afloat16/blob/6a6004347d43f29d6821017d85654caf68f4992e/docs/owned-projects-refresh-2026-12-08-r2.json).
+The software projects total **43 stars, 1 fork and 1,280 reachable default-branch commits**. The separate profile repository is excluded from these software totals. Exact heads, comparisons and version sources are in the [current refresh](owned-projects-refresh-2026-12-09-r2.json) · [preceding complete evidence](https://github.com/Afloat16/Afloat16/blob/dd94886be78ec5368ec3e87237d606998dfdd63e/docs/owned-projects-refresh-2026-12-09.json).
 
 ## What the projects do
 

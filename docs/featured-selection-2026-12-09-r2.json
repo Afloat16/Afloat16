@@ -1,0 +1,430 @@
+{
+  "snapshot_date": "2026-12-09",
+  "refresh_id": "2026-12-09-r2",
+  "timezone": "Asia/Shanghai",
+  "user": "Afloat16",
+  "baseline_commit": "dd94886be78ec5368ec3e87237d606998dfdd63e",
+  "baseline_description_sources": [
+    "https://github.com/Afloat16/Afloat16/blob/dd94886be78ec5368ec3e87237d606998dfdd63e/README.md",
+    "https://github.com/Afloat16/Afloat16/blob/dd94886be78ec5368ec3e87237d606998dfdd63e/README.zh-CN.md"
+  ],
+  "scope": "Seven featured repositories only; all 56 representative rows and their 93 unique PRs remain in the Top-30/More tables. Two new featured entries were rechecked through PR metadata and complete changed-file diffs. Five retained featured entries preserve pinned preceding engineering evidence; no upstream tests or historical benchmarks were rerun.",
+  "summary": {
+    "repository_total": 7,
+    "selected_pr_total": 14,
+    "retained_repository_total": 5,
+    "retained_pr_total": 10,
+    "newly_featured_repository_total": 2,
+    "direct_pr_total": 4,
+    "changed_files_reviewed": 8,
+    "removed_from_featured_repository_total": 2,
+    "tests_rerun": false
+  },
+  "entries": [
+    {
+      "repository": "affaan-m/ECC",
+      "name": "ECC",
+      "local_date": "2026-11-20",
+      "merged_local_date": "2026-11-20",
+      "description_en": "Keep provider queues responsive across event loops with safe cancellation, and limit summary parsing to recent turns (10,000→25 JSON decodes in a 10,000-record fixture; identical output).",
+      "description_zh": "实现支持安全取消的跨事件循环提供方队列，并按最近轮次限制摘要解析：在 1 万条记录的基准用例中，JSON 解析从 10,000 次降至 25 次，输出不变。",
+      "selected_pr_numbers": [
+        3911,
+        3963
+      ],
+      "selection_status": "retained_featured_selection",
+      "current_pr_review": false,
+      "original_review_date": "2026-12-02",
+      "tests_rerun": false,
+      "preceding_selection_source": "https://github.com/Afloat16/Afloat16/blob/dd94886be78ec5368ec3e87237d606998dfdd63e/docs/CONTRIBUTIONS.md#selected-merges-by-project",
+      "original_engineering_source": "https://github.com/Afloat16/Afloat16/blob/dd94886be78ec5368ec3e87237d606998dfdd63e/docs/engineering-selection-2026-12-02-r3.json",
+      "stars": 319727,
+      "metadata_checked_date": "2026-12-09",
+      "metadata_source": "metadata-refresh-2026-12-09-r2.json"
+    },
+    {
+      "repository": "thedotmack/claude-mem",
+      "name": "Claude-Mem",
+      "local_date": "2026-11-16",
+      "merged_local_date": "2026-11-16",
+      "description_en": "Index lexical ownership and memory replay lookups: a 5,000-class native-parse fixture fell 829.2 → 402.2 ms; 50 old-note replays in a 100,000-row SQLite fixture fell 1,136.405 → 0.461 ms, with matching outputs.",
+      "description_zh": "为词法归属和记忆记录回放建立索引：5,000 类原生解析基准用例从 829.2 降至 402.2 ms；10 万行 SQLite 中 50 次旧记录回放从 1,136.405 降至 0.461 ms，输出一致。",
+      "selected_pr_numbers": [
+        6122,
+        6016
+      ],
+      "selection_status": "retained_featured_selection",
+      "current_pr_review": false,
+      "original_review_date": "2026-12-02",
+      "tests_rerun": false,
+      "preceding_selection_source": "https://github.com/Afloat16/Afloat16/blob/dd94886be78ec5368ec3e87237d606998dfdd63e/docs/CONTRIBUTIONS.md#selected-merges-by-project",
+      "original_engineering_source": "https://github.com/Afloat16/Afloat16/blob/dd94886be78ec5368ec3e87237d606998dfdd63e/docs/engineering-selection-2026-12-02-r3.json",
+      "stars": 122283,
+      "metadata_checked_date": "2026-12-09",
+      "metadata_source": "metadata-refresh-2026-12-09-r2.json"
+    },
+    {
+      "repository": "morluto/rea",
+      "name": "REA",
+      "local_date": "2026-11-30",
+      "merged_local_date": "2026-11-30",
+      "description_en": "Move PNG filter dispatch outside byte loops (29–52% lower warm comparison time in six reported benchmarks) and bound text-line allocations while preserving full counts.",
+      "description_zh": "将 PNG 滤波分派移出逐字节循环，6 个已报告基准中的热态比较耗时下降 29–52%；按需分配文本行，同时保留完整行数。",
+      "selected_pr_numbers": [
+        11818,
+        10207
+      ],
+      "selection_status": "retained_featured_selection",
+      "current_pr_review": false,
+      "original_review_date": "2026-12-02",
+      "tests_rerun": false,
+      "preceding_selection_source": "https://github.com/Afloat16/Afloat16/blob/dd94886be78ec5368ec3e87237d606998dfdd63e/docs/CONTRIBUTIONS.md#selected-merges-by-project",
+      "original_engineering_source": "https://github.com/Afloat16/Afloat16/blob/dd94886be78ec5368ec3e87237d606998dfdd63e/docs/engineering-selection-2026-12-02-r3.json",
+      "stars": 493977,
+      "metadata_checked_date": "2026-12-09",
+      "metadata_source": "metadata-refresh-2026-12-09-r2.json"
+    },
+    {
+      "repository": "stablyai/orca",
+      "name": "Orca",
+      "description_en": "Reject synchronous worker failures consistently and enforce coalescer deadlines under repeated scheduling.",
+      "description_zh": "统一将同步 worker 异常转为拒绝，并在反复调度时遵守合并器的最长等待期限。",
+      "selected_pr_numbers": [
+        49722,
+        49725
+      ],
+      "merged_date": "2026-11-26",
+      "merged_local_date": "2026-11-27",
+      "local_date": "2026-11-27",
+      "date_display_policy": "Maximum selected PR merged local date in Asia/Shanghai, formatted YYYY-MM-DD.",
+      "checked_date": "2026-12-09",
+      "review_status": "verified_existing_representative_description_against_current_pr_metadata_and_complete_diffs",
+      "description_preserved_from_baseline": true,
+      "tests_rerun": false,
+      "prs": [
+        {
+          "repository": "stablyai/orca",
+          "number": 49722,
+          "url": "https://github.com/stablyai/orca/pull/49722",
+          "source_url": "https://api.github.com/repos/stablyai/orca/pulls/49722",
+          "title": "fix(concurrency): reject synchronous worker errors in small batches",
+          "author": "Afloat16",
+          "merged": true,
+          "state": "closed",
+          "public": true,
+          "base_ref": "main",
+          "base_commit_sha": "88a17eba5f89b3967c6e2f8e3cf3c2516d72d6d0",
+          "head_commit_sha": "7aca4ba7ab6383f03289a4067fcb04e8fa1d6c66",
+          "merge_commit_sha": "e4d3125ddb2cf63613c59580702559e5d3e6e932",
+          "merged_date": "2026-11-26",
+          "merged_local_date": "2026-11-27",
+          "checked_date": "2026-12-09",
+          "changed_files_count": 2,
+          "file_list_source": "https://api.github.com/repos/stablyai/orca/pulls/49722/files?per_page=100&page=1",
+          "all_changed_files_retrieved": true,
+          "all_patch_line_counts_match": true,
+          "review_status": "metadata_and_complete_implementation_and_available_regression_diffs_inspected",
+          "review_summary": "Both small-batch fast paths call startWorker, which catches a synchronous callback throw and returns Promise.reject(error). The added regression checks rejected promises from mapWithConcurrency and forEachWithConcurrency for a one-item batch with concurrency two.",
+          "evidence_bounds": [
+            "The review supports consistent promise rejection for synchronous worker failures in the small-batch path.",
+            "The added regression test was inspected but not rerun during this profile refresh.",
+            "No performance improvement is claimed."
+          ],
+          "tests_rerun": false,
+          "source_files": [
+            {
+              "filename": "src/shared/concurrency/map-with-concurrency.test.ts",
+              "status": "added",
+              "sha": "d62f1c977653d7f1cbffcd950c0a8a3db000455d",
+              "blob_url": "https://github.com/stablyai/orca/blob/7aca4ba7ab6383f03289a4067fcb04e8fa1d6c66/src%2Fshared%2Fconcurrency%2Fmap-with-concurrency.test.ts",
+              "additions": 14,
+              "deletions": 0,
+              "patch": "@@ -0,0 +1,14 @@\n+import { expect, it } from 'vitest'\n+import { forEachWithConcurrency, mapWithConcurrency } from './map-with-concurrency'\n+\n+it('returns rejected promises for synchronous worker failures in small batches', async () => {\n+  const fail = (): Promise<never> => {\n+    throw new Error('Worker failed before returning a promise')\n+  }\n+  await expect(mapWithConcurrency([1], 2, fail)).rejects.toThrow(\n+    'Worker failed before returning a promise'\n+  )\n+  await expect(forEachWithConcurrency([1], 2, fail)).rejects.toThrow(\n+    'Worker failed before returning a promise'\n+  )\n+})"
+            },
+            {
+              "filename": "src/shared/concurrency/map-with-concurrency.ts",
+              "status": "modified",
+              "sha": "9426e3bc5e486477769f4400e92d5a75d93df104",
+              "blob_url": "https://github.com/stablyai/orca/blob/7aca4ba7ab6383f03289a4067fcb04e8fa1d6c66/src%2Fshared%2Fconcurrency%2Fmap-with-concurrency.ts",
+              "additions": 18,
+              "deletions": 2,
+              "patch": "@@ -6,7 +6,7 @@ export function mapWithConcurrency<T, R>(\n ): Promise<R[]> {\n   const workerCount = concurrencyWorkerCount(limit, items.length)\n   if (items.length <= workerCount) {\n-    return Promise.all(items.map(fn))\n+    return Promise.all(items.map((item, index) => startWorker(fn, item, index)))\n   }\n \n   const results: R[] = []\n@@ -43,7 +43,9 @@ export function forEachWithConcurrency<T>(\n ): Promise<void> {\n   const workerCount = concurrencyWorkerCount(limit, items.length)\n   if (items.length <= workerCount) {\n-    return Promise.all(items.map(fn)).then(() => undefined)\n+    return Promise.all(items.map((item, index) => startWorker(fn, item, index))).then(\n+      () => undefined\n+    )\n   }\n \n   let nextIndex = 0\n@@ -58,6 +60,20 @@ export function forEachWithConcurrency<T>(\n   ).then(() => undefined)\n }\n \n+// Why: a worker that throws before returning must reject like the queued path; an async wrapper\n+// would cost an extra promise per item.\n+function startWorker<T, R>(\n+  fn: (item: T, index: number) => Promise<R>,\n+  item: T,\n+  index: number\n+): Promise<R> {\n+  try {\n+    return fn(item, index)\n+  } catch (error) {\n+    return Promise.reject(error)\n+  }\n+}\n+\n function concurrencyWorkerCount(limit: number, itemCount: number): number {\n   const normalizedLimit =\n     limit === Number.POSITIVE_INFINITY ? itemCount : Number.isFinite(limit) ? Math.floor(limit) : 1"
+            }
+          ]
+        },
+        {
+          "repository": "stablyai/orca",
+          "number": 49725,
+          "url": "https://github.com/stablyai/orca/pull/49725",
+          "source_url": "https://api.github.com/repos/stablyai/orca/pulls/49725",
+          "title": "fix(runtime): honor coalescer maxWaitMs deadline under churn",
+          "author": "Afloat16",
+          "merged": true,
+          "state": "closed",
+          "public": true,
+          "base_ref": "main",
+          "base_commit_sha": "f83251e706bccf2736d1fd15056d407fe1908997",
+          "head_commit_sha": "162858801d467abf708e3e67ebd1ba5576c23cb8",
+          "merge_commit_sha": "40c7c0f22848faf2d0ac08998641b860ce9c0393",
+          "merged_date": "2026-11-26",
+          "merged_local_date": "2026-11-26",
+          "checked_date": "2026-12-09",
+          "changed_files_count": 1,
+          "file_list_source": "https://api.github.com/repos/stablyai/orca/pulls/49725/files?per_page=100&page=1",
+          "all_changed_files_retrieved": true,
+          "all_patch_line_counts_match": true,
+          "review_status": "metadata_and_complete_implementation_and_available_regression_diffs_inspected",
+          "review_summary": "Each coalescer timer is armed with Math.min(flushMs, remainingMs); repeated scheduling subtracts elapsed monotonic performance.now() time from maxWaitMs and fires when the remaining interval is nonpositive.",
+          "evidence_bounds": [
+            "The change prevents rearming a full flush interval beyond the configured max-wait budget.",
+            "The patch changes one production file and adds no test file. Validation reported in the PR body was not independently rerun.",
+            "The description does not imply a hard real-time guarantee despite event-loop delays.",
+            "No performance improvement is claimed."
+          ],
+          "tests_rerun": false,
+          "source_files": [
+            {
+              "filename": "src/main/runtime/client/events/keyed-trailing-edge-coalescer.ts",
+              "status": "modified",
+              "sha": "e2d2930a904fcf908fb5996d10f6fa1c2a54e1c2",
+              "blob_url": "https://github.com/stablyai/orca/blob/162858801d467abf708e3e67ebd1ba5576c23cb8/src%2Fmain%2Fruntime%2Fclient%2Fevents%2Fkeyed-trailing-edge-coalescer.ts",
+              "additions": 8,
+              "deletions": 6,
+              "patch": "@@ -39,8 +39,8 @@ export function createKeyedTrailingEdgeCoalescer(\n     emit(key)\n   }\n \n-  const arm = (key: string): ReturnType<typeof setTimeout> => {\n-    const timer = setTimeout(() => fire(key), options.flushMs)\n+  const arm = (key: string, remainingMs: number): ReturnType<typeof setTimeout> => {\n+    const timer = setTimeout(() => fire(key), Math.min(options.flushMs, remainingMs))\n     if (typeof timer.unref === 'function') {\n       timer.unref()\n     }\n@@ -49,18 +49,20 @@ export function createKeyedTrailingEdgeCoalescer(\n \n   return {\n     schedule(key: string): void {\n-      const now = Date.now()\n+      // Monotonic so a wall-clock change cannot move the maxWaitMs deadline.\n+      const now = performance.now()\n       const existing = pending.get(key)\n       if (existing) {\n-        if (now - existing.firstScheduledAt >= options.maxWaitMs) {\n+        const remainingMs = options.maxWaitMs - (now - existing.firstScheduledAt)\n+        if (remainingMs <= 0) {\n           fire(key)\n           return\n         }\n         clearTimeout(existing.timer)\n-        existing.timer = arm(key)\n+        existing.timer = arm(key, remainingMs)\n         return\n       }\n-      pending.set(key, { timer: arm(key), firstScheduledAt: now })\n+      pending.set(key, { timer: arm(key, options.maxWaitMs), firstScheduledAt: now })\n     },\n     cancel(key: string): void {\n       clear(key)"
+            }
+          ]
+        }
+      ],
+      "selection_status": "newly_featured_from_existing_representative_row",
+      "current_pr_review": true,
+      "stars": 167454,
+      "metadata_checked_date": "2026-12-09",
+      "metadata_source": "metadata-refresh-2026-12-09-r2.json"
+    },
+    {
+      "repository": "storytold/craft-anything",
+      "name": "Craft Anything",
+      "local_date": "2026-11-25",
+      "merged_local_date": "2026-11-25",
+      "description_en": "Bound native data-flow graph construction before decoding (105.389→0.173 ms in a synthetic fixture) and reuse byte-verified evidence (five unchanged refreshes: 256.61→28.55 ms in a development test).",
+      "description_zh": "在解码前按节点预算约束原生数据流构图（合成用例 105.389→0.173 ms）；用完整字节摘要复用证据，开发测试中 5 次未变刷新从 256.61 ms 降至 28.55 ms。",
+      "selected_pr_numbers": [
+        1598,
+        2211
+      ],
+      "selection_status": "retained_featured_selection",
+      "current_pr_review": false,
+      "original_review_date": "2026-12-02",
+      "tests_rerun": false,
+      "preceding_selection_source": "https://github.com/Afloat16/Afloat16/blob/dd94886be78ec5368ec3e87237d606998dfdd63e/docs/CONTRIBUTIONS.md#selected-merges-by-project",
+      "original_engineering_source": "https://github.com/Afloat16/Afloat16/blob/dd94886be78ec5368ec3e87237d606998dfdd63e/docs/engineering-selection-2026-12-02-r3.json",
+      "stars": 50704,
+      "metadata_checked_date": "2026-12-09",
+      "metadata_source": "metadata-refresh-2026-12-09-r2.json"
+    },
+    {
+      "repository": "Shubhamsaboo/awesome-llm-apps",
+      "name": "Awesome LLM Apps",
+      "description_en": "Require one embedding per video frame and publish RAG text sources only after every embedding succeeds; bound upload reads and release request sessions.",
+      "description_zh": "保持视频帧与嵌入向量一一对应，待全部嵌入成功后才发布 RAG 文本数据源，并限制上传读取量、释放请求会话。",
+      "selected_pr_numbers": [
+        1364,
+        1366
+      ],
+      "merged_date": "2026-12-02",
+      "merged_local_date": "2026-12-02",
+      "local_date": "2026-12-02",
+      "date_display_policy": "Maximum selected PR merged local date in Asia/Shanghai, formatted YYYY-MM-DD.",
+      "checked_date": "2026-12-09",
+      "review_status": "verified_existing_representative_description_against_current_pr_metadata_and_complete_diffs",
+      "description_preserved_from_baseline": true,
+      "tests_rerun": false,
+      "prs": [
+        {
+          "repository": "Shubhamsaboo/awesome-llm-apps",
+          "number": 1364,
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1364",
+          "source_url": "https://api.github.com/repos/Shubhamsaboo/awesome-llm-apps/pulls/1364",
+          "title": "fix(video): preserve frame embeddings and clean up deleted frames",
+          "author": "Afloat16",
+          "merged": true,
+          "state": "closed",
+          "public": true,
+          "base_ref": "main",
+          "base_commit_sha": "14c5f8ff0094659f321801385d2b52ccc65fea3b",
+          "head_commit_sha": "8022c31e262913df361a1b3d05e67c25b959542c",
+          "merge_commit_sha": "6fa17c813878eaa13dde3890b907e58c2ec238e3",
+          "merged_date": "2026-12-02",
+          "merged_local_date": "2026-12-02",
+          "checked_date": "2026-12-09",
+          "changed_files_count": 2,
+          "file_list_source": "https://api.github.com/repos/Shubhamsaboo/awesome-llm-apps/pulls/1364/files?per_page=100&page=1",
+          "all_changed_files_retrieved": true,
+          "all_patch_line_counts_match": true,
+          "review_status": "metadata_and_complete_implementation_and_available_regression_diffs_inspected",
+          "review_summary": "The batch helper wraps each image in a separate Gemini Content and rejects responses whose vector count differs from the frame count. Ingestion reuses that helper. The inspected test uses seven frames in batches of six and one, verifies vector/frame alignment, and rejects an incomplete embedding response before any Chroma rows are added.",
+          "evidence_bounds": [
+            "The selected description concerns one embedding per video frame; the same PR also adjusts video deletion cleanup.",
+            "The regression code uses a local HTTP mock, real request serialization and a temporary Chroma store; no live model or ffmpeg execution was performed for this profile refresh.",
+            "The implementation and tests were inspected; tests were not rerun."
+          ],
+          "tests_rerun": false,
+          "source_files": [
+            {
+              "filename": "advanced_llm_apps/multimodal_video_moment_finder/backend/test_video_store.py",
+              "status": "added",
+              "sha": "169a53748a2b19bca6b9f7da38634a5ddfdc30e9",
+              "blob_url": "https://github.com/Shubhamsaboo/awesome-llm-apps/blob/8022c31e262913df361a1b3d05e67c25b959542c/advanced_llm_apps%2Fmultimodal_video_moment_finder%2Fbackend%2Ftest_video_store.py",
+              "additions": 119,
+              "deletions": 0,
+              "patch": "@@ -0,0 +1,119 @@\n+\"\"\"Offline regressions using the real Gemini request serializer and Chroma store.\"\"\"\n+import base64\n+import io\n+import json\n+import os\n+from pathlib import Path\n+import tempfile\n+import unittest\n+from unittest.mock import patch\n+\n+import httpx\n+from google import genai\n+from PIL import Image\n+\n+from video_store import VideoStore\n+\n+\n+class VideoStoreTests(unittest.TestCase):\n+    def setUp(self):\n+        directory = tempfile.TemporaryDirectory()\n+        self.addCleanup(directory.cleanup)\n+        previous = os.getcwd()\n+        os.chdir(directory.name)\n+        self.addCleanup(os.chdir, previous)\n+        self.batches = []\n+        self.empty_response = False\n+        transport = httpx.MockTransport(self.respond)\n+        client = genai.Client(api_key=\"test-key\", http_options={\n+            \"client_args\": {\"transport\": transport, \"trust_env\": False},\n+            \"async_client_args\": {\"transport\": transport, \"trust_env\": False},\n+        })\n+        self.addCleanup(client.close)\n+        with patch(\"video_store.genai.Client\", return_value=client):\n+            self.store = VideoStore(str(Path(directory.name) / \"chroma\"))\n+\n+    def respond(self, request):\n+        entries = json.loads(request.content)[\"requests\"]\n+        self.batches.append(len(entries))\n+        vectors = []\n+        for entry in entries:\n+            data = base64.urlsafe_b64decode(entry[\"content\"][\"parts\"][0][\"inline_data\"][\"data\"])\n+            with Image.open(io.BytesIO(data)) as image:\n+                vectors.append({\"values\": [float(image.getpixel((0, 0))[0]), 1.0]})\n+        return httpx.Response(200, json={\"embeddings\": [] if self.empty_response else vectors})\n+\n+    def frames(self, count=7):\n+        folder = self.store.frames_dir / \"a123bcde\"\n+        folder.mkdir()\n+        frames = []\n+        for index in range(count):\n+            path = folder / f\"frame_{index + 1:04d}.jpg\"\n+            Image.new(\"RGB\", (1, 1), (index,) * 3).save(path)\n+            frames.append({\"path\": str(path), \"frame_num\": index + 1,\n+                           \"timestamp\": index, \"video_id\": folder.name})\n+        return frames, count, folder.name\n+\n+    def test_ingestion_keeps_one_vector_per_frame_across_batches(self):\n+        progress = []\n+        with patch.object(self.store, \"extract_frames\", return_value=self.frames()):\n+            result = self.store.ingest_video(\"unused.mp4\", \"clip.mp4\",\n+                                             on_progress=lambda *args: progress.append(args))\n+        rows = self.store.collection.get(include=[\"embeddings\", \"metadatas\"])\n+        self.assertEqual(result[\"frames_extracted\"], 7)\n+        self.assertEqual(self.batches, [6, 1])\n+        self.assertEqual(progress, [(6, 7), (7, 7)])\n+        self.assertEqual(len(rows[\"ids\"]), 7)\n+        for vector, metadata in zip(rows[\"embeddings\"], rows[\"metadatas\"]):\n+            self.assertAlmostEqual(vector[0], metadata[\"frame_num\"] - 1, places=5)\n+            self.assertAlmostEqual(vector[1], 1.0, places=5)\n+\n+    def test_incomplete_embedding_response_does_not_write_index_rows(self):\n+        self.empty_response = True\n+        with patch.object(self.store, \"extract_frames\", return_value=self.frames(2)):\n+            with self.assertRaisesRegex(ValueError, \"one vector per frame\"):\n+                self.store.ingest_video(\"unused.mp4\", \"clip.mp4\")\n+        self.assertEqual(self.store.collection.count(), 0)\n+\n+    def test_empty_batch_makes_no_model_request(self):\n+        self.assertEqual(self.store._embed_images_batch([]), [])\n+        self.assertEqual(self.batches, [])\n+\n+    def indexed_video(self):\n+        frames, _, video_id = self.frames(1)\n+        self.store.collection.add(ids=[\"frame\"], embeddings=[[1.0, 1.0]],\n+                                  metadatas=[{\"video_id\": video_id}])\n+        return Path(frames[0][\"path\"])\n+\n+    def test_deleting_video_removes_its_index_and_frames_only(self):\n+        selected = self.indexed_video()\n+        other = self.store.frames_dir / \"b123cdef\"\n+        other.mkdir()\n+        (other / \"frame.jpg\").write_bytes(b\"other video\")\n+        self.assertTrue(self.store.delete_video(\"a123bcde\"))\n+        self.assertEqual(self.store.collection.count(), 0)\n+        self.assertFalse(selected.parent.exists())\n+        self.assertEqual((other / \"frame.jpg\").read_bytes(), b\"other video\")\n+\n+    def test_unknown_video_does_not_delete_an_unindexed_directory(self):\n+        frames, _, video_id = self.frames(1)\n+        self.assertFalse(self.store.delete_video(video_id))\n+        self.assertTrue(Path(frames[0][\"path\"]).exists())\n+\n+    def test_failed_index_deletion_preserves_frames(self):\n+        selected = self.indexed_video()\n+        with patch.object(self.store.collection, \"delete\", side_effect=RuntimeError(\"unavailable\")):\n+            self.assertFalse(self.store.delete_video(\"a123bcde\"))\n+        self.assertTrue(selected.exists())\n+        self.assertEqual(self.store.collection.count(), 1)\n+\n+    def test_missing_frame_directory_does_not_block_index_deletion(self):\n+        selected = self.indexed_video()\n+        selected.unlink()\n+        selected.parent.rmdir()\n+        self.assertTrue(self.store.delete_video(\"a123bcde\"))\n+        self.assertEqual(self.store.collection.count(), 0)\n+\n+\n+if __name__ == \"__main__\":\n+    unittest.main()"
+            },
+            {
+              "filename": "advanced_llm_apps/multimodal_video_moment_finder/backend/video_store.py",
+              "status": "modified",
+              "sha": "052643f29c7c84f1e97be00800999fb26e9f5159",
+              "blob_url": "https://github.com/Shubhamsaboo/awesome-llm-apps/blob/8022c31e262913df361a1b3d05e67c25b959542c/advanced_llm_apps%2Fmultimodal_video_moment_finder%2Fbackend%2Fvideo_store.py",
+              "additions": 17,
+              "deletions": 10,
+              "patch": "@@ -9,6 +9,7 @@\n import hashlib\n import io\n import os\n+import shutil\n import subprocess\n import tempfile\n import uuid\n@@ -70,11 +71,18 @@ def _embed_images_batch(self, images: list[tuple[bytes, str]]) -> list[list[floa\n \n         for i in range(0, len(images), batch_size):\n             batch = images[i:i + batch_size]\n-            parts = [types.Part.from_bytes(data=data, mime_type=mime) for data, mime in batch]\n+            contents = [\n+                types.Content(parts=[types.Part.from_bytes(\n+                    data=self._resize_image(data), mime_type=\"image/jpeg\"\n+                )])\n+                for data, _ in batch\n+            ]\n             result = self.client.models.embed_content(\n                 model=EMBED_MODEL,\n-                contents=parts,\n+                contents=contents,\n             )\n+            if not result.embeddings or len(result.embeddings) != len(batch):\n+                raise ValueError(\"The embedding response must contain one vector per frame\")\n             all_embeddings.extend([e.values for e in result.embeddings])\n \n         return all_embeddings\n@@ -140,12 +148,7 @@ def ingest_video(\n \n         for i in range(0, total, batch_size):\n             batch = frame_data[i:i + batch_size]\n-            parts = [types.Part.from_bytes(data=self._resize_image(data), mime_type=\"image/jpeg\") for data, mime in batch]\n-            result = self.client.models.embed_content(\n-                model=EMBED_MODEL,\n-                contents=parts,\n-            )\n-            embeddings.extend([e.values for e in result.embeddings])\n+            embeddings.extend(self._embed_images_batch(batch))\n             if on_progress:\n                 on_progress(min(i + batch_size, total), total)\n \n@@ -288,8 +291,12 @@ def delete_video(self, video_id: str) -> bool:\n         \"\"\"Delete all frames for a video.\"\"\"\n         try:\n             all_data = self.collection.get(where={\"video_id\": video_id})\n-            if all_data[\"ids\"]:\n-                self.collection.delete(ids=all_data[\"ids\"])\n+            if not all_data[\"ids\"]:\n+                return False\n+            self.collection.delete(ids=all_data[\"ids\"])\n+            frame_dir = self.frames_dir / video_id\n+            if frame_dir.is_dir():\n+                shutil.rmtree(frame_dir)\n             return True\n         except Exception:\n             return False"
+            }
+          ]
+        },
+        {
+          "repository": "Shubhamsaboo/awesome-llm-apps",
+          "number": 1366,
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1366",
+          "source_url": "https://api.github.com/repos/Shubhamsaboo/awesome-llm-apps/pulls/1366",
+          "title": "fix(multimodal-rag): preserve ingestion state and clean up requests",
+          "author": "Afloat16",
+          "merged": true,
+          "state": "closed",
+          "public": true,
+          "base_ref": "main",
+          "base_commit_sha": "14c5f8ff0094659f321801385d2b52ccc65fea3b",
+          "head_commit_sha": "6f8cb0ffee5f21f871d7c82cbf3e614fc76d5487",
+          "merge_commit_sha": "86026c22678e818351656ec9933f01e1d7d99e5d",
+          "merged_date": "2026-12-02",
+          "merged_local_date": "2026-12-02",
+          "checked_date": "2026-12-09",
+          "changed_files_count": 3,
+          "file_list_source": "https://api.github.com/repos/Shubhamsaboo/awesome-llm-apps/pulls/1366/files?per_page=100&page=1",
+          "all_changed_files_retrieved": true,
+          "all_patch_line_counts_match": true,
+          "review_status": "metadata_and_complete_implementation_and_available_regression_diffs_inspected",
+          "review_summary": "Text ingestion accumulates pending chunks and publishes source/chunks/events only after all embedding calls succeed. The ADK request session is deleted in finally. UploadFile.read is limited to MAX_UPLOAD_BYTES+1, where MAX_UPLOAD_BYTES is 120*1024*1024. Regression code covers early/later embedding failure, complete publication, session success/error/cancellation, and exact-limit/oversized reads.",
+          "evidence_bounds": [
+            "The upload bound applies to this handler's read allocation; it does not alter multipart parsing or transport limits.",
+            "The production and regression diffs were inspected; tests were not rerun.",
+            "External model and embedding execution in the tests is replaced at the respective boundaries.",
+            "No throughput or memory benchmark improvement is claimed."
+          ],
+          "tests_rerun": false,
+          "source_files": [
+            {
+              "filename": "rag_tutorials/multimodal_agentic_rag/backend/rag_store.py",
+              "status": "modified",
+              "sha": "055643c59de467c6e9badceff7f0e86ddf7b831c",
+              "blob_url": "https://github.com/Shubhamsaboo/awesome-llm-apps/blob/6f8cb0ffee5f21f871d7c82cbf3e614fc76d5487/rag_tutorials%2Fmultimodal_agentic_rag%2Fbackend%2Frag_store.py",
+              "additions": 7,
+              "deletions": 3,
+              "patch": "@@ -308,8 +308,7 @@ def add_text_source(self, title: str, text: str, modality: str = \"text\", seed: b\n                 summary=_clean_text(text)[:220],\n                 chunks=len(chunks),\n             )\n-            self.sources.append(source)\n-\n+            pending_chunks = []\n             for index, chunk_text in enumerate(chunks):\n                 vector = self._embed_text(chunk_text, \"task: retrieval document\")\n                 chunk = RackChunk(\n@@ -321,7 +320,12 @@ def add_text_source(self, title: str, text: str, modality: str = \"text\", seed: b\n                     vector=vector,\n                     metadata={\"chunk_index\": index + 1},\n                 )\n-                self.chunks.append(chunk)\n+                pending_chunks.append(chunk)\n+\n+            # Publish only after every embedding succeeds, so failed requests\n+            # cannot leave partial evidence in the retrieval store.\n+            self.sources.append(source)\n+            self.chunks.extend(pending_chunks)\n \n             if not seed:\n                 self._emit(\"source_added\", {\"source_id\": source_id, \"title\": source.title, \"chunks\": len(chunks)})"
+            },
+            {
+              "filename": "rag_tutorials/multimodal_agentic_rag/backend/server.py",
+              "status": "modified",
+              "sha": "cbfcdc671661c4066d8422877463fc44c3ca2632",
+              "blob_url": "https://github.com/Shubhamsaboo/awesome-llm-apps/blob/6f8cb0ffee5f21f871d7c82cbf3e614fc76d5487/rag_tutorials%2Fmultimodal_agentic_rag%2Fbackend%2Fserver.py",
+              "additions": 23,
+              "deletions": 16,
+              "patch": "@@ -35,6 +35,7 @@\n \n APP_NAME = \"multimodal_agentic_rag\"\n USER_ID = \"demo-user\"\n+MAX_UPLOAD_BYTES = 120 * 1024 * 1024\n \n app = FastAPI(title=\"Multimodal Agentic RAG ADK\")\n allowed_origins = [\n@@ -120,20 +121,26 @@ def retrieve_relevant_context(query: str, top_k: int = 6) -> dict:\n     request_agent = build_agent(retrieve_relevant_context)\n     request_runner = Runner(agent=request_agent, app_name=APP_NAME, session_service=session_service)\n     session = await session_service.create_session(app_name=APP_NAME, user_id=USER_ID)\n-    content = genai_types.Content(\n-        role=\"user\",\n-        parts=[genai_types.Part(text=f\"Question: {question}\\nUse the retrieval tool result for this exact question.\")],\n-    )\n-    final_text = \"\"\n-    async for event in request_runner.run_async(\n-        user_id=USER_ID,\n-        session_id=session.id,\n-        new_message=content,\n-    ):\n-        text = _event_text(event)\n-        if text:\n-            final_text = text\n-    return final_text\n+    try:\n+        content = genai_types.Content(\n+            role=\"user\",\n+            parts=[genai_types.Part(text=f\"Question: {question}\\nUse the retrieval tool result for this exact question.\")],\n+        )\n+        final_text = \"\"\n+        async for event in request_runner.run_async(\n+            user_id=USER_ID,\n+            session_id=session.id,\n+            new_message=content,\n+        ):\n+            text = _event_text(event)\n+            if text:\n+                final_text = text\n+        return final_text\n+    finally:\n+        # A request owns a fresh session; later requests never reuse it.\n+        await session_service.delete_session(\n+            app_name=APP_NAME, user_id=USER_ID, session_id=session.id\n+        )\n \n \n @app.get(\"/health\")\n@@ -184,8 +191,8 @@ async def add_file_source(\n     title: str = Form(\"\"),\n     notes: str = Form(\"\"),\n ):\n-    data = await file.read()\n-    if len(data) > 120 * 1024 * 1024:\n+    data = await file.read(MAX_UPLOAD_BYTES + 1)\n+    if len(data) > MAX_UPLOAD_BYTES:\n         raise HTTPException(400, \"File too large for this demo. Keep uploads under 120 MB.\")\n     try:\n         source = await run_in_threadpool("
+            },
+            {
+              "filename": "rag_tutorials/multimodal_agentic_rag/backend/test_request_correctness.py",
+              "status": "added",
+              "sha": "fcc22243e08026e43aa0c86aaf4a32d490be0893",
+              "blob_url": "https://github.com/Shubhamsaboo/awesome-llm-apps/blob/6f8cb0ffee5f21f871d7c82cbf3e614fc76d5487/rag_tutorials%2Fmultimodal_agentic_rag%2Fbackend%2Ftest_request_correctness.py",
+              "additions": 136,
+              "deletions": 0,
+              "patch": "@@ -0,0 +1,136 @@\n+import asyncio\n+import io\n+import unittest\n+from unittest.mock import patch\n+\n+from fastapi import HTTPException, UploadFile\n+from google.adk.events import Event\n+from google.adk.sessions import InMemorySessionService\n+from google.genai import types\n+from starlette.datastructures import Headers\n+\n+import server\n+from rag_store import MultimodalRagStore, RackSource\n+\n+\n+class TextIngestionTests(unittest.TestCase):\n+    def setUp(self):\n+        self.store = MultimodalRagStore(dimensions=2)\n+        with patch.object(self.store, \"_embed_text\", return_value=[1.0, 0.0]):\n+            self.existing = self.store.add_text_source(\"Existing\", \"Existing evidence\")\n+        self.text = \" \".join(f\"word{i}\" for i in range(300))\n+\n+    def test_failed_embedding_leaves_existing_state_unchanged(self):\n+        before = (self.store.sources[:], self.store.chunks[:], self.store.events[:])\n+        for vectors in ([RuntimeError(\"unavailable\")], [[0.0, 1.0], RuntimeError(\"unavailable\")]):\n+            with self.subTest(failed_chunk=len(vectors)):\n+                with patch.object(self.store, \"_embed_text\", side_effect=vectors):\n+                    with self.assertRaisesRegex(RuntimeError, \"unavailable\"):\n+                        self.store.add_text_source(\"Failed\", self.text)\n+                self.assertEqual((self.store.sources, self.store.chunks, self.store.events), before)\n+\n+    def test_success_publishes_all_chunks_and_one_event(self):\n+        with patch.object(self.store, \"_embed_text\", return_value=[0.0, 1.0]):\n+            source = self.store.add_text_source(\"Complete\", self.text)\n+        chunks = [chunk for chunk in self.store.chunks if chunk.source_id == source.id]\n+        self.assertEqual(source.chunks, 3)\n+        self.assertEqual(len(chunks), source.chunks)\n+        self.assertEqual([chunk.metadata[\"chunk_index\"] for chunk in chunks], [1, 2, 3])\n+        self.assertEqual(len(self.store.sources), 2)\n+        self.assertEqual(len(self.store.events), 2)\n+        self.assertEqual(self.store.events[-1][\"source_id\"], source.id)\n+\n+    def test_seed_source_does_not_emit_an_event(self):\n+        before = self.store.events[:]\n+        with patch.object(self.store, \"_embed_text\", return_value=[0.0, 1.0]):\n+            source = self.store.add_text_source(\"Seed\", self.text, seed=True)\n+        self.assertIn(source, self.store.sources)\n+        self.assertEqual(self.store.events, before)\n+\n+\n+class RequestSessionTests(unittest.IsolatedAsyncioTestCase):\n+    async def asyncSetUp(self):\n+        self.sessions = InMemorySessionService()\n+        self.existing = await self.sessions.create_session(\n+            app_name=server.APP_NAME, user_id=server.USER_ID\n+        )\n+        self.addCleanup(patch.stopall)\n+        patch.object(server, \"ADK_AVAILABLE\", True).start()\n+        patch.object(server, \"session_service\", self.sessions).start()\n+\n+    async def assert_existing_session_only(self):\n+        remaining = await self.sessions.list_sessions(\n+            app_name=server.APP_NAME, user_id=server.USER_ID\n+        )\n+        self.assertEqual([session.id for session in remaining.sessions], [self.existing.id])\n+\n+    async def test_success_releases_request_session_and_returns_last_text(self):\n+        async def events(**kwargs):\n+            for text in (\"Working\", \"Grounded answer\"):\n+                yield Event(author=\"agent\", content=types.Content(parts=[types.Part(text=text)]))\n+\n+        with patch.object(server, \"Runner\") as runner:\n+            runner.return_value.run_async.side_effect = events\n+            answer = await server._run_adk_agent(\"Question\", {\"matches\": []})\n+        self.assertEqual(answer, \"Grounded answer\")\n+        await self.assert_existing_session_only()\n+\n+    async def test_model_failure_releases_request_session(self):\n+        async def events(**kwargs):\n+            raise RuntimeError(\"model unavailable\")\n+            yield\n+\n+        with patch.object(server, \"Runner\") as runner:\n+            runner.return_value.run_async.side_effect = events\n+            with self.assertRaisesRegex(RuntimeError, \"model unavailable\"):\n+                await server._run_adk_agent(\"Question\", {\"matches\": []})\n+        await self.assert_existing_session_only()\n+\n+    async def test_cancellation_releases_request_session(self):\n+        async def events(**kwargs):\n+            raise asyncio.CancelledError()\n+            yield\n+\n+        with patch.object(server, \"Runner\") as runner:\n+            runner.return_value.run_async.side_effect = events\n+            with self.assertRaises(asyncio.CancelledError):\n+                await server._run_adk_agent(\"Question\", {\"matches\": []})\n+        await self.assert_existing_session_only()\n+\n+\n+class UploadLimitTests(unittest.IsolatedAsyncioTestCase):\n+    async def test_small_and_exact_limit_uploads_preserve_bytes_and_metadata(self):\n+        for size in (16, 32):\n+            with self.subTest(size=size):\n+                data = b\"x\" * size\n+                upload = UploadFile(\n+                    io.BytesIO(data), filename=\"sample.pdf\",\n+                    headers=Headers({\"content-type\": \"application/pdf\"}),\n+                )\n+                source = RackSource(\"saved\", \"Sample\", \"pdf\", \"Notes\", 1)\n+                with patch.object(server, \"MAX_UPLOAD_BYTES\", 32, create=True), \\\n+                     patch.object(server.RAG_STORE, \"add_file_source\", return_value=source) as add, \\\n+                     patch.object(server.RAG_STORE, \"snapshot\", return_value={\"sources\": [source.id]}):\n+                    response = await server.add_file_source(upload, \"Sample\", \"Notes\")\n+                add.assert_called_once_with(\n+                    title=\"Sample\", data=data, mime_type=\"application/pdf\", notes=\"Notes\"\n+                )\n+                self.assertEqual(response[\"source\"][\"id\"], source.id)\n+                self.assertEqual(response[\"space\"], {\"sources\": [source.id]})\n+\n+    async def test_oversize_upload_stops_reading_after_limit_plus_one(self):\n+        for size in (33, 4096):\n+            with self.subTest(size=size):\n+                stream = io.BytesIO(b\"x\" * size)\n+                upload = UploadFile(stream, filename=\"large.pdf\")\n+                with patch.object(server, \"MAX_UPLOAD_BYTES\", 32, create=True), \\\n+                     patch.object(server.RAG_STORE, \"add_file_source\") as add:\n+                    with self.assertRaises(HTTPException) as raised:\n+                        await server.add_file_source(upload, \"Large\", \"\")\n+                self.assertEqual(raised.exception.status_code, 400)\n+                self.assertEqual(stream.tell(), 33)\n+                add.assert_not_called()\n+\n+\n+if __name__ == \"__main__\":\n+    unittest.main()"
+            }
+          ]
+        }
+      ],
+      "selection_status": "newly_featured_from_existing_representative_row",
+      "current_pr_review": true,
+      "stars": 147346,
+      "metadata_checked_date": "2026-12-09",
+      "metadata_source": "metadata-refresh-2026-12-09-r2.json"
+    },
+    {
+      "repository": "colmap/colmap",
+      "name": "COLMAP",
+      "local_date": "2026-11-28",
+      "merged_local_date": "2026-11-28",
+      "description_en": "Preserve requested image crops during undistortion and export; apply FAISS thread limits to vocabulary construction and search, restoring OpenMP settings before rethrowing exceptions.",
+      "description_zh": "在去畸变与导出中保留请求的图像裁剪范围，并让词典构建和搜索遵守 FAISS 线程上限，恢复 OpenMP 设置后再传播异常。",
+      "selected_pr_numbers": [
+        5121,
+        5132
+      ],
+      "selection_status": "retained_featured_selection",
+      "current_pr_review": false,
+      "original_review_date": "2026-12-02",
+      "tests_rerun": false,
+      "preceding_selection_source": "https://github.com/Afloat16/Afloat16/blob/dd94886be78ec5368ec3e87237d606998dfdd63e/docs/CONTRIBUTIONS.md#selected-merges-by-project",
+      "original_engineering_source": "https://github.com/Afloat16/Afloat16/blob/dd94886be78ec5368ec3e87237d606998dfdd63e/docs/engineering-selection-2026-12-02-r3.json",
+      "stars": 13398,
+      "metadata_checked_date": "2026-12-09",
+      "metadata_source": "metadata-refresh-2026-12-09-r2.json"
+    }
+  ],
+  "baseline_source": "https://github.com/Afloat16/Afloat16/blob/dd94886be78ec5368ec3e87237d606998dfdd63e/docs/CONTRIBUTIONS.md#selected-merges-by-project",
+  "requested_changes": {
+    "replace": {
+      "huggingface/sentence-transformers": "stablyai/orca",
+      "huggingface/lerobot": "Shubhamsaboo/awesome-llm-apps"
+    },
+    "last_project": "colmap/colmap"
+  },
+  "order": [
+    "affaan-m/ECC",
+    "thedotmack/claude-mem",
+    "morluto/rea",
+    "stablyai/orca",
+    "storytold/craft-anything",
+    "Shubhamsaboo/awesome-llm-apps",
+    "colmap/colmap"
+  ],
+  "previous_order": [
+    "affaan-m/ECC",
+    "thedotmack/claude-mem",
+    "morluto/rea",
+    "huggingface/sentence-transformers",
+    "storytold/craft-anything",
+    "colmap/colmap",
+    "huggingface/lerobot"
+  ],
+  "removed_from_featured": [
+    {
+      "repository": "huggingface/sentence-transformers",
+      "selected_pr_numbers": [
+        4116,
+        4323
+      ],
+      "retained_in_representative_tables": true,
+      "historical_details_preserved_in": "CONTRIBUTIONS.md#previously-selected-work",
+      "preceding_source": "https://github.com/Afloat16/Afloat16/blob/dd94886be78ec5368ec3e87237d606998dfdd63e/docs/CONTRIBUTIONS.md#selected-merges-by-project"
+    },
+    {
+      "repository": "huggingface/lerobot",
+      "selected_pr_numbers": [
+        4835,
+        5159
+      ],
+      "retained_in_representative_tables": true,
+      "historical_details_preserved_in": "CONTRIBUTIONS.md#previously-selected-work",
+      "preceding_source": "https://github.com/Afloat16/Afloat16/blob/dd94886be78ec5368ec3e87237d606998dfdd63e/docs/CONTRIBUTIONS.md#selected-merges-by-project"
+    }
+  ]
+}
