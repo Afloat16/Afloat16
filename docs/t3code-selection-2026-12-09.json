@@ -1,0 +1,116 @@
+{
+  "snapshot_date": "2026-12-09",
+  "refresh_id": "2026-12-09",
+  "timezone": "Asia/Shanghai",
+  "repository": "pingdotgg/t3code",
+  "name": "t3code",
+  "selected_pr_numbers": [
+    51269
+  ],
+  "description_en": "Fix Linear label-edit data loss by expanding the issue-detail label query and preserving labels beyond the default page.",
+  "description_zh": "扩展 Linear 问题详情的标签查询，修复编辑时丢失默认首屏之外标签的问题。",
+  "merged_date": "2026-12-08",
+  "merged_local_date": "2026-12-09",
+  "review_status": "Implementation, generated GraphQL client, and regression-test diffs inspected; the representative description was checked against the merged changes. Tests were not rerun during this profile refresh.",
+  "selected_pull_requests": [
+    {
+      "number": 51269,
+      "title": "fix(linear): preserve paginated issue labels when editing",
+      "url": "https://github.com/pingdotgg/t3code/pull/51269",
+      "source_url": "https://api.github.com/repos/pingdotgg/t3code/pulls/51269",
+      "author": "Afloat16",
+      "merged": true,
+      "state": "closed",
+      "base_ref": "main",
+      "base_sha": "024bfc73585cbdd05148bbc67312bd3051ded880",
+      "head_sha": "3a2ffb945d02d077fd8de8a382762cbbeb72a1a4",
+      "merge_commit_sha": "5108f8dbd6c02c827c548e3ef5ea529e65f82e41",
+      "checked_date": "2026-12-09",
+      "merged_date": "2026-12-08",
+      "merged_local_date": "2026-12-09",
+      "changed_files": 4,
+      "additions": 76,
+      "deletions": 5,
+      "files_source_url": "https://api.github.com/repos/pingdotgg/t3code/pulls/51269/files?per_page=100&page=1",
+      "source_files": [
+        {
+          "filename": "packages/issue-tracker-linear/src/server/LinearApi.graphql",
+          "blob_sha": "08bac7e332657cb26d24e9aab52679db5370c8c5",
+          "status": "modified",
+          "additions": 6,
+          "deletions": 0,
+          "changes": 6,
+          "blob_url": "https://github.com/pingdotgg/t3code/blob/3a2ffb945d02d077fd8de8a382762cbbeb72a1a4/packages%2Fissue-tracker-linear%2Fsrc%2Fserver%2FLinearApi.graphql",
+          "raw_url": "https://github.com/pingdotgg/t3code/raw/3a2ffb945d02d077fd8de8a382762cbbeb72a1a4/packages%2Fissue-tracker-linear%2Fsrc%2Fserver%2FLinearApi.graphql",
+          "patch": "@@ -121,6 +121,12 @@ query T3Issues($first: Int!, $after: String, $filter: IssueFilter!, $orderBy: Pa\n query T3Issue($id: String!, $comments: Int!) {\n   issue(id: $id) {\n     ...LinearIssue\n+    # Linear's cursor over an issue's labels repeats labels, so read them as one page.\n+    allLabels: labels(first: 250) {\n+      nodes {\n+        ...LinearLabel\n+      }\n+    }\n     description\n     team {\n       states(first: 100) {"
+        },
+        {
+          "filename": "packages/issue-tracker-linear/src/server/LinearApi.graphql.ts",
+          "blob_sha": "29dcbd306c23520df12d5ede56a18cd10030e695",
+          "status": "modified",
+          "additions": 5,
+          "deletions": 3,
+          "changes": 8,
+          "blob_url": "https://github.com/pingdotgg/t3code/blob/3a2ffb945d02d077fd8de8a382762cbbeb72a1a4/packages%2Fissue-tracker-linear%2Fsrc%2Fserver%2FLinearApi.graphql.ts",
+          "raw_url": "https://github.com/pingdotgg/t3code/raw/3a2ffb945d02d077fd8de8a382762cbbeb72a1a4/packages%2Fissue-tracker-linear%2Fsrc%2Fserver%2FLinearApi.graphql.ts",
+          "patch": "@@ -382,6 +382,8 @@ export const T3IssueIssueIssue = Schema.Struct({\n   assignee: Schema.NullOr(LinearUser),\n   /** Labels associated with this issue. */\n   labels: LinearIssueLabelsIssueLabelConnection,\n+  /** Labels associated with this issue. */\n+  allLabels: LinearIssueLabelsIssueLabelConnection,\n   /** The issue's description in markdown format. */\n   description: Schema.NullOr(Schema.String),\n   /** Comments associated with the issue, including inline comments on the issue's description. */\n@@ -403,17 +405,17 @@ export const T3Issue = GraphQL.query(\"T3Issue\", {\n       { name: \"comments\", body: \"Int!\" }\n     ],\n     selections: [\n-      { name: \"issue\", body: [\"(id:$\", \"id\", \"){...LinearIssue description team{states(first:100){nodes{...LinearWorkflowState}}}comments(first:$\", \"comments\", \" orderBy:createdAt){nodes{...LinearComment}pageInfo{...LinearPageInfo}}reactions{...LinearReaction}attachments(first:50){nodes{url title sourceType metadata}}history(first:100 orderBy:createdAt){nodes{id createdAt actor{...LinearUser}botActor{...LinearBot}fromState{...LinearWorkflowState}toState{...LinearWorkflowState}fromAssignee{...LinearUser}toAssignee{...LinearUser}addedLabels{...LinearLabel}removedLabels{...LinearLabel}fromTitle toTitle}}}\"] }\n+      { name: \"issue\", body: [\"(id:$\", \"id\", \"){...LinearIssue allLabels:labels(first:250){nodes{...LinearLabel}}description team{states(first:100){nodes{...LinearWorkflowState}}}comments(first:$\", \"comments\", \" orderBy:createdAt){nodes{...LinearComment}pageInfo{...LinearPageInfo}}reactions{...LinearReaction}attachments(first:50){nodes{url title sourceType metadata}}history(first:100 orderBy:createdAt){nodes{id createdAt actor{...LinearUser}botActor{...LinearBot}fromState{...LinearWorkflowState}toState{...LinearWorkflowState}fromAssignee{...LinearUser}toAssignee{...LinearUser}addedLabels{...LinearLabel}removedLabels{...LinearLabel}fromTitle toTitle}}}\"] }\n     ],\n     fragments: [\n       { name: \"LinearIssue\", body: [\"on Issue{id identifier number title url createdAt updatedAt completedAt canceledAt state{...LinearWorkflowState}team{key}creator{...LinearUser}botActor{...LinearBot}assignee{...LinearUser}labels{nodes{...LinearLabel}}}\"] },\n+      { name: \"LinearLabel\", body: [\"on IssueLabel{id name color}\"] },\n       { name: \"LinearWorkflowState\", body: [\"on WorkflowState{id name type position}\"] },\n       { name: \"LinearComment\", body: [\"on Comment{id body createdAt url user{...LinearUser}botActor{...LinearBot}reactions{...LinearReaction}}\"] },\n       { name: \"LinearPageInfo\", body: [\"on PageInfo{hasNextPage endCursor}\"] },\n       { name: \"LinearReaction\", body: [\"on Reaction{id emoji user{...LinearUser}}\"] },\n       { name: \"LinearUser\", body: [\"on User{id name displayName email avatarUrl}\"] },\n-      { name: \"LinearBot\", body: [\"on ActorBot{name userDisplayName avatarUrl}\"] },\n-      { name: \"LinearLabel\", body: [\"on IssueLabel{id name color}\"] }\n+      { name: \"LinearBot\", body: [\"on ActorBot{name userDisplayName avatarUrl}\"] }\n     ]\n   },\n   variables: {"
+        },
+        {
+          "filename": "packages/issue-tracker-linear/src/server/LinearApi.ts",
+          "blob_sha": "0d1a5321a7958862ee9a037fa856d111d5d7dd99",
+          "status": "modified",
+          "additions": 3,
+          "deletions": 2,
+          "changes": 5,
+          "blob_url": "https://github.com/pingdotgg/t3code/blob/3a2ffb945d02d077fd8de8a382762cbbeb72a1a4/packages%2Fissue-tracker-linear%2Fsrc%2Fserver%2FLinearApi.ts",
+          "raw_url": "https://github.com/pingdotgg/t3code/raw/3a2ffb945d02d077fd8de8a382762cbbeb72a1a4/packages%2Fissue-tracker-linear%2Fsrc%2Fserver%2FLinearApi.ts",
+          "patch": "@@ -78,7 +78,7 @@ export interface LinearTemplate extends Omit<Template, \"templateData\"> {\n }\n \n type LinearTeamDetail = T3Team.Result[\"teams\"][\"nodes\"][number];\n-type LinearIssueDetail = NonNullable<T3Issue.Result[\"issue\"]>;\n+type LinearIssueDetail = Omit<NonNullable<T3Issue.Result[\"issue\"]>, \"allLabels\">;\n \n /** The team with the workspace-wide labels that any of its issues may also carry. */\n export interface LinearTeamScope {\n@@ -320,7 +320,8 @@ export const make = Effect.gen(function* () {\n \n   const getIssue: LinearApi[\"Service\"][\"getIssue\"] = (identifier, comments) =>\n     call(\"getIssue\", (linear) => linear.T3Issue({ id: identifier, comments })).pipe(\n-      Effect.map((data) => data.issue),\n+      // Label edits replace the whole set, so the detail carries every label, not the first 50.\n+      Effect.map(({ issue: { allLabels, ...issue } }) => ({ ...issue, labels: allLabels })),\n       // Linear answers an unknown identifier with an error and no data, not with null.\n       Effect.catchIf(\n         (error) => error.reason === \"failed\" && /not found/i.test(error.detail),"
+        },
+        {
+          "filename": "packages/issue-tracker-linear/src/server/LinearIssueTracker.test.ts",
+          "blob_sha": "f7d3aa1ca6be7f0cf575ed610f28a3273f648c4b",
+          "status": "modified",
+          "additions": 62,
+          "deletions": 0,
+          "changes": 62,
+          "blob_url": "https://github.com/pingdotgg/t3code/blob/3a2ffb945d02d077fd8de8a382762cbbeb72a1a4/packages%2Fissue-tracker-linear%2Fsrc%2Fserver%2FLinearIssueTracker.test.ts",
+          "raw_url": "https://github.com/pingdotgg/t3code/raw/3a2ffb945d02d077fd8de8a382762cbbeb72a1a4/packages%2Fissue-tracker-linear%2Fsrc%2Fserver%2FLinearIssueTracker.test.ts",
+          "patch": "@@ -58,6 +58,8 @@ const issue = (\n   botActor: null,\n   assignee: THEO,\n   labels: { nodes: [{ id: \"lbl_bug\", name: \"Bug\", color: \"#f00\" }] },\n+  // The detail query's own read of every label; a listing ignores it.\n+  allLabels: { nodes: [{ id: \"lbl_bug\", name: \"Bug\", color: \"#f00\" }] },\n   ...overrides,\n });\n \n@@ -366,6 +368,66 @@ describe(\"LinearIssueTracker\", () => {\n     }),\n   );\n \n+  it.effect(\"reads every label before the label picker replaces the issue's labels\", () =>\n+    Effect.gen(function* () {\n+      const labels = Array.from({ length: 51 }, (_, index) => ({\n+        id: `label_${index}`,\n+        name: `Label ${index}`,\n+        color: \"#f00\",\n+      }));\n+      const pageInfo = { hasNextPage: false, endCursor: null };\n+      const updates: Array<unknown> = [];\n+      const { tracker } = fakeLinear({\n+        T3Viewer: () => ({\n+          viewer: JULIUS,\n+          organization: { urlKey: \"acme\" },\n+          teams: { nodes: [] },\n+        }),\n+        T3Issue: () => ({\n+          issue: {\n+            ...bareDetail(\"ENG-7\"),\n+            labels: { nodes: labels.slice(0, 50) },\n+            allLabels: { nodes: labels },\n+          },\n+        }),\n+        T3Team: () => ({\n+          teams: {\n+            nodes: [\n+              {\n+                id: \"team_eng\",\n+                key: \"ENG\",\n+                name: \"Engineering\",\n+                states: { nodes: [], pageInfo },\n+                labels: {\n+                  nodes: labels.map((label) => ({ ...label, description: null })),\n+                  pageInfo,\n+                },\n+                members: { nodes: [], pageInfo },\n+                templates: { nodes: [] },\n+              },\n+            ],\n+          },\n+          issueLabels: { nodes: [], pageInfo },\n+        }),\n+        T3IssueUpdate: (variables) => {\n+          updates.push(variables.input);\n+          return { issueUpdate: { success: true } };\n+        },\n+      });\n+      const api = yield* tracker;\n+      const detail = yield* api.getIssue({ ...target, key: \"ENG-7\" });\n+      // Both clients remove a picked label from the names in the issue detail, then replace all labels.\n+      yield* api.update({\n+        ...target,\n+        key: \"ENG-7\",\n+        labels: detail.labels\n+          .filter((label) => label.name !== \"Label 0\")\n+          .map((label) => label.name),\n+      });\n+      expect(updates).toEqual([{ labelIds: labels.slice(1).map((label) => label.id) }]);\n+    }),\n+  );\n+\n   it.effect(\"closes through the team's completed state, without a key or outside the team\", () =>\n     Effect.gen(function* () {\n       const updates: Array<Record<string, unknown>> = [];"
+        }
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "claim": "The detail query requests an expanded label set independently of the existing default label connection.",
+      "file": "packages/issue-tracker-linear/src/server/LinearApi.graphql",
+      "observed_change": "T3Issue adds allLabels: labels(first: 250) with LinearLabel nodes."
+    },
+    {
+      "claim": "The generated client reflects that alias and the requested label bound.",
+      "file": "packages/issue-tracker-linear/src/server/LinearApi.graphql.ts",
+      "observed_change": "The response schema includes allLabels and the generated T3Issue selection includes labels(first:250)."
+    },
+    {
+      "claim": "Issue detail exposes the expanded labels to the existing edit flow.",
+      "file": "packages/issue-tracker-linear/src/server/LinearApi.ts",
+      "observed_change": "getIssue removes allLabels from the intermediate shape and returns labels: allLabels."
+    },
+    {
+      "claim": "The regression checks preservation of a label beyond the default 50-label page during replacement.",
+      "file": "packages/issue-tracker-linear/src/server/LinearIssueTracker.test.ts",
+      "observed_change": "The test supplies 51 labels, with only the first 50 in the original labels field, removes Label 0, and expects replacement label IDs for labels 1 through 50."
+    }
+  ],
+  "evidence_bounds": {
+    "detail_label_request_limit": 250,
+    "regression_label_count": 51,
+    "default_page_size_described_and_exercised": 50,
+    "cursor_loop_added": false,
+    "unlimited_pagination_claimed": false,
+    "performance_claims": false,
+    "verification_tests_run_during_refresh": false,
+    "pr_description_discrepancy": "The PR description discusses following remaining cursor pages. The actual merged implementation instead requests allLabels with first:250 and maps that result into issue detail. The representative description follows the merged code and the 51-label regression.",
+    "reported_ci_vs_observed_diff": "The PR description reports validation and CI results; those executions were not independently rerun or used as fresh validation evidence in this refresh."
+  }
+}
