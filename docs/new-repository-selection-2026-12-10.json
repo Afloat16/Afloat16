@@ -1,0 +1,164 @@
+{
+  "snapshot_date": "2026-12-10",
+  "refresh_id": "2026-12-10",
+  "timezone": "Asia/Shanghai",
+  "repository": "promptfoo/promptfoo",
+  "project_name": "Promptfoo",
+  "repository_url": "https://github.com/promptfoo/promptfoo",
+  "baseline_commit": "f6361b7f9e005fe8fe5220d0d2d04ddc686dcf1e",
+  "is_new_direct_merge_repository": true,
+  "display_location": "Existing Top-30 or More merged upstream work table according to the independently verified contributor rank; do not change the seven featured rows.",
+  "descriptions": {
+    "en": "Close abandoned A2A response streams and logger clones without waiting for cleanup or replacing the original task result or error.",
+    "zh": "关闭提前结束的 A2A 响应流及日志器克隆流，不等待清理完成，也不覆盖原始任务结果或错误。"
+  },
+  "selected_pr_numbers": [
+    12998
+  ],
+  "selected_prs": [
+    {
+      "repository": "promptfoo/promptfoo",
+      "number": 12998,
+      "title": "fix(providers): close abandoned A2A response streams",
+      "url": "https://github.com/promptfoo/promptfoo/pull/12998",
+      "author": "Afloat16",
+      "merged": true,
+      "merge_commit_sha": "796896cb8eda7596f283acd1bd7cd70d58fb907d",
+      "head_sha": "0f116c6fadb99e1797faf9004d191f3474c8e42e",
+      "base_sha": "eed8e390a5435ccede42ce24444e5369151644ee",
+      "merged_date": "2026-12-09",
+      "merged_local_date": "2026-12-10",
+      "checked_date": "2026-12-10",
+      "pr_source_url": "https://api.github.com/repos/promptfoo/promptfoo/pulls/12998",
+      "changed_files_source_url": "https://api.github.com/repos/promptfoo/promptfoo/pulls/12998/files?per_page=100&page=1",
+      "changed_files_expected": 4,
+      "changed_files_reviewed": 4,
+      "all_changed_file_patches_available": true,
+      "files": [
+        {
+          "filename": "site/docs/providers/a2a.md",
+          "status": "modified",
+          "blob_sha": "80b9d1aca271f29c7f071f0ab107cd1a6b54a342",
+          "additions": 4,
+          "deletions": 0,
+          "source_url": "https://github.com/promptfoo/promptfoo/blob/0f116c6fadb99e1797faf9004d191f3474c8e42e/site%2Fdocs%2Fproviders%2Fa2a.md",
+          "pinned_head_url": "https://github.com/promptfoo/promptfoo/blob/0f116c6fadb99e1797faf9004d191f3474c8e42e/site/docs/providers/a2a.md"
+        },
+        {
+          "filename": "src/providers/a2a/index.ts",
+          "status": "modified",
+          "blob_sha": "c2f8a2ae32d5e7129f9a234127832645ab79813b",
+          "additions": 17,
+          "deletions": 1,
+          "source_url": "https://github.com/promptfoo/promptfoo/blob/0f116c6fadb99e1797faf9004d191f3474c8e42e/src%2Fproviders%2Fa2a%2Findex.ts",
+          "pinned_head_url": "https://github.com/promptfoo/promptfoo/blob/0f116c6fadb99e1797faf9004d191f3474c8e42e/src/providers/a2a/index.ts"
+        },
+        {
+          "filename": "test/providers/a2a/streamCleanup.test.ts",
+          "status": "added",
+          "blob_sha": "cfd8d0946dd2d9ce606af2ae75a7f2d3b6d9aed8",
+          "additions": 125,
+          "deletions": 0,
+          "source_url": "https://github.com/promptfoo/promptfoo/blob/0f116c6fadb99e1797faf9004d191f3474c8e42e/test%2Fproviders%2Fa2a%2FstreamCleanup.test.ts",
+          "pinned_head_url": "https://github.com/promptfoo/promptfoo/blob/0f116c6fadb99e1797faf9004d191f3474c8e42e/test/providers/a2a/streamCleanup.test.ts"
+        },
+        {
+          "filename": "test/providers/a2a/streamTransportCleanup.test.ts",
+          "status": "added",
+          "blob_sha": "38ba152a3f96e3ae7dbeed35438ae71f05d820ab",
+          "additions": 109,
+          "deletions": 0,
+          "source_url": "https://github.com/promptfoo/promptfoo/blob/0f116c6fadb99e1797faf9004d191f3474c8e42e/test%2Fproviders%2Fa2a%2FstreamTransportCleanup.test.ts",
+          "pinned_head_url": "https://github.com/promptfoo/promptfoo/blob/0f116c6fadb99e1797faf9004d191f3474c8e42e/test/providers/a2a/streamTransportCleanup.test.ts"
+        }
+      ],
+      "implementation_review": [
+        "A2A stream requests create their own AbortController and combine its signal with the caller-owned signal using AbortSignal.any when one is supplied.",
+        "The streaming read loop records natural EOF separately from early termination.",
+        "On early termination, finally aborts the owned transport so the fetch logger's cloned response body does not leave the sibling consumer active.",
+        "Unread response bodies are cancelled without awaiting the cleanup promise; cancellation rejection is logged rather than replacing the selected result or original parsing/task error.",
+        "The reader lock is released in finally. Naturally exhausted streams are unlocked without cancellation."
+      ],
+      "committed_test_review": {
+        "tests_rerun_in_this_refresh": false,
+        "real_stream_file": "test/providers/a2a/streamCleanup.test.ts",
+        "real_stream_cases": 9,
+        "real_stream_coverage": [
+          "completed tasks",
+          "invalid JSON",
+          "invalid schemas",
+          "explicit stream errors",
+          "failed tasks",
+          "natural EOF",
+          "rejecting cleanup preserves success",
+          "rejecting cleanup preserves original failure",
+          "stalled cleanup does not prevent returning the task result"
+        ],
+        "production_transport_file": "test/providers/a2a/streamTransportCleanup.test.ts",
+        "production_transport_cases": 3,
+        "production_transport_coverage": [
+          "terminal task closes an intentionally open local HTTP SSE response through production fetch/logging wrappers",
+          "malformed event closes that response",
+          "caller cancellation continues to close a pending streamed request"
+        ],
+        "scope": "Implementation and all four changed-file patches were inspected. These are committed regression cases, not newly executed test results. PR-body test totals and CI claims were not independently rerun or reverified during this statistics refresh."
+      },
+      "limitations": [
+        "No new benchmark or application-wide performance claim is made.",
+        "The README description covers response/transport cleanup in A2A streaming; task polling behavior is outside this change.",
+        "The caller's signal is combined with an owned transport signal and is not itself aborted by cleanup."
+      ]
+    }
+  ],
+  "candidate_direct_receipts": [
+    {
+      "repository": "promptfoo/promptfoo",
+      "number": 12998,
+      "url": "https://github.com/promptfoo/promptfoo/pull/12998",
+      "source_url": "https://api.github.com/repos/promptfoo/promptfoo/pulls/12998",
+      "verification_kind": "new_since_previous_homepage",
+      "author": "Afloat16",
+      "merged": true,
+      "state": "closed",
+      "merge_commit_sha": "796896cb8eda7596f283acd1bd7cd70d58fb907d",
+      "title": "fix(providers): close abandoned A2A response streams",
+      "base_ref": "main",
+      "checked_date": "2026-12-10",
+      "merged_date": "2026-12-09",
+      "merged_local_date": "2026-12-10"
+    },
+    {
+      "repository": "promptfoo/promptfoo",
+      "number": 12994,
+      "url": "https://github.com/promptfoo/promptfoo/pull/12994",
+      "source_url": "https://api.github.com/repos/promptfoo/promptfoo/pulls/12994",
+      "verification_kind": "new_since_previous_homepage",
+      "author": "Afloat16",
+      "merged": true,
+      "state": "closed",
+      "merge_commit_sha": "d52b2bcbb54d610deda21ce26a3cfe17c13031f9",
+      "title": "fix(cli): settle prompts when input closes",
+      "base_ref": "main",
+      "checked_date": "2026-12-10",
+      "merged_date": "2026-12-09",
+      "merged_local_date": "2026-12-10"
+    },
+    {
+      "repository": "promptfoo/promptfoo",
+      "number": 12984,
+      "url": "https://github.com/promptfoo/promptfoo/pull/12984",
+      "source_url": "https://api.github.com/repos/promptfoo/promptfoo/pulls/12984",
+      "verification_kind": "new_since_previous_homepage",
+      "author": "Afloat16",
+      "merged": true,
+      "state": "closed",
+      "merge_commit_sha": "5bc94894c29065f68d407d9f13bf875f179e5fa4",
+      "title": "fix(scheduler): preserve distant quota reset times",
+      "base_ref": "main",
+      "checked_date": "2026-12-10",
+      "merged_date": "2026-12-09",
+      "merged_local_date": "2026-12-10"
+    }
+  ],
+  "selection_reason": "Selected the merged A2A transport-lifecycle implementation fix because the production change and two added regression suites directly substantiate a concrete connection/body-ownership correction. The other two current merged PRs remain in the complete inventory; no exhaustive quality ranking among them is claimed."
+}
