@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="96" viewBox="0 0 1200 96" role="img" aria-labelledby="title desc">
-  <title id="title">Verified upstream contributions — 2026-12-10</title>
-  <desc id="desc">2,280 verified merged author pull requests across 65 upstream repositories. 39 latest verified top-30 contributor positions among upstreams with directly merged author PRs and more than 1,000 stars; all freshly rechecked on 2026-12-10. Of 58 eligible official graphs, 50 were freshly verified using All / Commits / default branch. The remaining 8 graphs retain their official observations from 2026-12-09. The total pull-request and repository counts include all verified upstream work, regardless of repository stars. Snapshot: 2026-12-10.</desc>
+  <title id="title">Verified upstream contributions — 2026-12-11</title>
+  <desc id="desc">2,316 verified merged author pull requests across 65 upstream repositories. 39 latest verified top-30 contributor positions among upstreams with directly merged author PRs and more than 1,000 stars; all freshly rechecked on 2026-12-11. Of 58 eligible official graphs, 49 were freshly verified using All / Commits / default branch. The remaining 9 graphs retain their official observations from 2026-12-09–2026-12-10. The total pull-request and repository counts include all verified upstream work, regardless of repository stars. Snapshot: 2026-12-11.</desc>
   <rect x="1" y="1" width="1198" height="94" rx="14" fill="#111923" stroke="#2C4055" stroke-width="2"/>
   <path d="M400 20V76 M800 20V76" stroke="#2C4055"/>
   <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" text-anchor="middle">
     <g font-size="33" font-weight="700" letter-spacing="-.8" fill="#E9F1FA">
-      <text x="200" y="43">2,280</text>
+      <text x="200" y="43">2,316</text>
       <text x="600" y="43">65</text>
       <text x="1000" y="43">39</text>
     </g>
@@ -15,9 +15,9 @@
       <text x="1000" y="66">VERIFIED TOP-30 POSITIONS</text>
     </g>
     <g font-size="10.5" fill="#A8BBD0">
-      <text x="200" y="83">2026-12-10</text>
+      <text x="200" y="83">2026-12-11</text>
       <text x="600" y="83">All verified upstream work</text>
-      <text x="1000" y="83">Rank check 2026-12-10 · &gt;1,000 stars</text>
+      <text x="1000" y="83">Rank check 2026-12-11 · &gt;1,000 stars</text>
     </g>
   </g>
 </svg>
