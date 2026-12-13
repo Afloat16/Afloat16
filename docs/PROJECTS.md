@@ -1,6 +1,6 @@
 # Project inventory
 
-Updated **2026-12-13**. Account: [Afloat16](https://github.com/Afloat16). The same **16 selected public, non-fork software projects** are retained; the separate profile repository is excluded from software totals. Stars and pinned default-branch heads were freshly checked for all 16 in this refresh. The current evidence identifies its pinned preceding baseline commit. 15 software heads exactly match their previously verified histories; AI-Memory-Book's changed head was fully enumerated (1,061 reachable commits). Display dates show the day only. [Current evidence](owned-projects-refresh-2026-12-13.json).
+Updated **2026-12-13**. Account: [Afloat16](https://github.com/Afloat16). The same **16 selected public, non-fork software projects** are retained; the separate profile repository is excluded from software totals. Stars and pinned default-branch heads were freshly checked for all 16 in this refresh. The current evidence identifies its pinned preceding baseline commit. 16 software heads exactly match their previously verified histories. Display dates show the day only. [Current evidence](owned-projects-refresh-2026-12-13-r2.json).
 
 The existing three-column project-card layout, descriptions and card order are preserved. Research to Fix remains immediately after AI-Memory-Book. AI-Memory-Book remains **v0.13.0** and Anti-REA Forge remains **v1.4.0**. The five already-labelled published release versions (Anti-REA Forge, AI-Memory-Book, ModelDock, Jev MCP and Agent Action Notifier) were freshly checked on **2026-12-13** and are unchanged. Other project descriptions retain their earlier evidence.
 
@@ -25,9 +25,9 @@ The existing three-column project-card layout, descriptions and card order are p
 | [TF Route Audit](https://github.com/Afloat16/tf-route-audit) | [1](https://github.com/Afloat16/tf-route-audit/stargazers) | [5](https://github.com/Afloat16/tf-route-audit/commits/main/) | Python |
 | [Tooltrace Audit](https://github.com/Afloat16/tooltrace-audit) | [1](https://github.com/Afloat16/tooltrace-audit/stargazers) | [5](https://github.com/Afloat16/tooltrace-audit/commits/main/) | Python |
 
-Sorted by stars, then reachable default-branch commits, then name. These are repository history counts, including merge commits, rather than personal authored-commit counts. 15 software heads exactly match their previously verified histories; AI-Memory-Book's changed head was fully enumerated (1,061 reachable commits).
+Sorted by stars, then reachable default-branch commits, then name. These are repository history counts, including merge commits, rather than personal authored-commit counts. 16 software heads exactly match their previously verified histories.
 
-The software projects total **43 stars, 1 fork and 1,316 reachable default-branch commits**. The separate profile repository is excluded from these software totals. Exact heads, comparisons and version sources are in the [current refresh](owned-projects-refresh-2026-12-13.json) · [preceding complete evidence](https://github.com/Afloat16/Afloat16/blob/01fa60fc66fc6cbd380ae6b8823ba41870965b95/docs/owned-projects-refresh-2026-12-11-r2.json).
+The software projects total **43 stars, 1 fork and 1,316 reachable default-branch commits**. The separate profile repository is excluded from these software totals. Exact heads, comparisons and version sources are in the [current refresh](owned-projects-refresh-2026-12-13-r2.json) · [preceding complete evidence](https://github.com/Afloat16/Afloat16/blob/e7da39c56e5b4995681a2239d77ca1487240db25/docs/owned-projects-refresh-2026-12-13.json).
 
 ## What the projects do
 
