@@ -1,15 +1,15 @@
 # Project inventory
 
-Updated **2026-12-11**. Account: [Afloat16](https://github.com/Afloat16). The same **16 selected public, non-fork software projects** are retained; the separate profile repository is excluded from software totals. Stars and pinned default-branch heads were freshly checked for all 16 in this refresh. The current evidence identifies its pinned preceding baseline commit. 15 software heads exactly match their previously verified histories; AI-Memory-Book's changed head was fully enumerated (1,056 reachable commits). Display dates show the day only. [Current evidence](owned-projects-refresh-2026-12-11-r2.json).
+Updated **2026-12-13**. Account: [Afloat16](https://github.com/Afloat16). The same **16 selected public, non-fork software projects** are retained; the separate profile repository is excluded from software totals. Stars and pinned default-branch heads were freshly checked for all 16 in this refresh. The current evidence identifies its pinned preceding baseline commit. 15 software heads exactly match their previously verified histories; AI-Memory-Book's changed head was fully enumerated (1,061 reachable commits). Display dates show the day only. [Current evidence](owned-projects-refresh-2026-12-13.json).
 
-The existing three-column project-card layout, descriptions and card order are preserved. Research to Fix remains immediately after AI-Memory-Book. AI-Memory-Book remains **v0.13.0** and Anti-REA Forge remains **v1.4.0**. The five already-labelled published release versions (Anti-REA Forge, AI-Memory-Book, ModelDock, Jev MCP and Agent Action Notifier) were freshly checked on **2026-12-11** and are unchanged. Other project descriptions retain their earlier evidence.
+The existing three-column project-card layout, descriptions and card order are preserved. Research to Fix remains immediately after AI-Memory-Book. AI-Memory-Book remains **v0.13.0** and Anti-REA Forge remains **v1.4.0**. The five already-labelled published release versions (Anti-REA Forge, AI-Memory-Book, ModelDock, Jev MCP and Agent Action Notifier) were freshly checked on **2026-12-13** and are unchanged. Other project descriptions retain their earlier evidence.
 
 ## Project metrics
 
 | Project | ★ | Default-branch commits | Main language |
 |---|---:|---:|---|
 | [Anti-REA Forge](https://github.com/Afloat16/anti-rea-forge) | [15](https://github.com/Afloat16/anti-rea-forge/stargazers) | [40](https://github.com/Afloat16/anti-rea-forge/commits/main/) | Python |
-| [AI-Memory-Book](https://github.com/Afloat16/AI-Memory-Book) | [5](https://github.com/Afloat16/AI-Memory-Book/stargazers) | [1,056](https://github.com/Afloat16/AI-Memory-Book/commits/main/) | Python |
+| [AI-Memory-Book](https://github.com/Afloat16/AI-Memory-Book) | [5](https://github.com/Afloat16/AI-Memory-Book/stargazers) | [1,061](https://github.com/Afloat16/AI-Memory-Book/commits/main/) | Python |
 | [Research to Fix](https://github.com/Afloat16/research-to-fix) | [3](https://github.com/Afloat16/research-to-fix/stargazers) | [95](https://github.com/Afloat16/research-to-fix/commits/main/) | Python |
 | [COLMAP Model Audit](https://github.com/Afloat16/colmap-model-audit) | [3](https://github.com/Afloat16/colmap-model-audit/stargazers) | [4](https://github.com/Afloat16/colmap-model-audit/commits/main/) | Python |
 | [StewardCheck](https://github.com/Afloat16/ai-dev-steward) | [2](https://github.com/Afloat16/ai-dev-steward/stargazers) | [11](https://github.com/Afloat16/ai-dev-steward/commits/main/) | Python |
@@ -25,9 +25,9 @@ The existing three-column project-card layout, descriptions and card order are p
 | [TF Route Audit](https://github.com/Afloat16/tf-route-audit) | [1](https://github.com/Afloat16/tf-route-audit/stargazers) | [5](https://github.com/Afloat16/tf-route-audit/commits/main/) | Python |
 | [Tooltrace Audit](https://github.com/Afloat16/tooltrace-audit) | [1](https://github.com/Afloat16/tooltrace-audit/stargazers) | [5](https://github.com/Afloat16/tooltrace-audit/commits/main/) | Python |
 
-Sorted by stars, then reachable default-branch commits, then name. These are repository history counts, including merge commits, rather than personal authored-commit counts. 15 software heads exactly match their previously verified histories; AI-Memory-Book's changed head was fully enumerated (1,056 reachable commits).
+Sorted by stars, then reachable default-branch commits, then name. These are repository history counts, including merge commits, rather than personal authored-commit counts. 15 software heads exactly match their previously verified histories; AI-Memory-Book's changed head was fully enumerated (1,061 reachable commits).
 
-The software projects total **43 stars, 1 fork and 1,311 reachable default-branch commits**. The separate profile repository is excluded from these software totals. Exact heads, comparisons and version sources are in the [current refresh](owned-projects-refresh-2026-12-11-r2.json) · [preceding complete evidence](https://github.com/Afloat16/Afloat16/blob/d0584f0ab7d212c8e6f62a2581e7ef7494ea5509/docs/owned-projects-refresh-2026-12-11.json).
+The software projects total **43 stars, 1 fork and 1,316 reachable default-branch commits**. The separate profile repository is excluded from these software totals. Exact heads, comparisons and version sources are in the [current refresh](owned-projects-refresh-2026-12-13.json) · [preceding complete evidence](https://github.com/Afloat16/Afloat16/blob/01fa60fc66fc6cbd380ae6b8823ba41870965b95/docs/owned-projects-refresh-2026-12-11-r2.json).
 
 ## What the projects do
 
@@ -43,7 +43,7 @@ Externally keyed native data · Experimental LLVM 18 profiles.
 
 Give agents shared local memory, organized as project books and task chapters. Opt in to background capture of supported conversations, then use MCP to recall bounded original evidence with source references when continuing earlier work.
 
-The latest published normal release is **v0.13.0**, published on **2026-11-19**. The pinned README confirms this version. [Published release](https://github.com/Afloat16/AI-Memory-Book/releases/tag/v0.13.0) · [Pinned README](https://github.com/Afloat16/AI-Memory-Book/blob/5c9c2fa7b3a2dc5a2cda3641b842bd353ae0125d/README.md).
+The latest published normal release is **v0.13.0**, published on **2026-11-19**. The pinned README confirms this version. [Published release](https://github.com/Afloat16/AI-Memory-Book/releases/tag/v0.13.0) · [Pinned README](https://github.com/Afloat16/AI-Memory-Book/blob/f128f3094f839942e6755fb8c629ed5b8a6d7714/README.md).
 
 Opt-in background capture · Cited MCP recall.
 
@@ -143,7 +143,7 @@ SQLite outbox · Email + desktop channels.
 
 ## Retained validation context
 
-The existing six-domain-tool claim—**67 local tests and 36 OS/Python CI combinations**—is retained as a recorded-release result from [DEMAND_REVIEW.md](https://github.com/Afloat16/research-to-fix/blob/main/docs/DEMAND_REVIEW.md#validation-for-this-release). This recorded-release claim is retained from the earlier review, which checked AI-Memory-Book’s README, package metadata and v0.10.0 release. This **2026-12-11** refresh rechecks all 16 software heads and stars, and independently confirms the five labelled normal releases identified above. Other retained implementation and validation evidence keeps its original dates. Tests were not rerun.
+The existing six-domain-tool claim—**67 local tests and 36 OS/Python CI combinations**—is retained as a recorded-release result from [DEMAND_REVIEW.md](https://github.com/Afloat16/research-to-fix/blob/main/docs/DEMAND_REVIEW.md#validation-for-this-release). This recorded-release claim is retained from the earlier review, which checked AI-Memory-Book’s README, package metadata and v0.10.0 release. This **2026-12-13** refresh rechecks all 16 software heads and stars, and independently confirms the five labelled normal releases identified above. Other retained implementation and validation evidence keeps its original dates. Tests were not rerun.
 
 ModelDock's 5+ GiB capability is bounded sampling of binary PLY/STL, not full large-file rendering or arbitrary CAD conversion. Its original code and samples use MIT; CAD dependencies retain their own LGPL licensing. The profile does not label all projects with one common license.
 
