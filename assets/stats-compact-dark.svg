@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="96" viewBox="0 0 1200 96" role="img" aria-labelledby="title desc">
-  <title id="title">Verified upstream contributions — 2026-12-14</title>
-  <desc id="desc">2,396 verified merged author pull requests across 65 upstream repositories. 39 latest verified top-30 contributor positions among upstreams with directly merged author PRs and more than 1,000 stars; all 39 positions were freshly verified in this refresh. Of 58 eligible official graphs, 48 were freshly verified in this refresh. The remaining 10 graphs retain their official observations from 2026-12-09–2026-12-13; they were not freshly verified in this refresh. The total pull-request and repository counts include all verified upstream work, regardless of repository stars. Snapshot: 2026-12-14.</desc>
+  <title id="title">Verified upstream contributions — 2026-12-15</title>
+  <desc id="desc">2,428 verified merged author pull requests across 67 upstream repositories. 40 latest verified top-30 contributor positions among upstreams with directly merged author PRs and more than 1,000 stars. Of 60 eligible official graphs, 4 were checked on 2026-12-15. The remaining 56 retain their earlier observation dates. The total pull-request and repository counts include all verified upstream work, regardless of repository stars. Snapshot: 2026-12-15.</desc>
   <rect x="1" y="1" width="1198" height="94" rx="14" fill="#111923" stroke="#2C4055" stroke-width="2"/>
   <path d="M400 20V76 M800 20V76" stroke="#2C4055"/>
   <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" text-anchor="middle">
     <g font-size="33" font-weight="700" letter-spacing="-.8" fill="#E9F1FA">
-      <text x="200" y="43">2,396</text>
-      <text x="600" y="43">65</text>
-      <text x="1000" y="43">39</text>
+      <text x="200" y="43">2,428</text>
+      <text x="600" y="43">67</text>
+      <text x="1000" y="43">40</text>
     </g>
     <g font-size="13" font-weight="600" letter-spacing=".55" fill="#A8BBD0">
       <text x="200" y="66">VERIFIED MERGED PRs</text>
@@ -15,9 +15,9 @@
       <text x="1000" y="66">VERIFIED TOP-30 POSITIONS</text>
     </g>
     <g font-size="10.5" fill="#A8BBD0">
-      <text x="200" y="83">2026-12-14</text>
+      <text x="200" y="83">2026-12-15</text>
       <text x="600" y="83">All verified upstream work</text>
-      <text x="1000" y="83">Rank check 2026-12-14 · &gt;1,000 stars</text>
+      <text x="1000" y="83">Ranks 2026-12-14–15 · &gt;1,000 stars</text>
     </g>
   </g>
 </svg>
