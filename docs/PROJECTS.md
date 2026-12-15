@@ -1,6 +1,6 @@
 # Project inventory
 
-Updated **2026-12-15**. Account: [Afloat16](https://github.com/Afloat16). The same **16 selected public, non-fork software projects** are retained; the separate profile repository is excluded from software totals. Stars and pinned default-branch heads were freshly checked for all 16 in this refresh. The current evidence identifies its pinned preceding baseline commit. Commit totals were enumerated from all 16 default branches. Display dates show the day only. [Current evidence](profile-refresh-2026-12-15.json).
+Updated **2026-12-15**. Account: [Afloat16](https://github.com/Afloat16). The same **16 selected public, non-fork software projects** are retained; the separate profile repository is excluded from software totals. Stars and pinned default-branch heads were freshly checked for all 16 in this refresh. The current evidence identifies its pinned preceding baseline commit. Commit totals were enumerated from all 16 default branches. Display dates show the day only. [Current evidence](profile-refresh-2026-12-15-r2.json).
 
 The existing three-column project-card layout, descriptions and card order are preserved. Research to Fix remains immediately after AI-Memory-Book. AI-Memory-Book remains **v0.13.0** and Anti-REA Forge remains **v1.4.0**. The five already-labelled published release versions (Anti-REA Forge, AI-Memory-Book, ModelDock, Jev MCP and Agent Action Notifier) were freshly checked on **2026-12-15** and are unchanged. Other project descriptions retain their earlier evidence.
 
@@ -8,7 +8,7 @@ The existing three-column project-card layout, descriptions and card order are p
 
 | Project | ★ | Default-branch commits | Main language |
 |---|---:|---:|---|
-| [Anti-REA Forge](https://github.com/Afloat16/anti-rea-forge) | [16](https://github.com/Afloat16/anti-rea-forge/stargazers) | [40](https://github.com/Afloat16/anti-rea-forge/commits/main/) | Python |
+| [Anti-REA Forge](https://github.com/Afloat16/anti-rea-forge) | [17](https://github.com/Afloat16/anti-rea-forge/stargazers) | [40](https://github.com/Afloat16/anti-rea-forge/commits/main/) | Python |
 | [AI-Memory-Book](https://github.com/Afloat16/AI-Memory-Book) | [5](https://github.com/Afloat16/AI-Memory-Book/stargazers) | [1,079](https://github.com/Afloat16/AI-Memory-Book/commits/main/) | Python |
 | [Research to Fix](https://github.com/Afloat16/research-to-fix) | [3](https://github.com/Afloat16/research-to-fix/stargazers) | [95](https://github.com/Afloat16/research-to-fix/commits/main/) | Python |
 | [COLMAP Model Audit](https://github.com/Afloat16/colmap-model-audit) | [3](https://github.com/Afloat16/colmap-model-audit/stargazers) | [4](https://github.com/Afloat16/colmap-model-audit/commits/main/) | Python |
@@ -27,7 +27,7 @@ The existing three-column project-card layout, descriptions and card order are p
 
 Sorted by stars, then reachable default-branch commits, then name. These are repository history counts, including merge commits, rather than personal authored-commit counts. 16 software heads exactly match their previously verified histories.
 
-The software projects total **44 stars, 1 fork and 1,334 reachable default-branch commits**. The separate profile repository is excluded from these software totals. Heads and project totals are in the [current refresh](profile-refresh-2026-12-15.json) · [preceding complete evidence](https://github.com/Afloat16/Afloat16/blob/7b63d6d90a9170fb90993f6ff2e629f6b9241e5d/docs/owned-projects-refresh-2026-12-15.json).
+The software projects total **45 stars, 1 fork and 1,334 reachable default-branch commits**. The separate profile repository is excluded from these software totals. Heads and project totals are in the [current refresh](profile-refresh-2026-12-15-r2.json) · [preceding complete evidence](https://github.com/Afloat16/Afloat16/blob/f3a1beba9f6ca298101a98c925ce58859719d379/docs/profile-refresh-2026-12-15.json).
 
 ## What the projects do
 
