@@ -1,0 +1,797 @@
+{
+  "date": "2026-12-19",
+  "base": "3f10e449665268f755970ae175e3837158af2791",
+  "merged": 2550,
+  "eligible_merged": 2517,
+  "top30": 40,
+  "author_commits": 3042,
+  "upstreams": [
+    {
+      "repo": "morluto/rea",
+      "stars": 504386,
+      "merged": 27,
+      "author_commits": 27,
+      "graph": "[#25](https://github.com/morluto/rea/graphs/contributors?all=1)<br><sub>2026-12-18 · official observation</sub>",
+      "graph_commits": 29
+    },
+    {
+      "repo": "affaan-m/ECC",
+      "stars": 324879,
+      "merged": 28,
+      "author_commits": 73,
+      "graph": "[#7](https://github.com/affaan-m/ECC/graphs/contributors?all=1)<br><sub>2026-12-19 · official observation</sub>",
+      "graph_commits": 74
+    },
+    {
+      "repo": "DietrichGebert/ponytail",
+      "stars": 216293,
+      "merged": 2,
+      "author_commits": 2,
+      "graph": "[#6](https://github.com/DietrichGebert/ponytail/graphs/contributors?all=1)<br><sub>2026-12-14 · retained official observation</sub>",
+      "graph_commits": "5"
+    },
+    {
+      "repo": "stablyai/orca",
+      "stars": 195570,
+      "merged": 56,
+      "author_commits": 56,
+      "graph": "[#19](https://github.com/stablyai/orca/graphs/contributors?all=1)<br><sub>2026-12-14 · retained official observation</sub>",
+      "graph_commits": "145"
+    },
+    {
+      "repo": "Shubhamsaboo/awesome-llm-apps",
+      "stars": 148550,
+      "merged": 115,
+      "author_commits": 141,
+      "graph": "[#3](https://github.com/Shubhamsaboo/awesome-llm-apps/graphs/contributors?all=1)<br><sub>2026-12-19 · official observation</sub>",
+      "graph_commits": 141
+    },
+    {
+      "repo": "thedotmack/claude-mem",
+      "stars": 123399,
+      "merged": 451,
+      "author_commits": 514,
+      "graph": "[#3](https://github.com/thedotmack/claude-mem/graphs/contributors?all=1)<br><sub>2026-12-18 · official observation</sub>",
+      "graph_commits": 516
+    },
+    {
+      "repo": "pingdotgg/t3code",
+      "stars": 105301,
+      "merged": 1,
+      "author_commits": 1,
+      "graph": "[—](https://github.com/pingdotgg/t3code/graphs/contributors?all=1)<br><sub>2026-12-09 · earlier official observation retained</sub>",
+      "graph_commits": "—"
+    },
+    {
+      "repo": "vllm-project/vllm",
+      "stars": 99132,
+      "merged": 1,
+      "author_commits": 1,
+      "graph": "[—](https://github.com/vllm-project/vllm/graphs/contributors?all=1)<br><sub>2026-12-09 · earlier official observation retained</sub>",
+      "graph_commits": "—"
+    },
+    {
+      "repo": "jingyaogong/minimind",
+      "stars": 77475,
+      "merged": 5,
+      "author_commits": 5,
+      "graph": "[—](https://github.com/jingyaogong/minimind/graphs/contributors?all=1)<br><sub>2026-12-14 · retained official observation</sub>",
+      "graph_commits": "—"
+    },
+    {
+      "repo": "alibaba/open-code-review",
+      "stars": 59656,
+      "merged": 7,
+      "author_commits": 7,
+      "graph": "[#20](https://github.com/alibaba/open-code-review/graphs/contributors?all=1)<br><sub>2026-12-14 · retained official observation</sub>",
+      "graph_commits": "7"
+    },
+    {
+      "repo": "storytold/craft-anything",
+      "stars": 54040,
+      "merged": 272,
+      "author_commits": 327,
+      "graph": "[#1](https://github.com/storytold/craft-anything/graphs/contributors?all=1)<br><sub>2026-12-18 · official observation</sub>",
+      "graph_commits": 325
+    },
+    {
+      "repo": "zhaoxuya520/reverse-skill",
+      "stars": 46586,
+      "merged": 1,
+      "author_commits": 10,
+      "graph": "[#8](https://github.com/zhaoxuya520/reverse-skill/graphs/contributors?all=1)<br><sub>2026-12-14 · retained official observation</sub>",
+      "graph_commits": "10"
+    },
+    {
+      "repo": "AgriciDaniel/claude-seo",
+      "stars": 36268,
+      "merged": 67,
+      "author_commits": 72,
+      "graph": "[#3](https://github.com/AgriciDaniel/claude-seo/graphs/contributors?all=1)<br><sub>2026-12-15 · retained official observation</sub>",
+      "graph_commits": 78
+    },
+    {
+      "repo": "milind-soni/OpenMausBot",
+      "stars": 32836,
+      "merged": 263,
+      "author_commits": 329,
+      "graph": "[#6](https://github.com/milind-soni/OpenMausBot/graphs/contributors?all=1)<br><sub>2026-12-14 · retained official observation</sub>",
+      "graph_commits": "335"
+    },
+    {
+      "repo": "Lightning-AI/pytorch-lightning",
+      "stars": 31528,
+      "merged": 3,
+      "author_commits": 3,
+      "graph": "[—](https://github.com/Lightning-AI/pytorch-lightning/graphs/contributors?all=1)<br><sub>2026-12-09 · earlier official observation retained</sub>",
+      "graph_commits": "—"
+    },
+    {
+      "repo": "QwenLM/qwen-code",
+      "stars": 31473,
+      "merged": 31,
+      "author_commits": 31,
+      "graph": "[#47](https://github.com/QwenLM/qwen-code/graphs/contributors?all=1)<br><sub>2026-12-14 · retained official observation</sub>",
+      "graph_commits": "31"
+    },
+    {
+      "repo": "huggingface/lerobot",
+      "stars": 29566,
+      "merged": 2,
+      "author_commits": 2,
+      "graph": "[—](https://github.com/huggingface/lerobot/graphs/contributors?all=1)<br><sub>2026-12-09 · earlier official observation retained</sub>",
+      "graph_commits": "—"
+    },
+    {
+      "repo": "promptfoo/promptfoo",
+      "stars": 28618,
+      "merged": 11,
+      "author_commits": 11,
+      "graph": "[#42](https://github.com/promptfoo/promptfoo/graphs/contributors?all=1)<br><sub>2026-12-13 · earlier official observation retained</sub>",
+      "graph_commits": "11"
+    },
+    {
+      "repo": "deepset-ai/haystack",
+      "stars": 27271,
+      "merged": 2,
+      "author_commits": 2,
+      "graph": "[—](https://github.com/deepset-ai/haystack/graphs/contributors?all=1)<br><sub>2026-12-09 · earlier official observation retained</sub>",
+      "graph_commits": "—"
+    },
+    {
+      "repo": "serengil/deepface",
+      "stars": 23818,
+      "merged": 70,
+      "author_commits": 70,
+      "graph": "[#2](https://github.com/serengil/deepface/graphs/contributors?all=1)<br><sub>2026-12-14 · retained official observation</sub>",
+      "graph_commits": "70"
+    },
+    {
+      "repo": "recommenders-team/recommenders",
+      "stars": 22042,
+      "merged": 8,
+      "author_commits": 6,
+      "graph": "[#47](https://github.com/recommenders-team/recommenders/graphs/contributors?all=1)<br><sub>2026-12-14 · retained official observation</sub>",
+      "graph_commits": "6"
+    },
+    {
+      "repo": "huggingface/sentence-transformers",
+      "stars": 19403,
+      "merged": 6,
+      "author_commits": 6,
+      "graph": "[#35](https://github.com/huggingface/sentence-transformers/graphs/contributors?all=1)<br><sub>2026-12-14 · retained official observation</sub>",
+      "graph_commits": "5"
+    },
+    {
+      "repo": "google-deepmind/mujoco",
+      "stars": 19093,
+      "merged": 22,
+      "author_commits": 24,
+      "graph": "[#21](https://github.com/google-deepmind/mujoco/graphs/contributors?all=1)<br><sub>2026-12-19 · official observation</sub>",
+      "graph_commits": 24
+    },
+    {
+      "repo": "cvat-ai/cvat",
+      "merged": 2,
+      "stars": 17321,
+      "author_commits": 2,
+      "graph": "[#89](https://github.com/cvat-ai/cvat/graphs/contributors?all=1)<br><sub>2026-12-19 · official observation</sub>",
+      "graph_commits": 2
+    },
+    {
+      "repo": "Unstructured-IO/unstructured",
+      "stars": 15988,
+      "merged": 29,
+      "author_commits": 29,
+      "graph": "[#19](https://github.com/Unstructured-IO/unstructured/graphs/contributors?all=1)<br><sub>2026-12-19 · official observation</sub>",
+      "graph_commits": 29
+    },
+    {
+      "repo": "carla-simulator/carla",
+      "stars": 14852,
+      "merged": 7,
+      "author_commits": 7,
+      "graph": "[#53](https://github.com/carla-simulator/carla/graphs/contributors?all=1)<br><sub>2026-12-14 · retained official observation</sub>",
+      "graph_commits": "7"
+    },
+    {
+      "repo": "EleutherAI/lm-evaluation-harness",
+      "stars": 14703,
+      "merged": 1,
+      "author_commits": 1,
+      "graph": "[—](https://github.com/EleutherAI/lm-evaluation-harness/graphs/contributors?all=1)<br><sub>2026-12-15 · checked through #100</sub>",
+      "graph_commits": "—"
+    },
+    {
+      "repo": "microsoft/FreeHand",
+      "stars": 13521,
+      "merged": 12,
+      "author_commits": 12,
+      "graph": "[#3](https://github.com/microsoft/FreeHand/graphs/contributors?all=1)<br><sub>2026-12-15 · retained official observation</sub>",
+      "graph_commits": 12
+    },
+    {
+      "repo": "colmap/colmap",
+      "stars": 13488,
+      "merged": 54,
+      "author_commits": 54,
+      "graph": "[#5](https://github.com/colmap/colmap/graphs/contributors?all=1)<br><sub>2026-12-14 · retained official observation</sub>",
+      "graph_commits": "56"
+    },
+    {
+      "repo": "kornia/kornia",
+      "stars": 12566,
+      "merged": 49,
+      "author_commits": 49,
+      "graph": "[#15](https://github.com/kornia/kornia/graphs/contributors?all=1)<br><sub>2026-12-14 · retained official observation</sub>",
+      "graph_commits": "49"
+    },
+    {
+      "repo": "betaflight/betaflight",
+      "stars": 11922,
+      "merged": 1,
+      "author_commits": 1,
+      "graph": "[—](https://github.com/betaflight/betaflight/graphs/contributors?all=1)<br><sub>2026-12-09 · earlier official observation retained</sub>",
+      "graph_commits": "—"
+    },
+    {
+      "repo": "Edge0-AI/Edge0",
+      "stars": 10883,
+      "merged": 13,
+      "author_commits": 13,
+      "graph": "[#6](https://github.com/Edge0-AI/Edge0/graphs/contributors?all=1)<br><sub>2026-12-14 · retained official observation</sub>",
+      "graph_commits": "13"
+    },
+    {
+      "repo": "lucidrains/denoising-diffusion-pytorch",
+      "stars": 10728,
+      "merged": 1,
+      "author_commits": 1,
+      "graph": "[#9](https://github.com/lucidrains/denoising-diffusion-pytorch/graphs/contributors?all=1)<br><sub>2026-12-14 · retained official observation</sub>",
+      "graph_commits": "1"
+    },
+    {
+      "repo": "mdiri-ai/SoduWork",
+      "stars": 10443,
+      "merged": 73,
+      "author_commits": 97,
+      "graph": "[#8](https://github.com/mdiri-ai/SoduWork/graphs/contributors?all=1)<br><sub>2026-12-15 · retained official observation</sub>",
+      "graph_commits": 88
+    },
+    {
+      "repo": "OpenRLHF/OpenRLHF",
+      "stars": 10230,
+      "merged": 1,
+      "author_commits": 1,
+      "graph": "[#40](https://github.com/OpenRLHF/OpenRLHF/graphs/contributors?all=1)<br><sub>2026-12-14 · retained official observation</sub>",
+      "graph_commits": "2"
+    },
+    {
+      "repo": "huami1314/GestaltX",
+      "stars": 9994,
+      "merged": 44,
+      "author_commits": 57,
+      "graph": "[#1](https://github.com/huami1314/GestaltX/graphs/contributors?all=1)<br><sub>2026-12-15 · retained official observation</sub>",
+      "graph_commits": 56
+    },
+    {
+      "repo": "ranxianglei/billion-context",
+      "stars": 9554,
+      "merged": 105,
+      "author_commits": 255,
+      "graph": "[#2](https://github.com/ranxianglei/billion-context/graphs/contributors?all=1)<br><sub>2026-12-14 · retained official observation</sub>",
+      "graph_commits": "264"
+    },
+    {
+      "repo": "tile-ai/tilelang",
+      "stars": 9147,
+      "merged": 1,
+      "author_commits": 1,
+      "graph": "[—](https://github.com/tile-ai/tilelang/graphs/contributors?all=1)<br><sub>2026-12-09 · earlier official observation retained</sub>",
+      "graph_commits": "—"
+    },
+    {
+      "repo": "alesha-pro/llm.asm",
+      "stars": 8948,
+      "merged": 50,
+      "author_commits": 50,
+      "graph": "[#3](https://github.com/alesha-pro/llm.asm/graphs/contributors?all=1)<br><sub>2026-12-17 · official observation</sub>",
+      "graph_commits": 50
+    },
+    {
+      "repo": "JetBrains/thinkrail",
+      "stars": 8626,
+      "merged": 24,
+      "author_commits": 24,
+      "graph": "[#6](https://github.com/JetBrains/thinkrail/graphs/contributors?all=1)<br><sub>2026-12-14 · retained official observation</sub>",
+      "graph_commits": "37"
+    },
+    {
+      "repo": "simplexai-labs/linger",
+      "stars": 7013,
+      "merged": 55,
+      "author_commits": 59,
+      "graph": "[#10](https://github.com/simplexai-labs/linger/graphs/contributors?all=1)<br><sub>2026-12-14 · retained official observation</sub>",
+      "graph_commits": "59"
+    },
+    {
+      "repo": "argosopentech/argos-translate",
+      "stars": 6739,
+      "merged": 3,
+      "author_commits": 3,
+      "graph": "[#12](https://github.com/argosopentech/argos-translate/graphs/contributors?all=1)<br><sub>2026-12-14 · retained official observation</sub>",
+      "graph_commits": "3"
+    },
+    {
+      "repo": "openMVG/openMVG",
+      "stars": 6629,
+      "merged": 1,
+      "author_commits": 1,
+      "graph": "[#94](https://github.com/openMVG/openMVG/graphs/contributors?all=1)<br><sub>2026-12-13 · earlier official observation retained</sub>",
+      "graph_commits": "1"
+    },
+    {
+      "repo": "Eigenwise/atomic-agents",
+      "stars": 6370,
+      "merged": 68,
+      "author_commits": 71,
+      "graph": "[#3](https://github.com/Eigenwise/atomic-agents/graphs/contributors?all=1)<br><sub>2026-12-18 · official observation</sub>",
+      "graph_commits": 70
+    },
+    {
+      "repo": "KevinMusgrave/pytorch-metric-learning",
+      "stars": 6342,
+      "merged": 59,
+      "author_commits": 65,
+      "graph": "[#2](https://github.com/KevinMusgrave/pytorch-metric-learning/graphs/contributors?all=1)<br><sub>2026-12-15 · earlier official observation</sub>",
+      "graph_commits": 65
+    },
+    {
+      "repo": "deeplethe/sandstorm",
+      "stars": 6091,
+      "merged": 58,
+      "author_commits": 66,
+      "graph": "[#4](https://github.com/deeplethe/sandstorm/graphs/contributors?all=1)<br><sub>2026-12-17 · official observation</sub>",
+      "graph_commits": 61
+    },
+    {
+      "repo": "rasbt/mlxtend",
+      "stars": 5203,
+      "merged": 1,
+      "author_commits": 1,
+      "graph": "[#54](https://github.com/rasbt/mlxtend/graphs/contributors?all=1)<br><sub>2026-12-14 · retained official observation</sub>",
+      "graph_commits": "1"
+    },
+    {
+      "repo": "NVIDIA/SkillEvaluator",
+      "stars": 5047,
+      "merged": 58,
+      "author_commits": 58,
+      "graph": "[#4](https://github.com/NVIDIA/SkillEvaluator/graphs/contributors?all=1)<br><sub>2026-12-14 · retained official observation</sub>",
+      "graph_commits": "58"
+    },
+    {
+      "repo": "mikedh/trimesh",
+      "stars": 3776,
+      "merged": 1,
+      "author_commits": 1,
+      "graph": "[—](https://github.com/mikedh/trimesh/graphs/contributors?all=1)<br><sub>2026-12-09 · earlier official observation retained</sub>",
+      "graph_commits": "—"
+    },
+    {
+      "repo": "petercorke/robotics-toolbox-python",
+      "stars": 3632,
+      "merged": 26,
+      "author_commits": 26,
+      "graph": "[#6](https://github.com/petercorke/robotics-toolbox-python/graphs/contributors?all=1)<br><sub>2026-12-17 · official observation</sub>",
+      "graph_commits": 31
+    },
+    {
+      "repo": "leggedrobotics/rsl_rl",
+      "stars": 3206,
+      "merged": 3,
+      "author_commits": 3,
+      "graph": "[#5](https://github.com/leggedrobotics/rsl_rl/graphs/contributors?all=1)<br><sub>2026-12-14 · retained official observation</sub>",
+      "graph_commits": "4"
+    },
+    {
+      "repo": "elalish/manifold",
+      "stars": 2513,
+      "merged": 96,
+      "author_commits": 96,
+      "graph": "[#4](https://github.com/elalish/manifold/graphs/contributors?all=1)<br><sub>2026-12-14 · retained official observation</sub>",
+      "graph_commits": "96"
+    },
+    {
+      "repo": "agentes-chat/agentes-chat",
+      "stars": 2402,
+      "merged": 5,
+      "author_commits": 6,
+      "graph": "[#15](https://github.com/agentes-chat/agentes-chat/graphs/contributors?all=1)<br><sub>2026-12-14 · retained official observation</sub>",
+      "graph_commits": "6"
+    },
+    {
+      "repo": "opensetlabs/openset-llm",
+      "stars": 1916,
+      "merged": 50,
+      "author_commits": 50,
+      "graph": "[#1](https://github.com/opensetlabs/openset-llm/graphs/contributors?all=1)<br><sub>2026-12-14 · retained official observation</sub>",
+      "graph_commits": "50"
+    },
+    {
+      "repo": "pypose/pypose",
+      "stars": 1629,
+      "merged": 4,
+      "author_commits": 6,
+      "graph": "[#16](https://github.com/pypose/pypose/graphs/contributors?all=1)<br><sub>2026-12-14 · retained official observation</sub>",
+      "graph_commits": "6"
+    },
+    {
+      "repo": "geomstats/geomstats",
+      "stars": 1541,
+      "merged": 3,
+      "author_commits": 6,
+      "graph": "[#47](https://github.com/geomstats/geomstats/graphs/contributors?all=1)<br><sub>2026-12-14 · retained official observation</sub>",
+      "graph_commits": "6"
+    },
+    {
+      "repo": "Denys88/rl_games",
+      "stars": 1415,
+      "merged": 30,
+      "author_commits": 31,
+      "graph": "[#5](https://github.com/Denys88/rl_games/graphs/contributors?all=1)<br><sub>2026-12-14 · retained official observation</sub>",
+      "graph_commits": "31"
+    },
+    {
+      "repo": "TensorBlock/awesome-mcp-servers",
+      "stars": 1391,
+      "merged": 51,
+      "author_commits": 51,
+      "graph": "[#9](https://github.com/TensorBlock/awesome-mcp-servers/graphs/contributors?all=1)<br><sub>2026-12-17 · official observation</sub>",
+      "graph_commits": 50
+    },
+    {
+      "repo": "geoopt/geoopt",
+      "stars": 1112,
+      "merged": 22,
+      "author_commits": 22,
+      "graph": "[#2](https://github.com/geoopt/geoopt/graphs/contributors?all=1)<br><sub>2026-12-14 · retained official observation</sub>",
+      "graph_commits": "22"
+    },
+    {
+      "repo": "Toni-SM/skrl",
+      "stars": 1107,
+      "merged": 5,
+      "author_commits": 5,
+      "graph": "[#3](https://github.com/Toni-SM/skrl/graphs/contributors?all=1)<br><sub>2026-12-15 · retained official observation</sub>",
+      "graph_commits": 5
+    },
+    {
+      "repo": "nicklashansen/tdmpc2",
+      "stars": 1021,
+      "merged": 0,
+      "author_commits": 1,
+      "graph": "[#6](https://github.com/nicklashansen/tdmpc2/graphs/contributors?all=1)<br><sub>2026-12-14 · retained official observation</sub>",
+      "graph_commits": "1"
+    },
+    {
+      "repo": "interfere-inc/landmines",
+      "stars": 897,
+      "merged": 11,
+      "author_commits": 11,
+      "graph": "[unverified](https://github.com/interfere-inc/landmines/graphs/contributors?all=1)",
+      "graph_commits": "—"
+    },
+    {
+      "repo": "dfki-ric/pytransform3d",
+      "stars": 710,
+      "merged": 2,
+      "author_commits": 6,
+      "graph": "[#17](https://github.com/dfki-ric/pytransform3d/graphs/contributors?all=1)<br><sub>2026-11-05 · historical graph evidence</sub>",
+      "graph_commits": "2"
+    },
+    {
+      "repo": "naver/roma",
+      "stars": 649,
+      "merged": 4,
+      "author_commits": 4,
+      "graph": "[#2](https://github.com/naver/roma/graphs/contributors?all=1)<br><sub>2026-11-05 · historical graph evidence</sub>",
+      "graph_commits": "4"
+    },
+    {
+      "repo": "lucidrains/rectified-flow-pytorch",
+      "stars": 491,
+      "merged": 1,
+      "author_commits": 1,
+      "graph": "[#6](https://github.com/lucidrains/rectified-flow-pytorch/graphs/contributors?all=1)<br><sub>2026-11-05 · historical graph evidence</sub>",
+      "graph_commits": "1"
+    },
+    {
+      "repo": "microsoft/onnxruntime",
+      "stars": 225,
+      "merged": 5,
+      "author_commits": 5,
+      "graph": "[—](https://github.com/microsoft/onnxruntime/graphs/contributors?all=1)<br><sub>2026-11-17 · historical graph evidence</sub>",
+      "graph_commits": "—"
+    },
+    {
+      "repo": "neka-nat/kinpy",
+      "stars": 181,
+      "merged": 3,
+      "author_commits": 3,
+      "graph": "[#3](https://github.com/neka-nat/kinpy/graphs/contributors?all=1)<br><sub>2026-11-05 · historical graph evidence</sub>",
+      "graph_commits": "3"
+    },
+    {
+      "repo": "MemTensor/OmniMemEval",
+      "merged": 1,
+      "graph": "Below threshold",
+      "graph_commits": "—",
+      "stars": 96,
+      "author_commits": 1
+    },
+    {
+      "repo": "danijar/elements",
+      "stars": 73,
+      "merged": 2,
+      "author_commits": 2,
+      "graph": "[#3](https://github.com/danijar/elements/graphs/contributors?all=1)<br><sub>2026-11-05 · historical graph evidence</sub>",
+      "graph_commits": "2"
+    },
+    {
+      "repo": "stephane-caron/qpmpc",
+      "stars": 56,
+      "merged": 3,
+      "author_commits": 5,
+      "graph": "[#2](https://github.com/stephane-caron/qpmpc/graphs/contributors?all=1)<br><sub>2026-11-05 · historical graph evidence</sub>",
+      "graph_commits": "4"
+    },
+    {
+      "repo": "adecubed/adebench",
+      "merged": 1,
+      "graph": "Below threshold",
+      "graph_commits": "—",
+      "stars": 11,
+      "author_commits": 2
+    }
+  ],
+  "additions": [
+    {
+      "url": "https://github.com/Unstructured-IO/unstructured/pull/4758",
+      "sha": "3b2dd329092f7a747ed9a2174324b808dd550733"
+    },
+    {
+      "url": "https://github.com/Unstructured-IO/unstructured/pull/4719",
+      "sha": "0f8f31b08b45bd00cf6b2f95e9b6bf4f628ecb1a"
+    },
+    {
+      "url": "https://github.com/google-deepmind/mujoco/pull/4035",
+      "sha": "9193736a50da7429eec2a4bfdbb770cfc0cd091d"
+    },
+    {
+      "url": "https://github.com/cvat-ai/cvat/pull/11478",
+      "sha": "f67217a14ef65066571221f6edca8d69f80382f2"
+    },
+    {
+      "url": "https://github.com/affaan-m/ECC/pull/4348",
+      "sha": "a106b7c15da53d9801be31f8c9a604d20b80e024"
+    },
+    {
+      "url": "https://github.com/affaan-m/ECC/pull/4347",
+      "sha": "88f5004ed6ef42c97cbf4a6da7fcb8328b9df532"
+    },
+    {
+      "url": "https://github.com/affaan-m/ECC/pull/4346",
+      "sha": "d7c3afe96ae82c5dc6117a328b4ab34a473997c6"
+    },
+    {
+      "url": "https://github.com/MemTensor/OmniMemEval/pull/36",
+      "sha": "a396a2ed19c4b7e8c112d06dbf0d611227f0056a"
+    },
+    {
+      "url": "https://github.com/affaan-m/ECC/pull/4345",
+      "sha": "a5e1aeca134ae9c7a39f825fe2c6e703f09957ef"
+    },
+    {
+      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1388",
+      "sha": "6930837675b2f0c6ab6a8f119e039d95025a1332"
+    },
+    {
+      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1387",
+      "sha": "8e04d602cfe7ad1042d5cd5be9a8b2e70d4aeb05"
+    },
+    {
+      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1545",
+      "sha": "804f3f002777ead0b4695fc3645001bd9c50b0be"
+    },
+    {
+      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1556",
+      "sha": "10f546613315377b6a70824815f04f867de27985"
+    },
+    {
+      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1557",
+      "sha": "472ef8994167037fbf6652d09f49d4b4b8002c40"
+    },
+    {
+      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1558",
+      "sha": "d8b0205a3e5f495277eecefa5c0e7e58fd021638"
+    },
+    {
+      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1389",
+      "sha": "8e1cffbd2a6a05a7876b91001a7fb48c45dd4e42"
+    },
+    {
+      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1390",
+      "sha": "3fdde80298fc34e834f1fcd53d26d1665b9391b7"
+    },
+    {
+      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1400",
+      "sha": "b078fe78dca12ebfaae0951f3ac3089f207ad7af"
+    },
+    {
+      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1410",
+      "sha": "2bbec9a7e1939b906368a3e26322a4a17011ae02"
+    },
+    {
+      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1501",
+      "sha": "15bc4b2b2cffc15ed46fa3c147750cde4eb18e45"
+    },
+    {
+      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1503",
+      "sha": "804264c2e022de7a8633fcda9215292ac30e7cf6"
+    },
+    {
+      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1521",
+      "sha": "dfe7825d4f115ffc24bfdf6df9f0aba71e8c45db"
+    },
+    {
+      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1533",
+      "sha": "e6f449691785b2c5f308e7355ea3c8f7628d9716"
+    },
+    {
+      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1535",
+      "sha": "08a2eddd1915851708d0c7f68d15cc32f99a7e56"
+    },
+    {
+      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1536",
+      "sha": "2a4781318a6eea1003bb8bf36c8ce8659814f592"
+    },
+    {
+      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1538",
+      "sha": "c681cccb4bf1f7eb4627b835d2f365e57cc68e25"
+    },
+    {
+      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1542",
+      "sha": "0eb0fba85b832cea230f2057ab2e90e0b2c510c3"
+    },
+    {
+      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1544",
+      "sha": "48bc5dd09752b720a4bbe783793c08de7633e0fa"
+    }
+  ],
+  "projects": [
+    {
+      "repo": "Afloat16/anti-rea-forge",
+      "stars": 18,
+      "commits": 40,
+      "head": "4a39c52766323ea27c47b4fd4b75b26897b98524"
+    },
+    {
+      "repo": "Afloat16/AI-Memory-Book",
+      "stars": 5,
+      "commits": 1114,
+      "head": "f0f2bf5ab26e8976455cc248e3644dab4f332c52"
+    },
+    {
+      "repo": "Afloat16/research-to-fix",
+      "stars": 3,
+      "commits": 95,
+      "head": "3479834dc7c9d2317dd42671d0b3c7f12075297f"
+    },
+    {
+      "repo": "Afloat16/colmap-model-audit",
+      "stars": 3,
+      "commits": 4,
+      "head": "40f0316fed6fb181079a79c63ea29834685de0b3"
+    },
+    {
+      "repo": "Afloat16/ai-dev-steward",
+      "stars": 2,
+      "commits": 11,
+      "head": "f360968f7154c4b1e47ce622b11b114ba955f681"
+    },
+    {
+      "repo": "Afloat16/debate-direction",
+      "stars": 2,
+      "commits": 8,
+      "head": "fe438afe62ae3723422dff51ac81b22187323d88"
+    },
+    {
+      "repo": "Afloat16/agent-action-notifier",
+      "stars": 2,
+      "commits": 6,
+      "head": "d5d5db0ba818169356bae9627c4eaea040e6b2bb"
+    },
+    {
+      "repo": "Afloat16/modeldock",
+      "stars": 2,
+      "commits": 6,
+      "head": "d15bb8b3c1c398ca4350ddb10dd5b3d817839423"
+    },
+    {
+      "repo": "Afloat16/pose-convention-bridge",
+      "stars": 2,
+      "commits": 4,
+      "head": "e2d060771e99ec3c5bc2917a4399b1b2d451e6ca"
+    },
+    {
+      "repo": "Afloat16/jev-mcp",
+      "stars": 1,
+      "commits": 50,
+      "head": "548c9b23b74588ca3d6e6f8c750230f1f640faa9"
+    },
+    {
+      "repo": "Afloat16/llm-handshake",
+      "stars": 1,
+      "commits": 6,
+      "head": "386c0d4e9f99309ab562d23589cd8725326eecfc"
+    },
+    {
+      "repo": "Afloat16/bag-timeline-audit",
+      "stars": 1,
+      "commits": 5,
+      "head": "5f20b2e3c7352d29ab74adb4ea24ca435b9275b3"
+    },
+    {
+      "repo": "Afloat16/recontrail",
+      "stars": 1,
+      "commits": 5,
+      "head": "ed5215f0162bb488421664c43fd9c73a39e02ec3"
+    },
+    {
+      "repo": "Afloat16/sse-toolcall-audit",
+      "stars": 1,
+      "commits": 5,
+      "head": "948a9a8f4910aef5110dc2d8c5a7ca0a623d684b"
+    },
+    {
+      "repo": "Afloat16/tf-route-audit",
+      "stars": 1,
+      "commits": 5,
+      "head": "44a0f2ceb0ca796f7feee2ec571d38ca2553e070"
+    },
+    {
+      "repo": "Afloat16/tooltrace-audit",
+      "stars": 1,
+      "commits": 5,
+      "head": "7f13faa7a75fe80afd42bbc4f87b43673ebf21de"
+    }
+  ],
+  "rechecked_graphs": [
+    "affaan-m/ECC",
+    "Shubhamsaboo/awesome-llm-apps",
+    "google-deepmind/mujoco",
+    "Unstructured-IO/unstructured",
+    "cvat-ai/cvat"
+  ]
+}

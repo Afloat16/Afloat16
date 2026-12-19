@@ -1,6 +1,6 @@
 # Project inventory
 
-Updated **2026-12-18**. Account: [Afloat16](https://github.com/Afloat16). The same **16 selected public, non-fork software projects** are retained; the separate profile repository is excluded from software totals. Stars and pinned default-branch heads were freshly checked for all 16 in this refresh. The current evidence identifies its pinned preceding baseline commit. Commit totals were enumerated from all 16 default branches. Display dates show the day only. [Current evidence](profile-refresh-2026-12-18.json).
+Updated **2026-12-19**. Account: [Afloat16](https://github.com/Afloat16). The same **16 selected public, non-fork software projects** are retained; the separate profile repository is excluded from software totals. Stars and pinned default-branch heads were freshly checked for all 16 in this refresh. The current evidence identifies its pinned preceding baseline commit. Commit totals were enumerated from all 16 default branches. Display dates show the day only. [Current evidence](profile-refresh-2026-12-19.json).
 
 The existing three-column project-card layout, descriptions and card order are preserved. Research to Fix remains immediately after AI-Memory-Book. AI-Memory-Book remains **v0.13.0** and Anti-REA Forge remains **v1.4.0**. The five already-labelled published release versions (Anti-REA Forge, AI-Memory-Book, ModelDock, Jev MCP and Agent Action Notifier) retain their **2026-12-17** verification date. Other project descriptions retain their earlier evidence.
 
@@ -9,7 +9,7 @@ The existing three-column project-card layout, descriptions and card order are p
 | Project | ★ | Default-branch commits | Main language |
 |---|---:|---:|---|
 | [Anti-REA Forge](https://github.com/Afloat16/anti-rea-forge) | [18](https://github.com/Afloat16/anti-rea-forge/stargazers) | [40](https://github.com/Afloat16/anti-rea-forge/commits/main/) | Python |
-| [AI-Memory-Book](https://github.com/Afloat16/AI-Memory-Book) | [5](https://github.com/Afloat16/AI-Memory-Book/stargazers) | [1,100](https://github.com/Afloat16/AI-Memory-Book/commits/main/) | Python |
+| [AI-Memory-Book](https://github.com/Afloat16/AI-Memory-Book) | [5](https://github.com/Afloat16/AI-Memory-Book/stargazers) | [1,114](https://github.com/Afloat16/AI-Memory-Book/commits/main/) | Python |
 | [Research to Fix](https://github.com/Afloat16/research-to-fix) | [3](https://github.com/Afloat16/research-to-fix/stargazers) | [95](https://github.com/Afloat16/research-to-fix/commits/main/) | Python |
 | [COLMAP Model Audit](https://github.com/Afloat16/colmap-model-audit) | [3](https://github.com/Afloat16/colmap-model-audit/stargazers) | [4](https://github.com/Afloat16/colmap-model-audit/commits/main/) | Python |
 | [StewardCheck](https://github.com/Afloat16/ai-dev-steward) | [2](https://github.com/Afloat16/ai-dev-steward/stargazers) | [11](https://github.com/Afloat16/ai-dev-steward/commits/main/) | Python |
@@ -27,7 +27,7 @@ The existing three-column project-card layout, descriptions and card order are p
 
 Sorted by stars, then reachable default-branch commits, then name. These are repository history counts, including merge commits, rather than personal authored-commit counts. 16 software heads exactly match their previously verified histories.
 
-The software projects total **46 stars, 1 fork and 1,355 reachable default-branch commits**. The separate profile repository is excluded from these software totals. Heads and project totals are in the [current refresh](profile-refresh-2026-12-18.json) · [preceding complete evidence](https://github.com/Afloat16/Afloat16/blob/ef73d4678d5ff428bedd092bf31057c2acb14e85/docs/profile-refresh-2026-12-17-r2.json).
+The software projects total **46 stars, 1 fork and 1,369 reachable default-branch commits**. The separate profile repository is excluded from these software totals. Heads and project totals are in the [current refresh](profile-refresh-2026-12-19.json) · [preceding complete evidence](https://github.com/Afloat16/Afloat16/blob/3f10e449665268f755970ae175e3837158af2791/docs/profile-refresh-2026-12-18.json).
 
 ## What the projects do
 
