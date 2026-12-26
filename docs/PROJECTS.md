@@ -1,18 +1,16 @@
 # Project inventory
 
-Updated **2026-12-21**. Account: [Afloat16](https://github.com/Afloat16). The same **16 selected public, non-fork software projects** are retained; the separate profile repository is excluded from software totals. Stars and pinned default-branch heads were freshly checked for all 16 in this refresh. The current evidence identifies its pinned preceding baseline commit. Commit totals were enumerated from all 16 default branches. Display dates show the day only. [Current evidence](profile-refresh-2026-12-21.json).
-
-The existing three-column project-card layout, descriptions and card order are preserved. Research to Fix remains immediately after AI-Memory-Book. AI-Memory-Book remains **v0.13.0** and Anti-REA Forge remains **v1.4.0**. The five already-labelled published release versions (Anti-REA Forge, AI-Memory-Book, ModelDock, Jev MCP and Agent Action Notifier) retain their **2026-12-17** verification date. Other project descriptions retain their earlier evidence.
+[Afloat16](https://github.com/Afloat16) · 16 selected public software projects. The profile repository and forks are excluded. Commit counts include all reachable commits on each default branch.
 
 ## Project metrics
 
 | Project | ★ | Default-branch commits | Main language |
 |---|---:|---:|---|
 | [Anti-REA Forge](https://github.com/Afloat16/anti-rea-forge) | [18](https://github.com/Afloat16/anti-rea-forge/stargazers) | [40](https://github.com/Afloat16/anti-rea-forge/commits/main/) | Python |
-| [AI-Memory-Book](https://github.com/Afloat16/AI-Memory-Book) | [5](https://github.com/Afloat16/AI-Memory-Book/stargazers) | [1,114](https://github.com/Afloat16/AI-Memory-Book/commits/main/) | Python |
+| [AI-Memory-Book](https://github.com/Afloat16/AI-Memory-Book) | [5](https://github.com/Afloat16/AI-Memory-Book/stargazers) | [1,121](https://github.com/Afloat16/AI-Memory-Book/commits/main/) | Python |
 | [Research to Fix](https://github.com/Afloat16/research-to-fix) | [3](https://github.com/Afloat16/research-to-fix/stargazers) | [95](https://github.com/Afloat16/research-to-fix/commits/main/) | Python |
+| [StewardCheck](https://github.com/Afloat16/ai-dev-steward) | [3](https://github.com/Afloat16/ai-dev-steward/stargazers) | [11](https://github.com/Afloat16/ai-dev-steward/commits/main/) | Python |
 | [COLMAP Model Audit](https://github.com/Afloat16/colmap-model-audit) | [3](https://github.com/Afloat16/colmap-model-audit/stargazers) | [4](https://github.com/Afloat16/colmap-model-audit/commits/main/) | Python |
-| [StewardCheck](https://github.com/Afloat16/ai-dev-steward) | [2](https://github.com/Afloat16/ai-dev-steward/stargazers) | [11](https://github.com/Afloat16/ai-dev-steward/commits/main/) | Python |
 | [Debate Direction](https://github.com/Afloat16/debate-direction) | [2](https://github.com/Afloat16/debate-direction/stargazers) | [8](https://github.com/Afloat16/debate-direction/commits/main/) | Python |
 | [Agent Action Notifier](https://github.com/Afloat16/agent-action-notifier) | [2](https://github.com/Afloat16/agent-action-notifier/stargazers) | [6](https://github.com/Afloat16/agent-action-notifier/commits/main/) | Python |
 | [ModelDock](https://github.com/Afloat16/modeldock) | [2](https://github.com/Afloat16/modeldock/stargazers) | [6](https://github.com/Afloat16/modeldock/commits/main/) | TypeScript |
@@ -27,7 +25,7 @@ The existing three-column project-card layout, descriptions and card order are p
 
 Sorted by stars, then reachable default-branch commits, then name. These are repository history counts, including merge commits, rather than personal authored-commit counts. 16 software heads exactly match their previously verified histories.
 
-The software projects total **46 stars, 1 fork and 1,369 reachable default-branch commits**. The separate profile repository is excluded from these software totals. Heads and project totals are in the [current refresh](profile-refresh-2026-12-21.json) · [preceding complete evidence](https://github.com/Afloat16/Afloat16/blob/23012a9a2b469250bdc030bf25d9fe8de3012aef/docs/profile-refresh-2026-12-20.json).
+The 16 projects total **47 stars, 2 forks and 1,376 reachable default-branch commits**.
 
 ## What the projects do
 
@@ -43,7 +41,7 @@ Externally keyed native data · Experimental LLVM 18 profiles.
 
 Give agents shared local memory, organized as project books and task chapters. Opt in to background capture of supported conversations, then use MCP to recall bounded original evidence with source references when continuing earlier work.
 
-The latest published normal release is **v0.13.0**, published on **2026-11-19**. The pinned README confirms this version. [Published release](https://github.com/Afloat16/AI-Memory-Book/releases/tag/v0.13.0) · [Pinned README](https://github.com/Afloat16/AI-Memory-Book/blob/f128f3094f839942e6755fb8c629ed5b8a6d7714/README.md).
+The latest published release is [v1.0.0](https://github.com/Afloat16/AI-Memory-Book/releases/tag/v1.0.0).
 
 Opt-in background capture · Cited MCP recall.
 
