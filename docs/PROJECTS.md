@@ -7,7 +7,7 @@
 | Project | ★ | Default-branch commits | Main language |
 |---|---:|---:|---|
 | [Anti-REA Forge](https://github.com/Afloat16/anti-rea-forge) | [18](https://github.com/Afloat16/anti-rea-forge/stargazers) | [40](https://github.com/Afloat16/anti-rea-forge/commits/main/) | Python |
-| [AI-Memory-Book](https://github.com/Afloat16/AI-Memory-Book) | [6](https://github.com/Afloat16/AI-Memory-Book/stargazers) | [1,121](https://github.com/Afloat16/AI-Memory-Book/commits/main/) | Python |
+| [AI-Memory-Book](https://github.com/Afloat16/AI-Memory-Book) | [6](https://github.com/Afloat16/AI-Memory-Book/stargazers) | [1,127](https://github.com/Afloat16/AI-Memory-Book/commits/main/) | Python |
 | [Research to Fix](https://github.com/Afloat16/research-to-fix) | [3](https://github.com/Afloat16/research-to-fix/stargazers) | [95](https://github.com/Afloat16/research-to-fix/commits/main/) | Python |
 | [StewardCheck](https://github.com/Afloat16/ai-dev-steward) | [3](https://github.com/Afloat16/ai-dev-steward/stargazers) | [11](https://github.com/Afloat16/ai-dev-steward/commits/main/) | Python |
 | [COLMAP Model Audit](https://github.com/Afloat16/colmap-model-audit) | [3](https://github.com/Afloat16/colmap-model-audit/stargazers) | [4](https://github.com/Afloat16/colmap-model-audit/commits/main/) | Python |
@@ -25,7 +25,7 @@
 
 Sorted by stars, then reachable default-branch commits, then name. These are repository history counts, including merge commits, rather than personal authored-commit counts. 16 software heads exactly match their previously verified histories.
 
-The 16 projects total **48 stars, 2 forks and 1,376 reachable default-branch commits**.
+The 16 projects total **48 stars, 2 forks and 1,382 reachable default-branch commits**.
 
 ## What the projects do
 
